@@ -1,0 +1,9 @@
+{
+  "name": "Cuewake",
+  "url": "https://cuewake.app/",
+  "added": "2026-12-08",
+  "tagline": "A pitch-black page with one grayscale storybook scene at the bottom: a tiny ghost on a mossy bridge under a lamp, waiting, which is exactly what the app's notes do.",
+  "about": "A Mac app that attaches notes, checklists, links and files to the apps and webpages they belong to, and shows them again when you come back.",
+  "maker": {"name": "Danny", "x": "ImDannydo"},
+  "tags": ["mac-app", "landing-page", "dark", "illustration", "monochrome", "mascot"]
+}

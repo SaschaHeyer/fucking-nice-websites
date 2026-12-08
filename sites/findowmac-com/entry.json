@@ -1,0 +1,9 @@
+{
+  "name": "Findow",
+  "url": "https://findowmac.com/",
+  "added": "2026-12-08",
+  "tagline": "The headline is three giant keycaps, control, option and space, that press down when you hold the real keys: the app's shortcut is the hero.",
+  "about": "A Mac app that finds any window, restores saved workflows and tiles or scrolls your desktop, for $9.99 once.",
+  "maker": {"name": "Sheik Ahamed", "x": "findowmac"},
+  "tags": ["mac-app", "landing-page", "live-demo", "skeuomorphic", "light"]
+}

@@ -1,0 +1,449 @@
+{
+  "url": "https://clamshell.dev/",
+  "title": "Clamshell for Mac: App to Keep a MacBook Awake, Lid Closed",
+  "lang": "en",
+  "description": "Clamshell is a Mac menu bar app that keeps an Apple Silicon MacBook awake with the lid closed, no external display or sudo. 7-day free trial, then €9.99.",
+  "themeColor": null,
+  "og": {
+    "title": "Clamshell for Mac: App to Keep a MacBook Awake, Lid Closed",
+    "description": "Clamshell is a Mac menu bar app that keeps an Apple Silicon MacBook awake with the lid closed. No external display or sudo. Free for 7 days.",
+    "image": "https://clamshell.dev/assets/og-card-v2-ffd6df28dd.png",
+    "siteName": "Clamshell"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 6347
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(13, 21, 52)",
+        "weight": 7039444
+      },
+      {
+        "color": "rgb(12, 13, 15)",
+        "weight": 141120
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 28294
+      },
+      {
+        "color": "rgb(52, 92, 214)",
+        "weight": 8352
+      },
+      {
+        "color": "rgb(214, 224, 255)",
+        "weight": 7569
+      },
+      {
+        "color": "rgb(244, 245, 246)",
+        "weight": 6484
+      },
+      {
+        "color": "rgb(31, 52, 128)",
+        "weight": 3146
+      },
+      {
+        "color": "rgb(125, 154, 255)",
+        "weight": 25
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(244, 245, 246)",
+        "weight": 4015
+      },
+      {
+        "color": "rgb(154, 160, 168)",
+        "weight": 3992
+      },
+      {
+        "color": "rgb(0, 0, 0)",
+        "weight": 55
+      },
+      {
+        "color": "rgb(214, 224, 255)",
+        "weight": 19
+      },
+      {
+        "color": "rgb(125, 154, 255)",
+        "weight": 14
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 13
+      }
+    ],
+    "border": [
+      {
+        "color": "rgb(52, 92, 214)",
+        "weight": 2
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "57.5px",
+      "weight": "700",
+      "lineHeight": "57.5px",
+      "letterSpacing": "-2.5875px",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "Clamshell for Mac. Close the lid. Keep your agents running"
+    },
+    "h2": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "25px",
+      "weight": "700",
+      "lineHeight": "25px",
+      "letterSpacing": "-1px",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "Hold Option."
+    },
+    "h3": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "15px",
+      "weight": "600",
+      "lineHeight": "18px",
+      "letterSpacing": "-0.3px",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "Stays awake on AC or battery."
+    },
+    "p": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "19.6px",
+      "letterSpacing": "-0.187px",
+      "transform": "none",
+      "color": "rgb(154, 160, 168)",
+      "sample": "Or in Terminal: brew install --cask clamshell Copy"
+    },
+    "a": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "17px",
+      "weight": "600",
+      "lineHeight": "27.2px",
+      "letterSpacing": "-0.187px",
+      "transform": "none",
+      "color": "rgb(0, 0, 0)",
+      "sample": "Skip to content"
+    },
+    "button": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "13px",
+      "weight": "600",
+      "lineHeight": "13px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "Copy"
+    },
+    "nav a": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "15px",
+      "weight": "500",
+      "lineHeight": "24px",
+      "letterSpacing": "-0.187px",
+      "transform": "none",
+      "color": "rgb(154, 160, 168)",
+      "sample": "Guides"
+    },
+    "body": {
+      "family": "Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "27.2px",
+      "letterSpacing": "-0.187px",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "Skip to content Clamshell Guides FAQ Changelog Buy Clamshell Claude Code running Codex running Clamshell for Mac. Close "
+    },
+    "code": {
+      "family": "ui-monospace, SFMono-Regular, Menlo, monospace",
+      "size": "13.5px",
+      "weight": "400",
+      "lineHeight": "18.9px",
+      "letterSpacing": "0.27px",
+      "transform": "none",
+      "color": "rgb(244, 245, 246)",
+      "sample": "brew install --cask clamshell"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Geist"
+  ],
+  "cssVariables": {
+    "--black": "#000",
+    "--n0": "#0c0d0f",
+    "--n1": "#131417",
+    "--n2": "#191b1f",
+    "--night": "#0d1534",
+    "--dusk": "#142152",
+    "--deep": "#1f3480",
+    "--blue": "#345cd6",
+    "--sheen": "#5476e8",
+    "--light": "#7d9aff",
+    "--ice": "#d6e0ff",
+    "--tx": "#f4f5f6",
+    "--tx2": "#9aa0a8",
+    "--sec-gap": "clamp(112px,12vw,176px)"
+  },
+  "buttons": [
+    {
+      "text": "Buy Clamshell",
+      "background": "rgb(52, 92, 214)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "12px",
+      "padding": "0px 16px",
+      "font": "600 14.5px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Download for Mac",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(0, 0, 0)",
+      "radius": "16px 4px 4px 16px",
+      "padding": "0px 28px 0px 24px",
+      "font": "600 17.5px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(0, 0, 0)",
+      "shadow": null
+    },
+    {
+      "text": "Copy",
+      "background": "rgb(13, 21, 52)",
+      "backgroundImage": null,
+      "color": "rgb(244, 245, 246)",
+      "radius": "6px",
+      "padding": "0px 10px",
+      "font": "600 13px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "2px solid rgb(52, 92, 214)",
+      "shadow": null
+    },
+    {
+      "text": "Download for Mac",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(0, 0, 0)",
+      "radius": "16px",
+      "padding": "0px 28px 0px 24px",
+      "font": "600 17.5px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(0, 0, 0)",
+      "shadow": null
+    },
+    {
+      "text": "Buy €9.99",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(244, 245, 246)",
+      "radius": "14px",
+      "padding": "0px 22px",
+      "font": "600 16.5px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "2px solid rgb(52, 92, 214)",
+      "shadow": null
+    },
+    {
+      "text": "Copy",
+      "background": "rgb(31, 52, 128)",
+      "backgroundImage": null,
+      "color": "rgb(214, 224, 255)",
+      "radius": "0px",
+      "padding": "0px 12.5px",
+      "font": "600 14.5px Geist, -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(214, 224, 255)",
+      "shadow": null
+    }
+  ],
+  "gradients": [],
+  "radii": [
+    {
+      "value": "6px",
+      "count": 9
+    },
+    {
+      "value": "8px",
+      "count": 8
+    },
+    {
+      "value": "10px",
+      "count": 4
+    },
+    {
+      "value": "12px",
+      "count": 1
+    },
+    {
+      "value": "16px 4px 4px 16px",
+      "count": 1
+    },
+    {
+      "value": "4px 16px 16px 4px",
+      "count": 1
+    },
+    {
+      "value": "16px",
+      "count": 1
+    },
+    {
+      "value": "14px",
+      "count": 1
+    }
+  ],
+  "shadows": [],
+  "logo": {
+    "kind": "img",
+    "src": "https://clamshell.dev/assets/v2/icon-flat-d3d55d0641.png",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "any",
+      "href": "https://clamshell.dev/favicon.ico"
+    }
+  ],
+  "tech": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Clamshell for Mac. Close the lid. Keep your agents running"
+    },
+    {
+      "tag": "h2",
+      "text": "Hold Option."
+    },
+    {
+      "tag": "h2",
+      "text": "Keep your MacBook awake with the lid closed."
+    },
+    {
+      "tag": "h2",
+      "text": "30+ modules."
+    },
+    {
+      "tag": "h2",
+      "text": "Describe a module. Your agent builds it."
+    },
+    {
+      "tag": "h2",
+      "text": "Free for 7 days."
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently asked questions."
+    },
+    {
+      "tag": "h2",
+      "text": "For AI agents."
+    },
+    {
+      "tag": "h2",
+      "text": "Lid-closed guides."
+    }
+  ],
+  "sections": 7,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://clamshell.dev",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#0d1534",
+      "role": "background"
+    },
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#345cd6",
+      "role": "background"
+    },
+    {
+      "hex": "#d6e0ff",
+      "role": "background"
+    },
+    {
+      "hex": "#9aa0a8",
+      "role": "text"
+    },
+    {
+      "hex": "#000000",
+      "role": "text"
+    },
+    {
+      "hex": "#3d4a7a",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#0c1534",
+      "share": 0.431
+    },
+    {
+      "hex": "#101a42",
+      "share": 0.198
+    },
+    {
+      "hex": "#040711",
+      "share": 0.152
+    },
+    {
+      "hex": "#3d4a7a",
+      "share": 0.071
+    },
+    {
+      "hex": "#0c1533",
+      "share": 0.067
+    },
+    {
+      "hex": "#0d1535",
+      "share": 0.039
+    },
+    {
+      "hex": "#0c1535",
+      "share": 0.032
+    },
+    {
+      "hex": "#0b1534",
+      "share": 0.011
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.ico",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "animations": [],
+  "keyframes": [],
+  "hoverRules": [],
+  "hoverRuleCount": 0,
+  "reducedMotionSupport": false,
+  "transitions": [
+    {
+      "value": "opacity 0.7s ease-out",
+      "count": 1
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [
+    "three.js"
+  ],
+  "canvases": [
+    {
+      "size": "1440x900",
+      "position": "fixed",
+      "zIndex": "auto",
+      "fullBleed": true
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "webglcontextlost": [
+        "canvas#stage"
+      ],
+      "webglcontextrestored": [
+        "canvas#stage"
+      ],
+      "webglcontextcreationerror": [
+        "canvas#stage"
+      ],
+      "change": [
+        "MediaQueryList"
+      ],
+      "pointerdown": [
+        "canvas#stage",
+        "window"
+      ],
+      "pointermove": [
+        "canvas#stage"
+      ],
+      "pointerup": [
+        "canvas#stage",
+        "window"
+      ],
+      "pointercancel": [
+        "canvas#stage"
+      ],
+      "pointerleave": [
+        "canvas#stage"
+      ],
+      "contextmenu": [
+        "canvas#stage",
+        "window"
+      ],
+      "gesturestart": [
+        "document"
+      ],
+      "gesturechange": [
+        "document"
+      ],
+      "dblclick": [
+        "document",
+        "window"
+      ],
+      "selectstart": [
+        "document"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "click": [
+        "window"
+      ],
+      "keydown": [
+        "window"
+      ],
+      "keyup": [
+        "window"
+      ],
+      "blur": [
+        "window"
+      ],
+      "resize": [
+        "window",
+        "VisualViewport"
+      ],
+      "orientationchange": [
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "visibilitychange": [
+        "document"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mousedown": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ]
+    },
+    "raf": 334,
+    "contexts": [
+      "webgl2 300x150"
+    ],
+    "observers": {
+      "ResizeObserver": 1,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 0.98,
+  "idleChangeBox": [
+    432,
+    153,
+    1007,
+    749
+  ],
+  "requestAnimationFramePerSecond": 52.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 2.93,
+      "farChangePct": 5.78
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 4.6,
+      "farChangePct": 3.87
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [],
+  "segments": {
+    "sweep": [
+      1.5,
+      8.2
+    ],
+    "scroll": [
+      8.2,
+      9.0
+    ]
+  },
+  "recordedFrames": 519,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

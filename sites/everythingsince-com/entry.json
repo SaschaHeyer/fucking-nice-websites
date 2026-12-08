@@ -1,0 +1,15 @@
+{
+  "name": "Everything Since",
+  "url": "https://everythingsince.com/",
+  "added": "2026-12-08",
+  "tagline": "A sunlit desk photo with the real app on the laptop: click the screen and one continuous camera move flies into it and tours the app, stop by stop.",
+  "about": "A notes, files and journal app for Mac and Windows that keeps each project in its own Space and answers questions about it with links to the sources.",
+  "maker": {"name": "Refura sp. z o.o.", "x": "EverythingSince"},
+  "tags": [
+    "mac-app",
+    "photo-hero",
+    "serif-display",
+    "live-demo",
+    "landing-page"
+  ]
+}

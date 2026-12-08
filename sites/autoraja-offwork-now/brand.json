@@ -1,0 +1,334 @@
+{
+  "url": "https://autoraja.offwork.now/",
+  "title": "Auto Raja · a daily Bengaluru route",
+  "lang": "en",
+  "description": "Seven stops, 25 seconds each. Name one thing that fits. The rarer the answer, the further from Majestic you get.",
+  "themeColor": "#ffffff",
+  "og": {
+    "title": "Auto Raja · a daily Bengaluru route",
+    "description": "Seven stops. Name one thing that fits. The rarer the answer, the further you go.",
+    "image": "https://autoraja.offwork.now/og/og.jpg?v=3",
+    "siteName": "Auto Raja · offwork"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 900
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 1301728
+      },
+      {
+        "color": "rgb(222, 220, 214)",
+        "weight": 1192320
+      },
+      {
+        "color": "rgb(16, 16, 16)",
+        "weight": 324966
+      },
+      {
+        "color": "rgb(255, 45, 10)",
+        "weight": 25716
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(180, 185, 192)",
+        "weight": 130
+      },
+      {
+        "color": "rgb(228, 230, 234)",
+        "weight": 113
+      },
+      {
+        "color": "rgb(16, 16, 16)",
+        "weight": 59
+      },
+      {
+        "color": "rgb(255, 45, 10)",
+        "weight": 26
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 18
+      },
+      {
+        "color": "rgb(154, 160, 168)",
+        "weight": 9
+      }
+    ],
+    "border": [
+      {
+        "color": "rgb(42, 44, 48)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "64px",
+      "weight": "400",
+      "lineHeight": "60.8px",
+      "letterSpacing": "-3.52px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Auto Raja."
+    },
+    "p": {
+      "family": "\"Kode Mono\", ui-monospace, monospace",
+      "size": "13px",
+      "weight": "400",
+      "lineHeight": "18px",
+      "letterSpacing": "0.26px",
+      "transform": "uppercase",
+      "color": "rgb(16, 16, 16)",
+      "sample": "ROUTE #001 · 08.12.26 ಮಾರ್ಗ ೦೦೧"
+    },
+    "a": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "20px",
+      "weight": "400",
+      "lineHeight": "28px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 238)",
+      "sample": ""
+    },
+    "button": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "19px",
+      "weight": "700",
+      "lineHeight": "19px",
+      "letterSpacing": "-0.19px",
+      "transform": "none",
+      "color": "rgb(16, 16, 16)",
+      "sample": "Play today's route →"
+    },
+    "body": {
+      "family": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "20px",
+      "weight": "400",
+      "lineHeight": "28px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(16, 16, 16)",
+      "sample": "ROUTE #001 · 08.12.26 ಮಾರ್ಗ ೦೦೧ ROUTE #001 · 08.12.26 ಆಟೋ ರಾಜ Auto Raja. One Bengaluru question per stop. The rarer your"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Kode Mono",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Kode Mono"
+  ],
+  "cssVariables": {
+    "--white": "#fff",
+    "--mist": "#e7e9ec",
+    "--gray": "#b8bdc5",
+    "--ink": "#101010",
+    "--red": "#ff2d0a",
+    "--paper": "#f5f3ed",
+    "--signal": "\"Kode Mono\", ui-monospace, monospace"
+  },
+  "buttons": [
+    {
+      "text": "Play today's route →",
+      "background": "rgb(255, 45, 10)",
+      "backgroundImage": null,
+      "color": "rgb(16, 16, 16)",
+      "radius": "0px",
+      "padding": "18px",
+      "font": "700 19px \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "border": "0px none rgb(16, 16, 16)",
+      "shadow": null
+    },
+    {
+      "text": "PRACTICE",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(228, 230, 234)",
+      "radius": "0px",
+      "padding": "16px 4px",
+      "font": "400 12px \"Kode Mono\", ui-monospace, monospace",
+      "border": "0px none rgb(228, 230, 234)",
+      "shadow": null
+    },
+    {
+      "text": "HOW TO PLAY",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(228, 230, 234)",
+      "radius": "0px",
+      "padding": "16px 4px",
+      "font": "400 12px \"Kode Mono\", ui-monospace, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "ALBUM",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(228, 230, 234)",
+      "radius": "0px",
+      "padding": "16px 4px",
+      "font": "400 12px \"Kode Mono\", ui-monospace, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "made by offwork.now",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(16, 16, 16)",
+      "radius": "99px",
+      "padding": "0px 16px",
+      "font": "500 13px \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "border": "0px none rgb(16, 16, 16)",
+      "shadow": null
+    }
+  ],
+  "gradients": [],
+  "radii": [
+    {
+      "value": "50%",
+      "count": 3
+    },
+    {
+      "value": "2px",
+      "count": 1
+    },
+    {
+      "value": "99px",
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgb(228, 230, 234) 0px 0px 0px 2px inset",
+      "count": 2
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://autoraja.offwork.now/logo.svg",
+    "alt": "Auto Raja"
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://autoraja.offwork.now/logo.svg"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": null,
+      "href": "https://autoraja.offwork.now/og/icon.png"
+    }
+  ],
+  "tech": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Auto Raja."
+    }
+  ],
+  "sections": 1,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://autoraja.offwork.now",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#dedcd6",
+      "role": "background"
+    },
+    {
+      "hex": "#101010",
+      "role": "background"
+    },
+    {
+      "hex": "#ff2d0a",
+      "role": "background"
+    },
+    {
+      "hex": "#b4b9c0",
+      "role": "text"
+    },
+    {
+      "hex": "#978975",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#6b655c",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#372d2e",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#923c2a",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#121211",
+      "share": 0.235
+    },
+    {
+      "hex": "#978975",
+      "share": 0.139
+    },
+    {
+      "hex": "#6b655c",
+      "share": 0.13
+    },
+    {
+      "hex": "#b6ab9b",
+      "share": 0.126
+    },
+    {
+      "hex": "#372d2e",
+      "share": 0.123
+    },
+    {
+      "hex": "#8a7357",
+      "share": 0.109
+    },
+    {
+      "hex": "#923c2a",
+      "share": 0.069
+    },
+    {
+      "hex": "#080b08",
+      "share": 0.068
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.svg",
+    "logo": "logo.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

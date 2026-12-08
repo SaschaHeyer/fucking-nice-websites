@@ -1,0 +1,628 @@
+{
+  "url": "https://clevershot.app/",
+  "title": "Clevershot: The Screenshot Manager for Mac",
+  "lang": "en",
+  "description": "The screenshot app for Mac that names every screenshot by what's in it, so you can find any one by a word inside. Mark up and share safely.",
+  "themeColor": "#f6f6f3",
+  "og": {
+    "title": "Clevershot: The Screenshot Manager for Mac",
+    "description": "The screenshot app for Mac that names every screenshot by what's in it, so you can find any one by a word inside. Mark up and share safely.",
+    "image": "https://clevershot.app/opengraph-image",
+    "siteName": "Clevershot"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 9944
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(246, 246, 243)",
+        "weight": 14318663
+      },
+      {
+        "color": "rgb(245, 247, 253)",
+        "weight": 14318663
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 2808122
+      },
+      {
+        "color": "rgb(10, 16, 50)",
+        "weight": 608400
+      },
+      {
+        "color": "rgb(15, 29, 110)",
+        "weight": 132481
+      },
+      {
+        "color": "rgb(244, 246, 253)",
+        "weight": 126492
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.14)",
+        "weight": 91326
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.94)",
+        "weight": 78034
+      },
+      {
+        "color": "rgb(238, 241, 248)",
+        "weight": 32544
+      },
+      {
+        "color": "rgb(31, 63, 214)",
+        "weight": 19389
+      },
+      {
+        "color": "rgba(10, 20, 80, 0.3)",
+        "weight": 12634
+      },
+      {
+        "color": "rgba(31, 63, 214, 0.08)",
+        "weight": 10368
+      }
+    ],
+    "text": [
+      {
+        "color": "rgba(15, 29, 110, 0.68)",
+        "weight": 5377
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 890
+      },
+      {
+        "color": "rgb(15, 29, 110)",
+        "weight": 873
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.9)",
+        "weight": 435
+      },
+      {
+        "color": "rgb(31, 63, 214)",
+        "weight": 287
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.75)",
+        "weight": 154
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.92)",
+        "weight": 117
+      },
+      {
+        "color": "rgba(15, 29, 110, 0.45)",
+        "weight": 117
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.95)",
+        "weight": 89
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.86)",
+        "weight": 87
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(255, 255, 255, 0.3)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(15, 29, 110, 0.18)",
+        "weight": 1
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.16)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "92px",
+      "weight": "800",
+      "lineHeight": "90.16px",
+      "letterSpacing": "-5.06px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Screenshots that organise themselves."
+    },
+    "h2": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "56px",
+      "weight": "800",
+      "lineHeight": "58.24px",
+      "letterSpacing": "-2.52px",
+      "transform": "none",
+      "color": "rgb(15, 29, 110)",
+      "sample": "A real name. Before you look away."
+    },
+    "h3": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "20px",
+      "weight": "800",
+      "lineHeight": "30px",
+      "letterSpacing": "-0.2px",
+      "transform": "none",
+      "color": "rgb(15, 29, 110)",
+      "sample": "1 Mac"
+    },
+    "p": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "15px",
+      "weight": "600",
+      "lineHeight": "22.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "The screenshot manager for Mac"
+    },
+    "a": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "17px",
+      "weight": "650",
+      "lineHeight": "25.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": ""
+    },
+    "button": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "25.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": ""
+    },
+    "nav a": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "14.5px",
+      "weight": "400",
+      "lineHeight": "21.75px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Features"
+    },
+    "body": {
+      "family": "geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "25.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(18, 20, 38)",
+      "sample": "Features Guides Compare Changelog Pricing Buy · from $7 The screenshot manager for Mac Screenshots that organise themsel"
+    },
+    "code": {
+      "family": "mono, \"mono Fallback\", ui-monospace, \"SF Mono\", Menlo, monospace",
+      "size": "14px",
+      "weight": "600",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(31, 63, 214)",
+      "sample": "rust-ownership-docs.png"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "geist Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "instrument",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "instrument",
+      "weight": "400",
+      "style": "italic",
+      "status": "loaded"
+    },
+    {
+      "family": "instrument Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "mono",
+      "weight": "100 800",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "mono Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "caveat",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "caveat Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "geist",
+    "geist Fallback",
+    "instrument",
+    "instrument Fallback",
+    "mono",
+    "mono Fallback"
+  ],
+  "cssVariables": {
+    "--paper": "#f6f6f3",
+    "--ink": "#121426",
+    "--ink-2": "#3b3e52",
+    "--cobalt": "#2f4df0",
+    "--cobalt-soft": "#dfe5ff",
+    "--cobalt-tint": "#eef0ff",
+    "--cobalt-light": "#9fb0ff",
+    "--slate": "#5b5e72",
+    "--slate-2": "#4b4e62",
+    "--muted": "#6a6d80",
+    "--faint": "#9a9cab",
+    "--line": "#e6e6e0",
+    "--seg": "#f1f1ee",
+    "--highlight": "#ffe27a",
+    "--private": "#e5484d",
+    "--white": "#fff",
+    "--card-dark": "#16171f",
+    "--card-dark-2": "#262836",
+    "--backdrop": "linear-gradient(160deg, #c7d1ff 0%, #e6e9ff 45%, #ffe6d6 100%)",
+    "--font-sans": "\"geist\", \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+    "--font-accent": "\"instrument\", \"instrument Fallback\", \"Iowan Old Style\", Georgia, serif",
+    "--font-code": "\"mono\", \"mono Fallback\", ui-monospace, \"SF Mono\", Menlo, monospace",
+    "--font-sticker": "\"caveat\", \"caveat Fallback\", \"Marker Felt\", cursive",
+    "--font-ui": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", \"geist\", \"geist Fallback\", sans-serif",
+    "--shadow-card": "0 1px 0 #e6e6e0",
+    "--shadow-window": "0 40px 70px -36px #141e5a8c, 0 0 0 1px #00000014",
+    "--shadow-inner": "0 24px 50px -28px #141e5a73, 0 0 0 1px #00000014",
+    "--glow": "0 18px 34px -16px #2f4df0cc, inset 0 1px 0 #ffffff40",
+    "--section-gap": "clamp(100px, 14vw, 170px)"
+  },
+  "buttons": [
+    {
+      "text": "Try free",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(15, 29, 110)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(15, 29, 110)",
+      "shadow": "rgba(10, 30, 120, 0.55) 0px 14px 30px -14px"
+    },
+    {
+      "text": "Buy · from $7",
+      "background": "rgba(255, 255, 255, 0.14)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px inset"
+    },
+    {
+      "text": "See all 17 features →",
+      "background": "rgb(15, 29, 110)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Try free",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(15, 29, 110)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(15, 29, 110)",
+      "shadow": "rgba(10, 30, 120, 0.55) 0px 14px 30px -14px"
+    },
+    {
+      "text": "Buy · from $7",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(15, 29, 110)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(15, 29, 110)",
+      "shadow": "rgba(10, 30, 120, 0.55) 0px 14px 30px -14px"
+    },
+    {
+      "text": "Try free",
+      "background": "rgba(255, 255, 255, 0.14)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "999px",
+      "padding": "0px 24px",
+      "font": "650 15.5px geist, \"geist Fallback\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": "rgba(255, 255, 255, 0.4) 0px 0px 0px 1px inset"
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgb(42, 85, 238) 0%, rgb(93, 134, 255) 70%, rgb(166, 188, 255) 100%)",
+      "count": 8
+    },
+    {
+      "value": "linear-gradient(135deg, rgba(31, 63, 214, 0.05) 0px, rgba(31, 63, 214, 0.05) 50%, rgba(255, 255, 255, 0) 50%), linear-gradient(45deg, rgb(255, 255, 255) 0px, rgb(255, 255, 255) 50%, rgb(238, 242, 252) 50%)",
+      "count": 3
+    },
+    {
+      "value": "linear-gradient(rgb(28, 69, 224) 0%, rgb(52, 102, 255) 62%, rgb(92, 132, 255) 100%)",
+      "count": 2
+    },
+    {
+      "value": "linear-gradient(rgb(28, 69, 224) 0%, rgb(52, 102, 255) 45%, rgb(125, 162, 255) 82%, rgb(184, 202, 255) 100%)",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgb(28, 69, 224), rgb(52, 102, 255) 60%, rgb(109, 148, 255))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgb(28, 69, 224) 0%, rgb(52, 102, 255) 48%, rgb(28, 69, 224) 100%)",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "15px",
+      "count": 20
+    },
+    {
+      "value": "16px",
+      "count": 15
+    },
+    {
+      "value": "999px",
+      "count": 14
+    },
+    {
+      "value": "26px",
+      "count": 9
+    },
+    {
+      "value": "10px 10px 0px 0px",
+      "count": 8
+    },
+    {
+      "value": "11px",
+      "count": 8
+    },
+    {
+      "value": "14px",
+      "count": 7
+    },
+    {
+      "value": "10px",
+      "count": 7
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(8, 24, 110, 0.55) 0px 18px 44px -18px",
+      "count": 20
+    },
+    {
+      "value": "rgba(31, 63, 214, 0.1) 0px 0px 0px 1px",
+      "count": 14
+    },
+    {
+      "value": "rgba(31, 63, 214, 0.1) 0px 0px 0px 1px, rgba(10, 30, 120, 0.6) 0px 30px 60px -46px",
+      "count": 8
+    },
+    {
+      "value": "rgba(5, 10, 50, 0.45) 0px -10px 40px -10px, rgba(255, 255, 255, 0.25) 0px 0px 0px 1px",
+      "count": 8
+    },
+    {
+      "value": "rgba(31, 63, 214, 0.12) 0px 0px 0px 1px",
+      "count": 4
+    },
+    {
+      "value": "rgba(10, 30, 120, 0.55) 0px 14px 30px -14px",
+      "count": 3
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://clevershot.app/brand/clevershot-tile.png",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "512x512",
+      "href": "https://clevershot.app/icon.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://clevershot.app/favicon-32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "16x16",
+      "href": "https://clevershot.app/favicon-16.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://clevershot.app/apple-touch-icon.png"
+    }
+  ],
+  "tech": [
+    "Next.js"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Screenshots that organise themselves."
+    },
+    {
+      "tag": "h2",
+      "text": "A real name. Before you look away."
+    },
+    {
+      "tag": "h2",
+      "text": "Every word, searchable. Even inside pictures."
+    },
+    {
+      "tag": "h2",
+      "text": "Take it your way. Exactly what you selected."
+    },
+    {
+      "tag": "h2",
+      "text": "It never leaves your Mac."
+    },
+    {
+      "tag": "h2",
+      "text": "And everything else."
+    },
+    {
+      "tag": "h2",
+      "text": "People said nice things."
+    },
+    {
+      "tag": "h2",
+      "text": "Try it free. Then pay once."
+    },
+    {
+      "tag": "h2",
+      "text": "Before your next ⇧⌘4."
+    },
+    {
+      "tag": "h2",
+      "text": "Every screenshot, named and found."
+    }
+  ],
+  "sections": 0,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://clevershot.app",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#f6f6f3",
+      "role": "background"
+    },
+    {
+      "hex": "#0a1032",
+      "role": "background"
+    },
+    {
+      "hex": "#0f1d6e",
+      "role": "background"
+    },
+    {
+      "hex": "#1f4ce7",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#3263fc",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#ccd8f9",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#1f4ce7",
+      "share": 0.241
+    },
+    {
+      "hex": "#3263fc",
+      "share": 0.171
+    },
+    {
+      "hex": "#4472fa",
+      "share": 0.127
+    },
+    {
+      "hex": "#2c5df8",
+      "share": 0.119
+    },
+    {
+      "hex": "#2956f0",
+      "share": 0.117
+    },
+    {
+      "hex": "#ccd8f9",
+      "share": 0.106
+    },
+    {
+      "hex": "#2251ed",
+      "share": 0.099
+    },
+    {
+      "hex": "#1d42cf",
+      "share": 0.02
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.png",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-11.jpg",
+    "scroll-12.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

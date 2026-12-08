@@ -1,0 +1,136 @@
+{
+  "url": "https://kevintngo.github.io/pocketling/",
+  "title": "Pocketling",
+  "lang": "en",
+  "description": "A glossy pocket toy that lives in your browser, with a little monster on its screen to feed, play with and put to bed.",
+  "themeColor": "#f3cdb8",
+  "og": {
+    "title": "Pocketling",
+    "description": "A glossy pocket toy that lives in your browser, with a little monster on its screen to feed, play with and put to bed.",
+    "image": "https://kevintngo.github.io/pocketling/og.jpg",
+    "siteName": "Pocketling"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 900
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(243, 205, 184)",
+        "weight": 1296000
+      }
+    ],
+    "text": [],
+    "border": []
+  },
+  "typography": {
+    "body": {
+      "family": "Times",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 0)",
+      "sample": ""
+    }
+  },
+  "fontFaces": [],
+  "loadedFontFamilies": [],
+  "cssVariables": {},
+  "buttons": [],
+  "gradients": [],
+  "radii": [],
+  "shadows": [],
+  "logo": null,
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://kevintngo.github.io/pocketling/favicon.svg"
+    },
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://kevintngo.github.io/pocketling/favicon-32.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": null,
+      "href": "https://kevintngo.github.io/pocketling/apple-touch-icon.png"
+    }
+  ],
+  "tech": [],
+  "headings": [],
+  "sections": 0,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://kevintngo.github.io/pocketling/",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#f3cdb8",
+      "role": "background"
+    },
+    {
+      "hex": "#80aa90",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#867b6d",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#acbba3",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#e8bea6",
+      "share": 0.256
+    },
+    {
+      "hex": "#eec4ab",
+      "share": 0.217
+    },
+    {
+      "hex": "#efc5ac",
+      "share": 0.216
+    },
+    {
+      "hex": "#80aa90",
+      "share": 0.112
+    },
+    {
+      "hex": "#867b6d",
+      "share": 0.096
+    },
+    {
+      "hex": "#f1cbb1",
+      "share": 0.051
+    },
+    {
+      "hex": "#acbba3",
+      "share": 0.048
+    },
+    {
+      "hex": "#dfcab2",
+      "share": 0.005
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

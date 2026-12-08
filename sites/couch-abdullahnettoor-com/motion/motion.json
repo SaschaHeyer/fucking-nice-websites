@@ -1,0 +1,688 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "lights-up",
+      "target": "div.room-glow",
+      "duration": 2000,
+      "delay": 2300,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "room-film",
+      "target": "div.room-glow",
+      "duration": 12000,
+      "delay": 3800,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "film",
+      "target": "i.lamp-film",
+      "duration": 12000,
+      "delay": 3800,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tv-grow",
+      "target": "div.device.tv",
+      "duration": "auto",
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "cu-h-drift",
+      "target": "div.h-drift",
+      "duration": 90000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "alternate"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "b",
+      "duration": 3000,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "span",
+      "duration": 440,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.4, 0, 1, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "span.h1-alt",
+      "duration": 1040,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "open",
+      "target": "p",
+      "duration": 450,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "cu-s-fade-in",
+      "css": "@keyframes cu-s-fade-in { 0% { opacity: 0; } }"
+    },
+    {
+      "name": "cu-s-warm",
+      "css": "@keyframes cu-s-warm { 0% { opacity: 0; transform: scale(0.8); } 30% { opacity: 1; } 100% { opacity: 0; transform: scale(1.5); } }"
+    },
+    {
+      "name": "cu-s-home-in",
+      "css": "@keyframes cu-s-home-in { 0% { opacity: 0; transform: translateY(calc(24 * var(--u))); } }"
+    },
+    {
+      "name": "cu-s-clock-rise",
+      "css": "@keyframes cu-s-clock-rise { 0% { transform: translateY(calc(24 * var(--u))); } }"
+    },
+    {
+      "name": "cu-s-check",
+      "css": "@keyframes cu-s-check { 0% { opacity: 0; filter: brightness(1.8); transform: scale(0.4); } }"
+    },
+    {
+      "name": "cu-s-fade",
+      "css": "@keyframes cu-s-fade { 0% { opacity: 0; } }"
+    },
+    {
+      "name": "cu-ls-drop",
+      "css": "@keyframes cu-ls-drop { 0% { opacity: 0; translate: -50% calc(-40 * var(--u)); } }"
+    },
+    {
+      "name": "cu-ls-blink",
+      "css": "@keyframes cu-ls-blink { 100% { visibility: hidden; } }"
+    },
+    {
+      "name": "cu-h-kenburns",
+      "css": "@keyframes cu-h-kenburns { 0% { transform: scale(1); } 100% { transform: scale(var(--home-pan-scale)); } }"
+    },
+    {
+      "name": "cu-h-drift",
+      "css": "@keyframes cu-h-drift { 100% { transform: translate(6%, 4%) scale(1.08); } }"
+    },
+    {
+      "name": "cu-h-in",
+      "css": "@keyframes cu-h-in { 0% { opacity: 0; } }"
+    },
+    {
+      "name": "cu-h-clock-drift",
+      "css": "@keyframes cu-h-clock-drift { 100% { transform: translate(calc(14 * var(--u)), calc(8 * var(--u))); } }"
+    },
+    {
+      "name": "cr-conn",
+      "css": "@keyframes cr-conn { 0% { left: -34%; } 100% { left: 100%; } }"
+    },
+    {
+      "name": "cr-rise",
+      "css": "@keyframes cr-rise { 0% { opacity: 0; transform: translateY(40px); } 100% { opacity: 1; transform: none; } }"
+    },
+    {
+      "name": "cr-spin",
+      "css": "@keyframes cr-spin { 100% { transform: rotate(360deg); } }"
+    },
+    {
+      "name": "lights-up",
+      "css": "@keyframes lights-up { 0% { opacity: 0.25; transform: scale(0.82); } }"
+    },
+    {
+      "name": "screen-on",
+      "css": "@keyframes screen-on { 0% { opacity: 1; } }"
+    },
+    {
+      "name": "film",
+      "css": "@keyframes film { 0%, 100% { opacity: 0; } 22% { opacity: 0.55; } 38% { opacity: 0.2; } 55% { opacity: 0.7; } 78% { opacity: 0.1; } }"
+    },
+    {
+      "name": "room-film",
+      "css": "@keyframes room-film { 0%, 100% { opacity: 1; } 22% { opacity: 0.82; } 55% { opacity: 0.9; } 78% { opacity: 1.05; } }"
+    },
+    {
+      "name": "ping",
+      "css": "@keyframes ping { 0% { opacity: 0.9; transform: scale(1); } 100% { opacity: 0; transform: scale(3.2); } }"
+    },
+    {
+      "name": "wm-in",
+      "css": "@keyframes wm-in { 0% { opacity: 0; transform: translateY(16px); } }"
+    },
+    {
+      "name": "wm-fade",
+      "css": "@keyframes wm-fade { 100% { opacity: 0; } }"
+    },
+    {
+      "name": "back-up",
+      "css": "@keyframes back-up { 0% { opacity: 0; transform: translateY(10%) scaleY(0.55); } }"
+    },
+    {
+      "name": "expose",
+      "css": "@keyframes expose { 0% { opacity: 0; } 35% { opacity: 0.22; } }"
+    },
+    {
+      "name": "bloom",
+      "css": "@keyframes bloom { 0% { opacity: 0; transform: scale(0.82); } 70% { opacity: 1; transform: scale(1.05); } 100% { opacity: 0.9; transform: scale(1); } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".cu .g-back:hover:not(:disabled)",
+      "css": "color: var(--text-primary);"
+    },
+    {
+      "selector": ".nav nav a:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08);"
+    },
+    {
+      "selector": ".menu summary:hover, .menu[open] summary",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08);"
+    },
+    {
+      "selector": ".menu-list a:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08);"
+    },
+    {
+      "selector": ".link-quiet:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.08);"
+    },
+    {
+      "selector": ".btn-primary:hover",
+      "css": "transform: translateY(-2px);"
+    },
+    {
+      "selector": ".btn-primary:hover::after",
+      "css": "transition: transform .9s var(--ease); transform: translate(110%);"
+    },
+    {
+      "selector": ".btn-ghost:hover",
+      "css": "background: rgba(255, 255, 255, 0.12); transform: translateY(-2px);"
+    },
+    {
+      "selector": ".sub:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".pill:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(60, 60, 66, 0.6);"
+    },
+    {
+      "selector": ".pill:hover .i",
+      "css": "transform: translate(3px);"
+    },
+    {
+      "selector": ".win-chip:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.06);"
+    },
+    {
+      "selector": ".win-chip:hover .i",
+      "css": "transform: translateY(2px);"
+    },
+    {
+      "selector": ".fl-skip:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.12);"
+    },
+    {
+      "selector": ".more-apps a:hover",
+      "css": "color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".more-apps a:hover .i",
+      "css": "transform: translate(3px);"
+    },
+    {
+      "selector": ".why-letter a:hover, .why-coffee a:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".seq-steps button:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.05);"
+    },
+    {
+      "selector": ".replay:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(60, 60, 66, 0.6);"
+    },
+    {
+      "selector": ".step:hover .inst-drag",
+      "css": "translate: 0px 1.6cqw;"
+    },
+    {
+      "selector": ".road-col li a:hover",
+      "css": "color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": "summary:hover",
+      "css": "color: var(--amber-3);"
+    },
+    {
+      "selector": ".foot nav a:hover",
+      "css": "color: rgb(255, 255, 255); text-underline-offset: 4px; text-decoration: underline;"
+    },
+    {
+      "selector": ".social a:hover",
+      "css": "color: rgb(255, 255, 255); background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.18);"
+    },
+    {
+      "selector": ".legal a:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".lv-back:hover, .lv-back:focus-visible",
+      "css": "color: rgb(0, 0, 0); background: rgb(255, 255, 255); transform: scale(1.06);"
+    },
+    {
+      "selector": ".spot:hover::before",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".step:hover",
+      "css": "transform: translateY(-4px);"
+    },
+    {
+      "selector": ".step:hover .n",
+      "css": "transform: scale(1.09);"
+    },
+    {
+      "selector": ".btn:hover, .btn:active, .btn.is-pressed, .pill:active, .pill:hover .i, .win-chip:hover .i, .nav nav a:active, .link-quiet:active, .seq-steps button:active, sum",
+      "css": "transform: none !important;"
+    },
+    {
+      "selector": ".step:hover .inst-drag",
+      "css": "translate: none !important;"
+    }
+  ],
+  "hoverRuleCount": 31,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+      "count": 23
+    },
+    {
+      "value": "transform, box-shadow 0.38s, 0.38s cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+      "count": 16
+    },
+    {
+      "value": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1)",
+      "count": 14
+    },
+    {
+      "value": "transform, color 0.38s, 0.3s cubic-bezier(0.16, 1, 0.3, 1), ease",
+      "count": 12
+    },
+    {
+      "value": "color 0.2s ease",
+      "count": 8
+    },
+    {
+      "value": "color, background, border-color 0.2s, 0.2s, 0.2s ease, ease, ease",
+      "count": 8
+    },
+    {
+      "value": "transform 0.38s cubic-bezier(0.16, 1, 0.3, 1)",
+      "count": 6
+    },
+    {
+      "value": "background, color, transform 0.2s, 0.2s, 0.12s ease, ease, ease",
+      "count": 5
+    },
+    {
+      "value": "transform, background, color 0.38s, 0.25s, 0.25s cubic-bezier(0.16, 1, 0.3, 1), ease, ease",
+      "count": 4
+    },
+    {
+      "value": "transform, color, opacity 0.38s, 0.3s, 0.45s cubic-bezier(0.16, 1, 0.3, 1), ease, cubic-bezier(0.16, 1, 0.3, 1)",
+      "count": 4
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [
+    {
+      "value": "--fl-track",
+      "count": 1
+    }
+  ],
+  "stickyElements": 2,
+  "libraries": [],
+  "canvases": [],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "wheel": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "pointerdown": [
+        "window",
+        "div.cu.lv-home",
+        "div.tv-screen.slot"
+      ],
+      "keydown": [
+        "window",
+        "div.lv"
+      ],
+      "scroll": [
+        "window"
+      ],
+      "click": [
+        "window",
+        "button.fl-skip",
+        "div.h-row",
+        "button.lv-back",
+        "button.lv-libhome",
+        "div.fl-remote-wrap",
+        "document",
+        "button",
+        "button.replay",
+        "summary"
+      ],
+      "focusin": [
+        "window",
+        "section#top.hero",
+        "div.h-row"
+      ],
+      "resize": [
+        "window"
+      ],
+      "orientationchange": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "change": [
+        "MediaQueryList"
+      ],
+      "pointerenter": [
+        "h1",
+        "a"
+      ],
+      "pointerleave": [
+        "h1",
+        "section#top.hero.playing",
+        "nav"
+      ],
+      "focusout": [
+        "section#top.hero"
+      ],
+      "visibilitychange": [
+        "document"
+      ],
+      "blur": [
+        "window"
+      ],
+      "pointermove": [
+        "div.h-row",
+        "div.tv-screen.slot",
+        "section#top.hero.playing",
+        "div.panel.reveal",
+        "li.step.reveal",
+        "div.dl-card.reveal",
+        "div#windows.win.reveal"
+      ],
+      "load": [
+        "window",
+        "iframe.lv-frame"
+      ],
+      "hashchange": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "pointerup": [
+        "window"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mousedown": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ],
+      "dblclick": [
+        "window"
+      ],
+      "contextmenu": [
+        "window"
+      ],
+      "focus": [
+        "iframe.lv-frame"
+      ]
+    },
+    "raf": 1210,
+    "contexts": [
+      "2d 777x278",
+      "2d 725x96",
+      "2d 32x32"
+    ],
+    "observers": {
+      "IntersectionObserver": 10,
+      "MutationObserver": 2,
+      "ResizeObserver": 1
+    }
+  },
+  "idleChangePct": 8.3,
+  "idleChangeBox": [
+    361,
+    86,
+    1079,
+    833
+  ],
+  "requestAnimationFramePerSecond": 0.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.07,
+      "farChangePct": 0.02
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Early release · Free and open source",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 3.18,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(235, 235, 245, 0.74)",
+          "rgb(255, 255, 255)"
+        ],
+        "backgroundColor": [
+          "rgba(44, 44, 48, 0.46)",
+          "rgba(60, 60, 66, 0.6)"
+        ],
+        "outline": [
+          "rgba(235, 235, 245, 0.74) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Get Couch, pay what you want",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 8.93,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "transform": [
+          "none",
+          "matrix(1, 0, 0, 1, 0, -2)"
+        ]
+      }
+    },
+    {
+      "label": "or download free from GitHub",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 7.55,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(235, 235, 245, 0.74)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgba(235, 235, 245, 0.74)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgba(235, 235, 245, 0.74) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "DIV",
+      "tag": "div",
+      "scrollY": 900,
+      "pixelChangePct": 53.41,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "transform": [
+          "none",
+          "matrix(1.09, 0, 0, 1.09, 0, -3.77136)"
+        ],
+        "boxShadow": [
+          "rgba(0, 0, 0, 0.35) 0px 5.7666px 17.2998px 0px",
+          "rgba(0, 0, 0, 0.6) 0px 20.7598px 34.5996px 0px"
+        ]
+      }
+    },
+    {
+      "label": "Open YouTube: Movie night on your Mac. Y",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Open Netflix",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 17.62,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Open the Library",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 13.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Continue Big Buck Bunny (2008), 7 min le",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 31.35,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Skip",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "1 The Screen shows a QR code",
+      "tag": "button",
+      "scrollY": 3600,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.0
+    ],
+    "scroll": [
+      8.0,
+      25.2
+    ]
+  },
+  "recordedFrames": 1253,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

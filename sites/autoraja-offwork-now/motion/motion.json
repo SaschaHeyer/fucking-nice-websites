@@ -1,0 +1,455 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "grain",
+      "target": "div#stage.stage",
+      "duration": 500,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "riseC",
+      "target": "article.hcard.hc2",
+      "duration": 500,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "rise",
+      "css": "@keyframes rise { 0% { opacity: 0; transform: translateY(14px); } }"
+    },
+    {
+      "name": "train",
+      "css": "@keyframes train { 0% { transform: translateX(-800px); } 100% { transform: translateX(5800px); } }"
+    },
+    {
+      "name": "idle",
+      "css": "@keyframes idle { 50% { transform: translateY(-1px); } }"
+    },
+    {
+      "name": "bump",
+      "css": "@keyframes bump { 50% { transform: translateY(-2px); } }"
+    },
+    {
+      "name": "honk",
+      "css": "@keyframes honk { 25% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }"
+    },
+    {
+      "name": "drift",
+      "css": "@keyframes drift { 100% { transform: translateX(80px); } }"
+    },
+    {
+      "name": "flap",
+      "css": "@keyframes flap { 50% { transform: scaleY(0.6) translateY(2px); } }"
+    },
+    {
+      "name": "pop",
+      "css": "@keyframes pop { 0% { opacity: 0; transform: translateY(8px) scale(0.8); } }"
+    },
+    {
+      "name": "popup",
+      "css": "@keyframes popup { 0% { opacity: 0; transform: translateY(-6px); } 20% { opacity: 1; transform: none; } 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(10px); } }"
+    },
+    {
+      "name": "riseC",
+      "css": "@keyframes riseC { 0% { opacity: 0; transform: translate(-50%, 14px); } 100% { opacity: 1; transform: translate(-50%, 0px); } }"
+    },
+    {
+      "name": "grain",
+      "css": "@keyframes grain { 0% { background-position: 0px 0px; } 25% { background-position: -40px 30px; } 50% { background-position: 30px -50px; } 75% { background-position: -20px -10px; } 100% { background-position: 0px 0px; } }"
+    },
+    {
+      "name": "sheet",
+      "css": "@keyframes sheet { 0% { transform: translateY(100%); } }"
+    },
+    {
+      "name": "rcIn",
+      "css": "@keyframes rcIn { 0% { opacity: 0; transform: translateY(16px) scale(0.98); } }"
+    },
+    {
+      "name": "wavein",
+      "css": "@keyframes wavein { 0% { transform: scale(0.6); opacity: 0; } 60% { transform: scale(1.08); opacity: 1; } 100% { transform: none; } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".go:hover",
+      "css": "background: var(--ink); color: var(--white);"
+    },
+    {
+      "selector": ".go.ink:hover",
+      "css": "background: var(--red); color: var(--ink);"
+    },
+    {
+      "selector": ".link:hover",
+      "css": "color: var(--red);"
+    },
+    {
+      "selector": ".hlinks button:hover",
+      "css": "color: var(--red);"
+    },
+    {
+      "selector": ".ghost:hover",
+      "css": "color: var(--red); box-shadow: inset 0 0 0 1px var(--red);"
+    },
+    {
+      "selector": ".ghost:hover",
+      "css": "box-shadow: none;"
+    },
+    {
+      "selector": ".hc-links button:hover",
+      "css": "color: var(--red);"
+    },
+    {
+      "selector": ".sd-cells button:hover",
+      "css": "color: var(--red);"
+    },
+    {
+      "selector": ".made:hover",
+      "css": "color: var(--red);"
+    },
+    {
+      "selector": ".jn-go:hover",
+      "css": "background: var(--white);"
+    },
+    {
+      "selector": ".owsheet .jn-go:hover",
+      "css": "background: var(--white); color: var(--ink);"
+    },
+    {
+      "selector": ".made:hover",
+      "css": "background: var(--red); color: var(--ink);"
+    },
+    {
+      "selector": ".skipq:hover:not(:disabled)",
+      "css": "border-color: var(--red);"
+    },
+    {
+      "selector": ".go:hover, .rwrap .go.wide:hover, .sd2 .sd-share:hover",
+      "css": "background: var(--red); color: var(--white);"
+    },
+    {
+      "selector": ".go:hover span[aria-hidden]",
+      "css": "transform: translateX(4px);"
+    },
+    {
+      "selector": ".drop .jn-go:hover",
+      "css": "background: rgb(42, 44, 48);"
+    },
+    {
+      "selector": ".dr-s .made:hover",
+      "css": "background: rgb(42, 44, 48); color: var(--white);"
+    },
+    {
+      "selector": ".rwrap .claim:hover",
+      "css": "border-color: var(--red); color: var(--red);"
+    }
+  ],
+  "hoverRuleCount": 18,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "background, color 0.18s, 0.18s cubic-bezier(0.215, 0.61, 0.355, 1), cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "count": 1
+    },
+    {
+      "value": "transform 0.18s cubic-bezier(0.215, 0.61, 0.355, 1)",
+      "count": 1
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [
+    "three.js"
+  ],
+  "canvases": [
+    {
+      "size": "1440x828",
+      "position": "absolute",
+      "zIndex": "0",
+      "fullBleed": true
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "visibilitychange": [
+        "document",
+        "window"
+      ],
+      "click": [
+        "document",
+        "window"
+      ],
+      "popstate": [
+        "window"
+      ],
+      "focus": [
+        "window"
+      ],
+      "blur": [
+        "window"
+      ],
+      "scroll": [
+        "window",
+        "VisualViewport"
+      ],
+      "beforeunload": [
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "load": [
+        "window"
+      ],
+      "prerenderingchange": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "keydown": [
+        "window",
+        "document"
+      ],
+      "resize": [
+        "VisualViewport",
+        "window"
+      ],
+      "submit": [
+        "document"
+      ],
+      "webglcontextlost": [
+        "canvas"
+      ],
+      "webglcontextrestored": [
+        "canvas"
+      ],
+      "webglcontextcreationerror": [
+        "canvas"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "pointerdown": [
+        "window"
+      ],
+      "pointerup": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mousedown": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ],
+      "dblclick": [
+        "window"
+      ],
+      "contextmenu": [
+        "window"
+      ]
+    },
+    "raf": 632,
+    "contexts": [
+      "2d 256x256",
+      "2d 128x128",
+      "2d 512x512",
+      "2d 64x16",
+      "2d 16x32",
+      "2d 64x64",
+      "2d 128x256",
+      "2d 32x512",
+      "2d 256x32",
+      "2d 64x128",
+      "2d 256x72",
+      "2d 128x64",
+      "2d 202x332",
+      "2d 404x408",
+      "2d 396x536",
+      "2d 348x664",
+      "2d 380x408",
+      "2d 388x664",
+      "2d 320x664",
+      "2d 400x280"
+    ],
+    "observers": {
+      "ResizeObserver": 1,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 4.63,
+  "idleChangeBox": [
+    0,
+    36,
+    1440,
+    868
+  ],
+  "requestAnimationFramePerSecond": 59.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.89,
+      "farChangePct": 13.11
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 22.1,
+      "farChangePct": 9.98
+    }
+  ],
+  "reactsToCursor": true,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "ROUTE #001 · 08.12.26 ಆಟೋ ರಾಜ Auto Raja.",
+      "tag": "article",
+      "scrollY": 0,
+      "pixelChangePct": 0.7,
+      "ambientChangePct": 0.43,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Play today's route →",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 2.82,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(16, 16, 16)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(16, 16, 16)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(16, 16, 16) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "PRACTICE",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 2.93,
+      "ambientChangePct": 0.86,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(228, 230, 234)",
+          "rgb(255, 45, 10)"
+        ],
+        "borderColor": [
+          "rgb(228, 230, 234)",
+          "rgb(255, 45, 10)"
+        ],
+        "outline": [
+          "rgb(228, 230, 234) none 3px",
+          "rgb(255, 45, 10) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "HOW TO PLAY",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.73,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(228, 230, 234)",
+          "rgb(255, 45, 10)"
+        ],
+        "borderColor": [
+          "rgb(228, 230, 234) rgb(228, 230, 234) rgb(228, 230, 234) rgb(42, 44, 48)",
+          "rgb(255, 45, 10) rgb(255, 45, 10) rgb(255, 45, 10) rgb(42, 44, 48)"
+        ],
+        "outline": [
+          "rgb(228, 230, 234) none 3px",
+          "rgb(255, 45, 10) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "ALBUM",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.67,
+      "ambientChangePct": 0.69,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(228, 230, 234)",
+          "rgb(255, 45, 10)"
+        ],
+        "borderColor": [
+          "rgb(228, 230, 234) rgb(228, 230, 234) rgb(228, 230, 234) rgb(42, 44, 48)",
+          "rgb(255, 45, 10) rgb(255, 45, 10) rgb(255, 45, 10) rgb(42, 44, 48)"
+        ],
+        "outline": [
+          "rgb(228, 230, 234) none 3px",
+          "rgb(255, 45, 10) none 3px"
+        ]
+      }
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      12.4
+    ],
+    "scroll": [
+      12.4,
+      13.2
+    ]
+  },
+  "recordedFrames": 403,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

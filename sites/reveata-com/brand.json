@@ -1,0 +1,864 @@
+{
+  "url": "https://reveata.com/",
+  "title": "Reveata · Revenue-first web analytics",
+  "lang": "en",
+  "description": "Web analytics that shows which traffic turns into revenue.",
+  "themeColor": "#F7F5F0",
+  "og": {
+    "title": "Reveata · Revenue-first web analytics",
+    "description": "Web analytics that shows which traffic turns into revenue.",
+    "image": "https://reveata.com/opengraph-image-1jdwle?255c692e9140965a",
+    "siteName": "Reveata"
+  },
+  "generator": null,
+  "colorScheme": "light",
+  "page": {
+    "width": 1440,
+    "height": 11489
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(247, 245, 240)",
+        "weight": 32094185
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 21495973
+      },
+      {
+        "color": "rgb(239, 235, 227)",
+        "weight": 4403025
+      },
+      {
+        "color": "rgb(29, 36, 24)",
+        "weight": 1296000
+      },
+      {
+        "color": "rgb(255, 254, 251)",
+        "weight": 656100
+      },
+      {
+        "color": "color(srgb 0.231373 0.356863 0.858824 / 0.07)",
+        "weight": 277923
+      },
+      {
+        "color": "rgb(243, 240, 234)",
+        "weight": 166992
+      },
+      {
+        "color": "rgb(27, 25, 22)",
+        "weight": 134654
+      },
+      {
+        "color": "rgba(12, 16, 10, 0.22)",
+        "weight": 82080
+      },
+      {
+        "color": "rgb(76, 110, 245)",
+        "weight": 68897
+      },
+      {
+        "color": "rgb(232, 89, 12)",
+        "weight": 52272
+      },
+      {
+        "color": "rgba(30, 30, 30, 0.88)",
+        "weight": 23520
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(227, 221, 210)",
+        "weight": 3613
+      },
+      {
+        "color": "rgb(107, 100, 91)",
+        "weight": 3098
+      },
+      {
+        "color": "rgb(27, 25, 22)",
+        "weight": 2001
+      },
+      {
+        "color": "rgb(87, 81, 74)",
+        "weight": 1049
+      },
+      {
+        "color": "rgb(59, 91, 219)",
+        "weight": 526
+      },
+      {
+        "color": "rgb(69, 64, 58)",
+        "weight": 241
+      },
+      {
+        "color": "rgb(185, 62, 11)",
+        "weight": 142
+      },
+      {
+        "color": "rgb(255, 250, 240)",
+        "weight": 123
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 103
+      },
+      {
+        "color": "rgb(36, 111, 219)",
+        "weight": 72
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(0, 0, 0, 0.06)",
+        "weight": 120
+      },
+      {
+        "color": "rgb(231, 226, 217)",
+        "weight": 50
+      },
+      {
+        "color": "rgb(217, 211, 200)",
+        "weight": 28
+      },
+      {
+        "color": "rgb(236, 232, 224)",
+        "weight": 26
+      },
+      {
+        "color": "color(srgb 0.231373 0.356863 0.858824 / 0.14)",
+        "weight": 13
+      },
+      {
+        "color": "rgba(30, 33, 65, 0.08)",
+        "weight": 6
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "\"Fraunces Variable\", Fraunces, \"Iowan Old Style\", \"Palatino Linotype\", Georgia, serif",
+      "size": "99px",
+      "weight": "460",
+      "lineHeight": "99px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(43, 32, 24)",
+      "sample": "Simple, deep revenue analytics."
+    },
+    "h2": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "22px",
+      "weight": "700",
+      "lineHeight": "33px",
+      "letterSpacing": "-0.44px",
+      "transform": "none",
+      "color": "rgb(27, 25, 22)",
+      "sample": "New: two-factor sign-in"
+    },
+    "h3": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "11px",
+      "weight": "600",
+      "lineHeight": "15.4px",
+      "letterSpacing": "1.54px",
+      "transform": "uppercase",
+      "color": "rgb(107, 100, 91)",
+      "sample": "CODE"
+    },
+    "p": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "20.88px",
+      "weight": "500",
+      "lineHeight": "31.32px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 250, 240)",
+      "sample": "Reveata ties every sale back to the visitor, page and channel that brought it in. Clear web analytics, built around reve"
+    },
+    "a": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "22.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Skip to content"
+    },
+    "button": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "18px",
+      "weight": "600",
+      "lineHeight": "27px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Add my website →"
+    },
+    "nav a": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 250, 242)",
+      "sample": "Pricing"
+    },
+    "body": {
+      "family": "Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "22.5px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(27, 25, 22)",
+      "sample": "Skip to content Reveata Pricing FAQ MCP Log in Start 7-day free trial Simple, deep revenue analytics. Reveata ties every"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "GeistMono",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "GeistSans",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "GeistSans Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Caveat Variable",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Caveat Variable",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Caveat Variable",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Caveat Variable",
+      "weight": "400 700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fraunces Variable",
+      "weight": "100 900",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Google Sans Flex Variable",
+      "weight": "1 1000",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "GeistMono",
+    "GeistSans",
+    "GeistSans Fallback",
+    "Caveat Variable",
+    "Fraunces Variable",
+    "IBM Plex Mono",
+    "Google Sans Flex Variable"
+  ],
+  "cssVariables": {
+    "--dt-page": "#f7f5f0",
+    "--dt-card": "#fff",
+    "--dt-raised": "#fff",
+    "--dt-subtle": "#f3f0ea",
+    "--dt-subtle-2": "#efebe4",
+    "--dt-border": "#e7e2d9",
+    "--dt-border-strong": "#d9d3c8",
+    "--dt-input-border": "#958d81",
+    "--dt-ink": "#1b1916",
+    "--dt-body": "#45403a",
+    "--dt-muted": "#6b645b",
+    "--dt-faint": "#958d81",
+    "--dt-placeholder": "#736c62",
+    "--dt-on-ink": "#fff",
+    "--dt-primary-bg": "#1b1916",
+    "--dt-primary-fg": "#fff",
+    "--dt-primary-hover": "#33302b",
+    "--dt-accent": "#3b5bdb",
+    "--dt-accent-strong": "#2b44b0",
+    "--dt-accent-soft": "#eef2ff",
+    "--dt-accent-soft-border": "#c5d0f5",
+    "--dt-accent-on-soft": "#1e3a9e",
+    "--dt-accent-soft-strong": "#dce4ff",
+    "--dt-visitors": "#3b5bdb",
+    "--dt-visitors-soft": "#c5d0f5",
+    "--dt-revenue": "#e8590c",
+    "--dt-revenue-text": "#c2410c",
+    "--dt-positive": "#2b8a3e",
+    "--dt-positive-text": "#237032",
+    "--dt-on-positive": "#fff",
+    "--dt-positive-soft": "#ebf8ee",
+    "--dt-positive-border": "#bfe3cd",
+    "--dt-negative": "#c92a2a",
+    "--dt-negative-text": "#b42318",
+    "--dt-on-negative": "#fff",
+    "--dt-negative-soft": "#fff0f0",
+    "--dt-negative-border": "#f5c2c2",
+    "--dt-warning": "#9a4d00",
+    "--dt-warning-text": "#6b3500",
+    "--dt-warning-soft": "#fff8eb",
+    "--dt-warning-border": "#f5d9a8",
+    "--dt-switch-off": "#958d81",
+    "--dt-switch-on": "#3b5bdb",
+    "--dt-knob": "#fff",
+    "--dt-code-bg": "#1b1916",
+    "--dt-code-fg": "#f1ede6",
+    "--dt-skeleton": "#efebe4",
+    "--dt-overlay": "#1b19168c",
+    "--dt-tooltip-bg": "#1b1916",
+    "--dt-tooltip-fg": "#fff",
+    "--dt-tooltip-positive": "#4cc27a",
+    "--dt-tooltip-negative": "#ff8787",
+    "--dt-toast-bg": "#1b1916",
+    "--dt-toast-fg": "#fff",
+    "--dt-toast-action": "#f7a35c",
+    "--dt-banner-warn-bg": "#fff9db",
+    "--dt-banner-warn-border": "#ffe066",
+    "--dt-banner-warn-fg": "#5c4813",
+    "--dt-banner-warn-dot": "#f59f00",
+    "--dt-banner-err-bg": "#fff5f5",
+    "--dt-banner-err-border": "#ffc9c9",
+    "--dt-banner-err-fg": "#8f1d1d",
+    "--dt-banner-err-dot": "#c92a2a",
+    "--dt-banner-info-bg": "#eef2ff",
+    "--dt-banner-info-border": "#c5d0f5",
+    "--dt-banner-info-fg": "#22348f",
+    "--dt-banner-info-dot": "#3b5bdb",
+    "--dt-banner-ok-bg": "#ebfbee",
+    "--dt-banner-ok-border": "#b2f2bb",
+    "--dt-banner-ok-fg": "#1e6b2e",
+    "--dt-banner-ok-dot": "#37b24d",
+    "--dt-focus": "#3b5bdb",
+    "--dt-shadow-sm": "0 1px 2px #1b19160f",
+    "--dt-shadow-md": "0 12px 32px #1b19160f",
+    "--dt-shadow-lg": "0 20px 40px #1b191629",
+    "--dt-shadow-xl": "0 24px 64px #0000004d",
+    "--dt-font": "\"Geist\", \"GeistSans\", \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "--dt-mono": "\"Geist Mono\", \"GeistMono\", ui-monospace, SFMono-Regular, Roboto Mono, Menlo, Monaco, Liberation Mono, DejaVu Sans Mono, Courier New, monospace, ui-monospace, \"SF Mono\", Menlo, monospace",
+    "--dt-radius-sm": "8px",
+    "--dt-radius": "10px",
+    "--dt-radius-md": "12px",
+    "--dt-radius-lg": "16px",
+    "--dt-radius-xl": "18px",
+    "--dt-btn-sheen": "linear-gradient(#ffffff1f, #0000)",
+    "--dt-btn-lift": "inset 0 1px 0 #ffffff42, inset 0 -2px 1px #00000024, 0 1px 2px #00000024",
+    "--dt-btn-lift-soft": "inset 0 1px 0 #ffffff8c, 0 1px 2px #00000012",
+    "--site-indigo": "#3b5bdb",
+    "--site-blue": "#1971c2",
+    "--site-teal": "#0b7285",
+    "--site-green": "#2b8a3e",
+    "--site-olive": "#5c7a0d",
+    "--site-rose": "#c2255c",
+    "--site-violet": "#6741d9",
+    "--site-graphite": "#534f47",
+    "--mk-cta": "#4c6ef5",
+    "--mk-cta-border": "#3f5fe0",
+    "--mk-cta-hover": "#5a7af7",
+    "--px-bg": "#f7f5f0",
+    "--px-band": "#efebe3",
+    "--px-card": "#fff",
+    "--px-card2": "#f3f0ea",
+    "--px-line": "#e7e2d9",
+    "--px-line2": "#d9d3c8",
+    "--px-ink": "#1b1916",
+    "--px-body": "#45403a",
+    "--px-muted": "#6b645b",
+    "--px-blue": "#3b5bdb",
+    "--px-blue-soft": "#e8edfc",
+    "--px-orange": "#e8590c",
+    "--px-orange-text": "#b93e0b",
+    "--px-orange-soft": "#fcebdd",
+    "--px-inv-bg": "#1b1916",
+    "--px-inv-fg": "#fff",
+    "--px-shadow": "#1b19161a",
+    "--px-mono": "\"Geist Mono\", \"GeistMono\", ui-monospace, SFMono-Regular, Roboto Mono, Menlo, Monaco, Liberation Mono, DejaVu Sans Mono, Courier New, monospace, ui-monospace, \"SF Mono\", Menlo, monospace"
+  },
+  "buttons": [
+    {
+      "text": "Add my website →",
+      "background": "rgb(76, 110, 245)",
+      "backgroundImage": "linear-gradient(rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0))",
+      "color": "rgb(255, 255, 255)",
+      "radius": "12px",
+      "padding": "0px 24px",
+      "font": "600 18px Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "border": "1px solid rgb(63, 95, 224)",
+      "shadow": "rgba(76, 110, 245, 0.7) 0px 10px 28px -12px"
+    },
+    {
+      "text": "explorer",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(59, 91, 219)",
+      "radius": "0px",
+      "padding": "0px 2px",
+      "font": "600 19px Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "border": "0px none rgb(59, 91, 219)",
+      "shadow": null
+    },
+    {
+      "text": "Plucky Stoat",
+      "background": "rgb(252, 235, 221)",
+      "backgroundImage": null,
+      "color": "rgb(27, 25, 22)",
+      "radius": "999px",
+      "padding": "0px 12px 0px 6px",
+      "font": "600 13px Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "border": "1px solid rgb(232, 89, 12)",
+      "shadow": null
+    },
+    {
+      "text": "Witty Wren",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(69, 64, 58)",
+      "radius": "999px",
+      "padding": "0px 12px 0px 6px",
+      "font": "600 13px Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "shadow": null
+    },
+    {
+      "text": "Fern Heron",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(69, 64, 58)",
+      "radius": "999px",
+      "padding": "0px 12px 0px 6px",
+      "font": "600 13px Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "shadow": null
+    },
+    {
+      "text": "The problem",
+      "background": "rgb(21, 22, 31)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "14px",
+      "padding": "0px 14px",
+      "font": "550 15.5px \"Google Sans Flex Variable\", \"Google Sans Flex\", \"Google Sans\", Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, sans-serif",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "shadow": null
+    },
+    {
+      "text": "Set up",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(59, 63, 92)",
+      "radius": "14px",
+      "padding": "0px 14px",
+      "font": "550 15.5px \"Google Sans Flex Variable\", \"Google Sans Flex\", \"Google Sans\", Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, sans-serif",
+      "border": "1px solid rgb(231, 226, 217)",
+      "shadow": null
+    },
+    {
+      "text": "See what earns",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(59, 63, 92)",
+      "radius": "14px",
+      "padding": "0px 14px",
+      "font": "550 15.5px \"Google Sans Flex Variable\", \"Google Sans Flex\", \"Google Sans\", Geist, GeistSans, \"GeistSans Fallback\", system-ui, -apple-system, \"Segoe UI\", sans-serif, sans-serif",
+      "border": "1px solid rgb(231, 226, 217)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0))",
+      "count": 6
+    },
+    {
+      "value": "radial-gradient(circle, rgba(0, 0, 0, 0) 36%, rgba(10, 12, 8, 0.34) 100%), radial-gradient(circle at 50% 42%, rgba(8, 14, 10, 0.28) 0%, rgba(8, 14, 10, 0) 62%), linear-gradient(rgba(8, 14, 10, 0.22), rgba(8, 14, 10, 0.22)), url(\"https://reveata.com/hero/waterfall.jpg\")",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(34% 48% at 28% 52%, rgba(120, 145, 255, 0.46), rgba(0, 0, 0, 0) 70%), radial-gradient(34% 48% at 72% 52%, rgba(255, 170, 120, 0.42), rgba(0, 0, 0, 0) 70%), radial-gradient(50% 40% at 50% 70%, rgba(120, 145, 255, 0.46), rgba(0, 0, 0, 0) 75%)",
+      "count": 1
+    },
+    {
+      "value": "repeating-linear-gradient(90deg, rgb(231, 226, 217) 0px, rgb(231, 226, 217) 1.5px, rgba(0, 0, 0, 0) 1.5px, rgba(0, 0, 0, 0) 8px)",
+      "count": 1
+    },
+    {
+      "value": "repeating-linear-gradient(90deg, rgb(27, 25, 22) 0px, rgb(27, 25, 22) 1.5px, rgba(0, 0, 0, 0) 1.5px, rgba(0, 0, 0, 0) 8px)",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "16px",
+      "count": 120
+    },
+    {
+      "value": "11px",
+      "count": 120
+    },
+    {
+      "value": "999px",
+      "count": 49
+    },
+    {
+      "value": "14px",
+      "count": 39
+    },
+    {
+      "value": "3px 3px 0px 0px",
+      "count": 30
+    },
+    {
+      "value": "5px",
+      "count": 20
+    },
+    {
+      "value": "6px",
+      "count": 12
+    },
+    {
+      "value": "10px",
+      "count": 11
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px",
+      "count": 120
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.06) 0px 0px 0px 1px, rgba(0, 0, 0, 0.08) 0px 3px 8px 0px",
+      "count": 120
+    },
+    {
+      "value": "rgb(232, 89, 12) 0px 0px 0px 1px inset",
+      "count": 6
+    },
+    {
+      "value": "rgba(30, 33, 65, 0.28) 0px 14px 30px -16px",
+      "count": 6
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.3) 0px 1px 0px 0px inset, rgba(10, 30, 120, 0.16) 0px -2px 1px 0px inset, rgba(0, 0, 0, 0.14) 0px 1px 2px 0px",
+      "count": 3
+    },
+    {
+      "value": "rgba(27, 25, 22, 0.1) 0px 12px 30px 0px",
+      "count": 2
+    }
+  ],
+  "logo": {
+    "kind": "svg",
+    "svg": "saved to assets/logo.svg"
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "48x48",
+      "href": "https://reveata.com/favicon.ico?favicon.1ccynk-ya104j.ico"
+    },
+    {
+      "rel": "icon",
+      "sizes": "any",
+      "href": "https://reveata.com/icon.svg?icon.40wixie8cl6b8.svg"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://reveata.com/apple-icon.png?apple-icon.3m031u8_j_0rm.png"
+    }
+  ],
+  "tech": [
+    "Next.js",
+    "Squarespace"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Simple, deep revenue analytics."
+    },
+    {
+      "tag": "h2",
+      "text": "New: two-factor sign-in"
+    },
+    {
+      "tag": "h2",
+      "text": "Set it up once. See what earns from day one."
+    },
+    {
+      "tag": "h2",
+      "text": "Works with your favorite tools"
+    },
+    {
+      "tag": "h2",
+      "text": "Pricing that follows your traffic"
+    },
+    {
+      "tag": "h2",
+      "text": "How Reveata compares with Google Analytics"
+    },
+    {
+      "tag": "h2",
+      "text": "Who gets the credit for $12?"
+    },
+    {
+      "tag": "h2",
+      "text": "FAQ"
+    },
+    {
+      "tag": "h2",
+      "text": "Product"
+    },
+    {
+      "tag": "h2",
+      "text": "Developers"
+    },
+    {
+      "tag": "h2",
+      "text": "Resources"
+    },
+    {
+      "tag": "h2",
+      "text": "Compare"
+    }
+  ],
+  "sections": 16,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://reveata.com",
+  "consentBanner": "clicked 'no thanks'",
+  "palette": [
+    {
+      "hex": "#f7f5f0",
+      "role": "background"
+    },
+    {
+      "hex": "#1d2418",
+      "role": "background"
+    },
+    {
+      "hex": "#e3ddd2",
+      "role": "text"
+    },
+    {
+      "hex": "#6b645b",
+      "role": "text"
+    },
+    {
+      "hex": "#57514a",
+      "role": "text"
+    },
+    {
+      "hex": "#4c6ef5",
+      "role": "button"
+    },
+    {
+      "hex": "#898175",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#444133",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#bcb18d",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#898175",
+      "share": 0.156
+    },
+    {
+      "hex": "#574d3c",
+      "share": 0.156
+    },
+    {
+      "hex": "#7a6955",
+      "share": 0.139
+    },
+    {
+      "hex": "#444133",
+      "share": 0.125
+    },
+    {
+      "hex": "#36362c",
+      "share": 0.125
+    },
+    {
+      "hex": "#292a24",
+      "share": 0.108
+    },
+    {
+      "hex": "#bcb18d",
+      "share": 0.105
+    },
+    {
+      "hex": "#615f56",
+      "share": 0.084
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.ico",
+    "logo": "logo.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-11.jpg",
+    "scroll-12.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

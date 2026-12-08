@@ -1,0 +1,923 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "hr-drift",
+      "target": "div.hr-clouds",
+      "duration": 60000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "alternate"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hr-tw-a",
+      "target": "i",
+      "duration": 11000,
+      "delay": -5200,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hr-tw-b",
+      "target": "i",
+      "duration": 14000,
+      "delay": -6000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hr-strip",
+      "target": "i",
+      "duration": 2600,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-sway",
+      "target": "div.tr-cloud.tr-sway",
+      "duration": 84000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "alternate"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-fly1-d",
+      "target": "div.tr-birds.tr-amb",
+      "duration": 161380,
+      "delay": 3000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-bob",
+      "target": "b",
+      "duration": 7500,
+      "delay": -600,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-strip",
+      "target": "i",
+      "duration": 520,
+      "delay": -270,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-fly2-d",
+      "target": "div.tr-birds.tr-amb",
+      "duration": 85500,
+      "delay": 17000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-fly3-d",
+      "target": "div.tr-birds.tr-amb",
+      "duration": 139400,
+      "delay": 29000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-fly4-d",
+      "target": "div.tr-birds.tr-amb",
+      "duration": 89700,
+      "delay": 46000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-plane-x-d",
+      "target": "div.tr-plane",
+      "duration": 50930,
+      "delay": 1500,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-plane-y-d",
+      "target": "span.tr-pl",
+      "duration": 50930,
+      "delay": 1500,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-plane-pose-d",
+      "target": "b",
+      "duration": 50930,
+      "delay": 1500,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-prop",
+      "target": "i",
+      "duration": 160,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-plane-y-d",
+      "target": "span.tr-bn",
+      "duration": 50930,
+      "delay": 1850,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-sway",
+      "target": "div.tr-band.tr-sway",
+      "duration": 58000,
+      "delay": -20000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "alternate-reverse"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-drift",
+      "target": "i",
+      "duration": 384000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-lamp-a",
+      "target": "i",
+      "duration": 13000,
+      "delay": -4000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-lamp-b",
+      "target": "i",
+      "duration": 23000,
+      "delay": -9000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "tr-arrive-d",
+      "target": "div.tr-train",
+      "duration": 6110,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "hr-drift",
+      "css": "@keyframes hr-drift { 100% { transform: translate3d(calc(var(--P) * var(--cell) * -1),0,0); } }"
+    },
+    {
+      "name": "hr-strip",
+      "css": "@keyframes hr-strip { 100% { transform: translate3d(0px, -100%, 0px); } }"
+    },
+    {
+      "name": "hr-tw-a",
+      "css": "@keyframes hr-tw-a { 0% { opacity: 0; } 62% { opacity: 1; } }"
+    },
+    {
+      "name": "hr-tw-b",
+      "css": "@keyframes hr-tw-b { 0% { opacity: 1; } 71% { opacity: 0; } }"
+    },
+    {
+      "name": "tr-bob",
+      "css": "@keyframes tr-bob { 0% { transform: translate3d(0px, 0px, 0px); } 30% { transform: translate3d(0,calc(var(--cell) * -1),0); } 55% { transform: translate3d(var(--cell),calc(var(--cell) * -1),0); } 80% { transform: translate3d(var(--cell),0,0); } 100% { transform: translate3d(0px, 0px, 0px); } }"
+    },
+    {
+      "name": "tr-drift",
+      "css": "@keyframes tr-drift { 100% { transform: translate3d(calc(var(--P) * var(--cell) * -1),0,0); } }"
+    },
+    {
+      "name": "tr-strip",
+      "css": "@keyframes tr-strip { 100% { transform: translate3d(0px, -100%, 0px); } }"
+    },
+    {
+      "name": "tr-sway",
+      "css": "@keyframes tr-sway { 0% { transform: translate3d(calc(var(--A) * var(--cell) * -1),0,0); } 100% { transform: translate3d(calc(var(--A) * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-lamp-a",
+      "css": "@keyframes tr-lamp-a { 0% { opacity: 1; } 88% { opacity: 0; } 89.5% { opacity: 1; } 91% { opacity: 0; } 92.5% { opacity: 1; } }"
+    },
+    {
+      "name": "tr-lamp-b",
+      "css": "@keyframes tr-lamp-b { 0% { opacity: 0; } 22% { opacity: 1; } 71% { opacity: 0; } }"
+    },
+    {
+      "name": "tr-prop",
+      "css": "@keyframes tr-prop { 100% { transform: translate3d(0px, -33.333%, 0px); } }"
+    },
+    {
+      "name": "tr-arrive-d",
+      "css": "@keyframes tr-arrive-d { 0% { transform: translate3d(calc(716 * var(--cell)),0,0); animation-timing-function: steps(224); } 14.902% { transform: translate3d(calc(492 * var(--cell)),0,0); animation-timing-function: steps(76); } 20.22% { transform: translate3d(calc(416 * var(--cell)),0,0); animation-timing-function: steps(68); } 25.539% { transform: translate3d(calc(348 * var(--cell)),0,0); animation-timing-function: steps(61); } 30.858% { transform: translate3d(calc(287 * var(--cell)),0,0); anima"
+    },
+    {
+      "name": "tr-arrive-p",
+      "css": "@keyframes tr-arrive-p { 0% { transform: translate3d(calc(330 * var(--cell)),0,0); animation-timing-function: steps(72); } 9.693% { transform: translate3d(calc(258 * var(--cell)),0,0); animation-timing-function: steps(40); } 15.337% { transform: translate3d(calc(218 * var(--cell)),0,0); animation-timing-function: steps(36); } 20.981% { transform: translate3d(calc(182 * var(--cell)),0,0); animation-timing-function: steps(32); } 26.626% { transform: translate3d(calc(150 * var(--cell)),0,0); animat"
+    },
+    {
+      "name": "tr-leave-d",
+      "css": "@keyframes tr-leave-d { 0% { transform: translate3d(calc(0 * var(--cell)),0,0); animation-timing-function: steps(1); } 5.297% { transform: translate3d(calc(-1 * var(--cell)),0,0); animation-timing-function: steps(5); } 10.594% { transform: translate3d(calc(-6 * var(--cell)),0,0); animation-timing-function: steps(8); } 15.891% { transform: translate3d(calc(-14 * var(--cell)),0,0); animation-timing-function: steps(13); } 21.188% { transform: translate3d(calc(-27 * var(--cell)),0,0); animation-timi"
+    },
+    {
+      "name": "tr-leave-p",
+      "css": "@keyframes tr-leave-p { 0% { transform: translate3d(calc(0 * var(--cell)),0,0); animation-timing-function: steps(1); } 5.537% { transform: translate3d(calc(-1 * var(--cell)),0,0); animation-timing-function: steps(2); } 11.073% { transform: translate3d(calc(-3 * var(--cell)),0,0); animation-timing-function: steps(3); } 16.61% { transform: translate3d(calc(-6 * var(--cell)),0,0); animation-timing-function: steps(6); } 22.146% { transform: translate3d(calc(-12 * var(--cell)),0,0); animation-timing-"
+    },
+    {
+      "name": "tr-fly1-d",
+      "css": "@keyframes tr-fly1-d { 0% { transform: translate3d(0px, 0px, 0px); } 88.846%, 100% { transform: translate3d(calc(1147 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly2-d",
+      "css": "@keyframes tr-fly2-d { 0% { transform: translate3d(0px, 0px, 0px); } 60.234%, 100% { transform: translate3d(calc(1133 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly3-d",
+      "css": "@keyframes tr-fly3-d { 0% { transform: translate3d(0px, 0px, 0px); } 81.349%, 100% { transform: translate3d(calc(-1134 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly4-d",
+      "css": "@keyframes tr-fly4-d { 0% { transform: translate3d(0px, 0px, 0px); } 42.029%, 100% { transform: translate3d(calc(1131 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly1-p",
+      "css": "@keyframes tr-fly1-p { 0% { transform: translate3d(0px, 0px, 0px); } 88.665%, 100% { transform: translate3d(calc(392 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly2-p",
+      "css": "@keyframes tr-fly2-p { 0% { transform: translate3d(0px, 0px, 0px); } 59.219%, 100% { transform: translate3d(calc(378 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly3-p",
+      "css": "@keyframes tr-fly3-p { 0% { transform: translate3d(0px, 0px, 0px); } 80.728%, 100% { transform: translate3d(calc(-379 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-fly4-p",
+      "css": "@keyframes tr-fly4-p { 0% { transform: translate3d(0px, 0px, 0px); } 40.919%, 100% { transform: translate3d(calc(376 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-plane-x-d",
+      "css": "@keyframes tr-plane-x-d { 0% { transform: translate3d(0px, 0px, 0px); } 92.146%, 100% { transform: translate3d(calc(-1314 * var(--cell)),0,0); } }"
+    },
+    {
+      "name": "tr-plane-y-d",
+      "css": "@keyframes tr-plane-y-d { 0% { transform: translate3d(0,calc(1 * var(--cell)),0); } 10.799% { transform: translate3d(0,calc(1 * var(--cell)),0); animation-timing-function: steps(1); } 11.29% { transform: translate3d(0,calc(2 * var(--cell)),0); animation-timing-function: steps(1); } 11.781% { transform: translate3d(0,calc(1 * var(--cell)),0); } 14.236% { transform: translate3d(0,calc(1 * var(--cell)),0); animation-timing-function: steps(1); } 14.727% { transform: translate3d(0,calc(0 * var(--cell"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".nav-links a:hover",
+      "css": "color: rgb(255, 255, 255); background: var(--deep);"
+    },
+    {
+      "selector": ".btn-get:hover",
+      "css": "background: rgb(74, 114, 234);"
+    },
+    {
+      "selector": ".btn-mac:hover",
+      "css": "outline: 2px solid var(--ice); outline-offset: 2px;"
+    },
+    {
+      "selector": ".btn-ghost:hover",
+      "css": "border-color: var(--light); background: var(--night);"
+    },
+    {
+      "selector": ".link:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: var(--light);"
+    },
+    {
+      "selector": ".pick label:hover",
+      "css": "color: rgb(255, 255, 255); background: var(--night);"
+    },
+    {
+      "selector": ".setapp-badge:hover",
+      "css": "background: var(--n1);"
+    },
+    {
+      "selector": ".hr-buy:hover",
+      "css": "background: rgb(255, 255, 255); outline: 2px solid var(--ice); outline-offset: 2px;"
+    },
+    {
+      "selector": ".hr-brew-btn:hover",
+      "css": "border-color: var(--light);"
+    },
+    {
+      "selector": ".tr .pick label:hover",
+      "css": "background: none; color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".tr .pick label:hover::after",
+      "css": "background: linear-gradient(var(--blue) 0 0) 0 0/100% var(--cell) no-repeat,var(--n1);"
+    },
+    {
+      "selector": ".tr .pick label:hover::before",
+      "css": "background: var(--deep);"
+    },
+    {
+      "selector": ".tr .pick input:checked + label:hover::after",
+      "css": "background: linear-gradient(var(--ice) 0 0) 0 0/100% var(--cell) no-repeat,var(--deep);"
+    },
+    {
+      "selector": ".tr-brew-btn:hover",
+      "css": "background: var(--blue); color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".tr .card-setapp .setapp-badge:hover",
+      "css": "background: none;"
+    },
+    {
+      "selector": ".tr .card-setapp .setapp-badge:hover::before",
+      "css": "background: linear-gradient(var(--light) 0 0) 0 0/100% var(--cell) no-repeat,#000;"
+    },
+    {
+      "selector": ".faq summary:hover",
+      "css": "color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".faq summary:hover .faq-ico",
+      "css": "background: var(--light);"
+    },
+    {
+      "selector": ".faq-a a:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: var(--light);"
+    },
+    {
+      "selector": ".ag-list a:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: var(--light);"
+    },
+    {
+      "selector": ".guide-links a:hover",
+      "css": "color: rgb(255, 255, 255); text-decoration-color: var(--light);"
+    },
+    {
+      "selector": ".fbar-links a:hover",
+      "css": "color: var(--tx); background: var(--n2);"
+    },
+    {
+      "selector": ".fbadges a:hover, .fbadges a:focus-visible",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".hr-cta .hof-send:hover",
+      "css": "outline: none;"
+    },
+    {
+      "selector": ".hof[data-state=\"sent\"] .hr-cta .hof-send:hover",
+      "css": "background: var(--night,#0d1534);"
+    },
+    {
+      "selector": ".ho-x:hover",
+      "css": "color: rgb(255, 255, 255); background: var(--night,#0d1534);"
+    },
+    {
+      "selector": ".ho-send:hover",
+      "css": "background: var(--sheen,#5476e8);"
+    },
+    {
+      "selector": ".ip-x:hover",
+      "css": "color: var(--tx,#f4f5f6); background: var(--night,#0d1534);"
+    },
+    {
+      "selector": ".ip-trial a:hover",
+      "css": "text-decoration-color: var(--light,#7d9aff);"
+    }
+  ],
+  "hoverRuleCount": 29,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "color, text-decoration-color 0.15s, 0.15s steps(2), steps(2)",
+      "count": 24
+    },
+    {
+      "value": "color 0.15s steps(2)",
+      "count": 15
+    },
+    {
+      "value": "background-color 0.15s steps(2)",
+      "count": 14
+    },
+    {
+      "value": "color, background-color 0.15s, 0.15s steps(2), steps(2)",
+      "count": 10
+    },
+    {
+      "value": "outline-color 0.15s steps(2)",
+      "count": 3
+    },
+    {
+      "value": "opacity 0.15s steps(2)",
+      "count": 3
+    },
+    {
+      "value": "opacity, transform 0.36s, 0.36s steps(3), steps(3)",
+      "count": 2
+    },
+    {
+      "value": "background-color, transform 0.3s, 0.32s steps(3), cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 1
+    },
+    {
+      "value": "background-color 0.15s ease",
+      "count": 1
+    },
+    {
+      "value": "opacity 0.9s steps(3)",
+      "count": 1
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [],
+  "canvases": [
+    {
+      "size": "215x28",
+      "position": "static",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "155x28",
+      "position": "static",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "115x28",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "138x28",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "192x64",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "184x78",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "200x136",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "204x80",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "180x84",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "188x64",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "204x124",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "152x86",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "260x390",
+      "position": "absolute",
+      "zIndex": "2",
+      "fullBleed": false
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "visibilitychange": [
+        "document",
+        "window"
+      ],
+      "prerenderingchange": [
+        "document",
+        "window"
+      ],
+      "change": [
+        "MediaQueryList",
+        "input#licenseOne",
+        "input#licenseThree"
+      ],
+      "resize": [
+        "window"
+      ],
+      "scroll": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "click": [
+        "document",
+        "button.hr-brew-btn",
+        "button.tr-brew-btn",
+        "window"
+      ],
+      "site:still": [
+        "document"
+      ],
+      "animationend": [
+        "div.tr-train"
+      ],
+      "copy": [
+        "code"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "keydown": [
+        "window"
+      ],
+      "load": [
+        "window"
+      ],
+      "navigate": [
+        "Navigation"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "pointerdown": [
+        "window"
+      ],
+      "pointerup": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mousedown": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ],
+      "dblclick": [
+        "window"
+      ],
+      "contextmenu": [
+        "window"
+      ]
+    },
+    "raf": 57,
+    "contexts": [
+      "2d 86x11",
+      "2d 62x11",
+      "2d 96x32",
+      "2d 92x39",
+      "2d 100x68",
+      "2d 102x40",
+      "2d 90x42",
+      "2d 94x32",
+      "2d 102x62",
+      "2d 76x43",
+      "2d 46x11",
+      "2d 55x11",
+      "2d 106x11",
+      "2d 104x156"
+    ],
+    "observers": {
+      "IntersectionObserver": 7,
+      "ResizeObserver": 4,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 0.03,
+  "idleChangeBox": [
+    800,
+    309,
+    1220,
+    662
+  ],
+  "requestAnimationFramePerSecond": 0.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 3.07
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.03,
+      "farChangePct": 0.04
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Download for Mac",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 4.34,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "outline": [
+          "rgb(0, 0, 0) none 3px",
+          "rgb(214, 224, 255) solid 2px"
+        ]
+      }
+    },
+    {
+      "label": "Buy €9.99",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 46.22,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgb(214, 224, 255)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(0, 0, 0) none 3px",
+          "rgb(214, 224, 255) solid 2px"
+        ]
+      }
+    },
+    {
+      "label": "Copy",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 4.89,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "borderColor": [
+          "rgb(52, 92, 214)",
+          "rgb(125, 154, 255)"
+        ]
+      }
+    },
+    {
+      "label": "These and 20+ more",
+      "tag": "a",
+      "scrollY": 1800,
+      "pixelChangePct": 2.58,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Which Macs and macOS versions?",
+      "tag": "summary",
+      "scrollY": 3600,
+      "pixelChangePct": 0.11,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Will my agents and terminal sessions kee",
+      "tag": "summary",
+      "scrollY": 3600,
+      "pixelChangePct": 0.11,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Are modules included?",
+      "tag": "summary",
+      "scrollY": 3600,
+      "pixelChangePct": 0.11,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "llms.txt",
+      "tag": "a",
+      "scrollY": 5400,
+      "pixelChangePct": 1.87,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "How to keep a MacBook awake with the lid",
+      "tag": "a",
+      "scrollY": 5400,
+      "pixelChangePct": 2.86,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Keep Claude Code running with the lid cl",
+      "tag": "a",
+      "scrollY": 5400,
+      "pixelChangePct": 2.83,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "borderColor": [
+          "rgb(244, 245, 246)",
+          "rgb(255, 255, 255)"
+        ],
+        "outline": [
+          "rgb(244, 245, 246) none 3px",
+          "rgb(255, 255, 255) none 3px"
+        ]
+      }
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.6
+    ],
+    "scroll": [
+      8.6,
+      15.6
+    ]
+  },
+  "recordedFrames": 410,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

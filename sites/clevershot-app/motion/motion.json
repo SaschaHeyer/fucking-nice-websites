@@ -1,0 +1,933 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-drift",
+      "target": "svg.fl-cloud",
+      "duration": 70000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "alternate"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-glide",
+      "target": "div.fl-glide.fl-glide0",
+      "duration": 30000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-glide",
+      "target": "div.fl-glide.fl-glide1",
+      "duration": 38000,
+      "delay": -14000,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-loop",
+      "target": "svg.fl-plane",
+      "duration": 18000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-strip-slide",
+      "target": "ul.fl-strip-track",
+      "duration": 42000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-mac-orbit",
+      "target": "svg.fl-plane",
+      "duration": 22000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "lv-x",
+      "target": "div.lv-track",
+      "duration": 60000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "lv-x",
+      "target": "div.lv-track.is-back",
+      "duration": 52000,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "reverse"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "fl-trail",
+      "target": "svg.fl-plane",
+      "duration": 2200,
+      "delay": 200,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "flash",
+      "css": "@keyframes flash { 0% { opacity: 0.9; } 100% { opacity: 0; } }"
+    },
+    {
+      "name": "card-in",
+      "css": "@keyframes card-in { 0% { opacity: 0; transform: translate(40px); } 100% { opacity: 1; transform: none; } }"
+    },
+    {
+      "name": "spin",
+      "css": "@keyframes spin { 100% { transform: rotate(360deg); } }"
+    },
+    {
+      "name": "blink",
+      "css": "@keyframes blink { 50% { opacity: 0; } }"
+    },
+    {
+      "name": "rise",
+      "css": "@keyframes rise { 0% { opacity: 0.4; } }"
+    },
+    {
+      "name": "pulse",
+      "css": "@keyframes pulse { 50% { opacity: 0.4; } }"
+    },
+    {
+      "name": "fl-drift",
+      "css": "@keyframes fl-drift { 100% { translate: 5vw; } }"
+    },
+    {
+      "name": "fl-glide",
+      "css": "@keyframes fl-glide { 0% { offset-distance: 0%; } 100% { offset-distance: 100%; } }"
+    },
+    {
+      "name": "fl-old",
+      "css": "@keyframes fl-old { 0%, 20% { opacity: 1; } 26%, 90% { opacity: 0; } 96%, 100% { opacity: 1; } }"
+    },
+    {
+      "name": "fl-new",
+      "css": "@keyframes fl-new { 0%, 20% { opacity: 0; transform: scale(0.9); } 26% { opacity: 1; transform: scale(1.06); } 30%, 90% { opacity: 1; transform: none; } 96%, 100% { opacity: 0; } }"
+    },
+    {
+      "name": "fl-loop",
+      "css": "@keyframes fl-loop { 0% { offset-distance: 0%; } 100% { offset-distance: 100%; } }"
+    },
+    {
+      "name": "fl-trail",
+      "css": "@keyframes fl-trail { 0% { offset-distance: 0%; opacity: 0; } 10% { opacity: 1; } 100% { offset-distance: 100%; opacity: 1; } }"
+    },
+    {
+      "name": "fl-ba-in",
+      "css": "@keyframes fl-ba-in { 0% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: none; } }"
+    },
+    {
+      "name": "fl-aim-fly",
+      "css": "@keyframes fl-aim-fly { 0% { offset-distance: 0%; opacity: 0; } 8% { opacity: 1; } 100% { offset-distance: 100%; opacity: 1; } }"
+    },
+    {
+      "name": "fl-aim-pulse",
+      "css": "@keyframes fl-aim-pulse { 0% { box-shadow: rgba(255, 201, 61, 0.75) 0px 0px, rgba(10, 30, 120, 0.55) 0px 14px 30px -14px; } 100% { box-shadow: rgba(255, 201, 61, 0) 0px 0px 0px 16px, rgba(10, 30, 120, 0.55) 0px 14px 30px -14px; } }"
+    },
+    {
+      "name": "hd-land",
+      "css": "@keyframes hd-land { 0%, 80% { opacity: 0; transform: translateY(-8px) scale(0.7); } 84% { opacity: 1; transform: scale(1.08); } 87%, 95% { opacity: 1; transform: none; } 99%, 100% { opacity: 0; transform: none; } }"
+    },
+    {
+      "name": "hd-select",
+      "css": "@keyframes hd-select { 0%, 6% { opacity: 0; background: rgba(120, 140, 170, 0.18); width: 0px; height: 0px; } 7% { opacity: 1; width: 0px; height: 0px; animation-timing-function: cubic-bezier(0.3, 0, 0.3, 1); } 21% { opacity: 1; background: rgba(120, 140, 170, 0.18); width: 420px; height: 247px; } 22% { opacity: 1; background: rgba(255, 255, 255, 0.85); width: 420px; height: 247px; } 24%, 100% { opacity: 0; background: rgba(255, 255, 255, 0); width: 420px; height: 247px; } }"
+    },
+    {
+      "name": "hd-cross",
+      "css": "@keyframes hd-cross { 0%, 2% { opacity: 0; transform: translate(-60px, 40px); } 5% { opacity: 1; animation-timing-function: ease-in-out; transform: none; } 7% { opacity: 1; animation-timing-function: cubic-bezier(0.3, 0, 0.3, 1); transform: none; } 21% { opacity: 1; transform: translate(420px, 247px); } 22.5%, 100% { opacity: 0; transform: translate(420px, 247px); } }"
+    },
+    {
+      "name": "hd-size",
+      "css": "@keyframes hd-size { 0%, 9% { opacity: 0; } 11%, 21% { opacity: 1; } 22%, 100% { opacity: 0; } }"
+    },
+    {
+      "name": "hd-thumb",
+      "css": "@keyframes hd-thumb { 0%, 24% { opacity: 0; transform: translate(190px); } 27%, 41% { opacity: 1; transform: none; } 44%, 100% { opacity: 0; transform: translate(190px); } }"
+    },
+    {
+      "name": "hd-card",
+      "css": "@keyframes hd-card { 0%, 43% { opacity: 0; transform: translateY(14px); } 47% { opacity: 1; transform: none; } 64% { opacity: 1; animation-timing-function: cubic-bezier(0.55, 0, 0.9, 0.4); transform: none; } 66% { opacity: 1; transform: scale(0.5, 0.25) rotate(14deg); } 67.2%, 100% { opacity: 0; transform: scale(0.28, 0.06) rotate(20deg); } }"
+    },
+    {
+      "name": "hd-plane",
+      "css": "@keyframes hd-plane { 0%, 65% { opacity: 0; offset-distance: 0%; scale: 0.3; } 66.5% { opacity: 1; offset-distance: 0%; scale: 1.15; } 67.5% { opacity: 1; offset-distance: 0%; animation-timing-function: cubic-bezier(0.42, 0, 0.62, 1); scale: 1; } 74% { scale: 1.12; } 82% { opacity: 1; offset-distance: 100%; scale: 1; } 82.1%, 100% { opacity: 0; offset-distance: 100%; } }"
+    },
+    {
+      "name": "hd-trail-draw",
+      "css": "@keyframes hd-trail-draw { 0%, 67.5% { stroke-dashoffset: 1px; animation-timing-function: cubic-bezier(0.42, 0, 0.62, 1); } 82%, 100% { stroke-dashoffset: 0; } }"
+    },
+    {
+      "name": "hd-trail-fade",
+      "css": "@keyframes hd-trail-fade { 0%, 82% { opacity: 1; } 90%, 100% { opacity: 0; } }"
+    },
+    {
+      "name": "fl-mac-orbit",
+      "css": "@keyframes fl-mac-orbit { 0% { offset-distance: 0%; } 100% { offset-distance: 100%; } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".btn:hover",
+      "css": "opacity: 0.88;"
+    },
+    {
+      "selector": ".nav-links a:hover",
+      "css": "color: var(--ink);"
+    },
+    {
+      "selector": ".footer-links a:hover",
+      "css": "color: var(--ink);"
+    },
+    {
+      "selector": ".carousel-btn:hover:not(:disabled)",
+      "css": "transform: translateY(-1px);"
+    },
+    {
+      "selector": ".fl-playfoot-bar nav a:hover, .fl-playfoot-bar nav a:focus-visible",
+      "css": "color: rgb(255, 255, 255); text-underline-offset: 3px; text-decoration: underline;"
+    },
+    {
+      "selector": ".fl-foot-mail:hover, .fl-foot-mail:focus-visible",
+      "css": "text-underline-offset: 3px; text-decoration: underline;"
+    },
+    {
+      "selector": ".sk-links a:hover",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".sk-card:hover",
+      "css": "transform: translateY(-4px); box-shadow: rgba(31, 63, 214, 0.18) 0px 0px 0px 1px, rgba(10, 30, 120, 0.6) 0px 40px 70px -40px;"
+    },
+    {
+      "selector": ".sk-card:hover .sk-card-art img",
+      "css": "transform: translateY(-6px);"
+    },
+    {
+      "selector": ".sk-toc a:hover",
+      "css": "color: var(--cobalt);"
+    },
+    {
+      "selector": ".sk-related-card:hover",
+      "css": "transform: translateY(-3px); box-shadow: rgba(31, 63, 214, 0.2) 0px 0px 0px 1px, rgba(10, 30, 120, 0.6) 0px 40px 70px -44px;"
+    },
+    {
+      "selector": ".fl-explore-more a:hover",
+      "css": "color: var(--cobalt); box-shadow: rgba(31, 63, 214, 0.4) 0px 0px 0px 1.5px;"
+    },
+    {
+      "selector": ".fl-film.is-playing:hover .fl-film-controls, .fl-film-controls:focus-within",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".fl-film-controls button:hover, .fl-film-big:hover",
+      "css": "background: rgba(10, 16, 50, 0.78);"
+    },
+    {
+      "selector": ".px-buy:hover",
+      "css": "background: rgb(242, 244, 253);"
+    },
+    {
+      "selector": ".px-buy-solid:hover",
+      "css": "background: rgb(31, 63, 214);"
+    },
+    {
+      "selector": ".lv-row:hover .lv-track, .lv-row:focus-within .lv-track",
+      "css": "animation-play-state: paused;"
+    }
+  ],
+  "hoverRuleCount": 17,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "opacity, transform 0.8s, 0.8s ease-out, cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "count": 8
+    },
+    {
+      "value": "transform, box-shadow 0.25s, 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), ease-out",
+      "count": 8
+    },
+    {
+      "value": "transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "count": 8
+    },
+    {
+      "value": "transform, box-shadow 0.15s, 0.2s ease-out, ease-out",
+      "count": 6
+    },
+    {
+      "value": "opacity 0.15s ease-out",
+      "count": 5
+    },
+    {
+      "value": "opacity 0.8s ease-out",
+      "count": 3
+    },
+    {
+      "value": "transform, background-color 0.15s, 0.15s ease-out, ease-out",
+      "count": 2
+    },
+    {
+      "value": "background-color, color, box-shadow 0.25s, 0.25s, 0.25s ease-out, ease-out, ease-out",
+      "count": 1
+    },
+    {
+      "value": "transform, background-color, color 0.15s, 0.25s, 0.25s ease-out, ease-out, ease-out",
+      "count": 1
+    },
+    {
+      "value": "opacity 0.2s ease",
+      "count": 1
+    }
+  ],
+  "customCursors": [
+    {
+      "value": "",
+      "count": 2
+    }
+  ],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [],
+  "canvases": [
+    {
+      "size": "1440x640",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": true
+    }
+  ],
+  "videos": [
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://clevershot.app/film/clevershot-v10-1080.mp4"
+    }
+  ],
+  "hooks": {
+    "listeners": {
+      "visibilitychange": [
+        "window",
+        "document"
+      ],
+      "prerenderingchange": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "keydown": [
+        "window",
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "click": [
+        "window",
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "load": [
+        "window",
+        "document",
+        "img",
+        "img.fl-shot.fl-shot-card",
+        "div#__next-route-announcer__"
+      ],
+      "test": [
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "error": [
+        "script",
+        "document",
+        "img",
+        "source",
+        "video",
+        "img.fl-shot.fl-shot-card",
+        "window",
+        "div#__next-route-announcer__"
+      ],
+      "abort": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "auxclick": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "beforetoggle": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "cancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "canplay": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "canplaythrough": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "close": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "contextmenu": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "copy": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "cut": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "drag": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragenter": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragexit": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragleave": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "drop": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "durationchange": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "emptied": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "encrypted": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "ended": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "fullscreenchange": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "fullscreenerror": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "gotpointercapture": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "input": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "invalid": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "keypress": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "keyup": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "loadeddata": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "loadedmetadata": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "loadstart": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "lostpointercapture": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mousedown": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mousemove": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mouseout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mouseover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mouseup": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "paste": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pause": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "play": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "playing": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "pointercancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerdown": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "pointermove": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerup": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "progress": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "ratechange": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "reset": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "resize": [
+        "document",
+        "video",
+        "window",
+        "div#__next-route-announcer__"
+      ],
+      "seeked": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "seeking": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "stalled": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "submit": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "suspend": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "timeupdate": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "touchcancel": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchend": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchstart": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "volumechange": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "scroll": [
+        "document",
+        "window",
+        "div#__next-route-announcer__"
+      ],
+      "toggle": [
+        "document",
+        "details",
+        "div#__next-route-announcer__"
+      ],
+      "touchmove": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "waiting": [
+        "document",
+        "video",
+        "div#__next-route-announcer__"
+      ],
+      "wheel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "scrollend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationcancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationiteration": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dblclick": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "focusin": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "focusout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionrun": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitioncancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "change": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "compositionend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "textInput": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "compositionstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "compositionupdate": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "unhandledrejection": [
+        "window"
+      ],
+      "popstate": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ]
+    },
+    "raf": 0,
+    "contexts": [
+      "2d 300x150"
+    ],
+    "observers": {
+      "IntersectionObserver": 12,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 3.29,
+  "idleChangeBox": [
+    0,
+    31,
+    1433,
+    900
+  ],
+  "requestAnimationFramePerSecond": 0.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.72,
+      "farChangePct": 0.87
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 7.31
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Try free",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Buy · from $7",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Pause film",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 25.74,
+      "ambientChangePct": 32.81,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(10, 16, 50, 0.55)",
+          "rgba(10, 16, 50, 0.78)"
+        ]
+      }
+    },
+    {
+      "label": "Turn sound on",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 22.71,
+      "ambientChangePct": 0.36,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(10, 16, 50, 0.55)",
+          "rgba(10, 16, 50, 0.78)"
+        ]
+      }
+    },
+    {
+      "label": "Screenshots leave the Desktop after a da",
+      "tag": "span",
+      "scrollY": 5400,
+      "pixelChangePct": 14.38,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "See how it works →",
+      "tag": "span",
+      "scrollY": 5400,
+      "pixelChangePct": 7.26,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "One switch turns emails, keys and card n",
+      "tag": "span",
+      "scrollY": 5400,
+      "pixelChangePct": 15.14,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Highlights that snap to words, steps, ar",
+      "tag": "span",
+      "scrollY": 5400,
+      "pixelChangePct": 11.08,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "A whole long page, chat or document as o",
+      "tag": "span",
+      "scrollY": 5400,
+      "pixelChangePct": 13.2,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Library Every screenshot in one window, ",
+      "tag": "a",
+      "scrollY": 5400,
+      "pixelChangePct": 12.72,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "transform": [
+          "none",
+          "matrix(1, 0, 0, 1, 0, -4)"
+        ],
+        "boxShadow": [
+          "rgba(31, 63, 214, 0.1) 0px 0px 0px 1px, rgba(10, 30, 120, 0.6) 0px 30px 60px -46px",
+          "rgba(31, 63, 214, 0.18) 0px 0px 0px 1px, rgba(10, 30, 120, 0.6) 0px 40px 70px -40px"
+        ]
+      }
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      7.9
+    ],
+    "scroll": [
+      7.9,
+      19.6
+    ]
+  },
+  "recordedFrames": 1089,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

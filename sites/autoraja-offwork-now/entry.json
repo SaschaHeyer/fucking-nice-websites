@@ -1,0 +1,9 @@
+{
+  "name": "Auto Raja",
+  "url": "https://autoraja.offwork.now/",
+  "added": "2026-12-08",
+  "tagline": "A daily quiz staged as an auto ride: a crunchy PS1-style 3D Bengaluru street where every answer you type drives a red auto down the road, further the rarer it is.",
+  "about": "A free daily browser game for people who know Bengaluru: seven questions, 25 seconds each, and rarer answers ride further from Majestic.",
+  "maker": {"name": "offwork", "x": "offworknow"},
+  "tags": ["game", "webgl", "three-js", "single-screen", "mono-type"]
+}

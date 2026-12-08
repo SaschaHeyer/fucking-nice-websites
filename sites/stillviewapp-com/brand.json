@@ -1,0 +1,517 @@
+{
+  "url": "https://stillviewapp.com/",
+  "title": "StillView — Mac Image Viewer with On-Device AI & OCR",
+  "lang": "en",
+  "description": "Browse images across folders on your Mac. Explore on-device AI descriptions, copy text with OCR, and inspect photo metadata. Free, open source, no tracking.",
+  "themeColor": null,
+  "og": {
+    "title": "StillView — Your folders. Your photos. Your Mac.",
+    "description": "One view across every subfolder. On-device AI descriptions and text recognition. A calm, native image viewer for Mac.",
+    "image": "https://stillviewapp.com/assets/icon_512x512.png",
+    "siteName": null
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 6153
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 9066176
+      },
+      {
+        "color": "rgb(246, 246, 248)",
+        "weight": 2139705
+      },
+      {
+        "color": "rgb(10, 10, 12)",
+        "weight": 1854720
+      },
+      {
+        "color": "rgba(12, 14, 18, 0.52)",
+        "weight": 662400
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(110, 110, 115)",
+        "weight": 2666
+      },
+      {
+        "color": "rgb(29, 29, 31)",
+        "weight": 484
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.88)",
+        "weight": 220
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 91
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.8)",
+        "weight": 66
+      },
+      {
+        "color": "rgb(58, 58, 60)",
+        "weight": 66
+      },
+      {
+        "color": "rgb(0, 113, 227)",
+        "weight": 51
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.85)",
+        "weight": 26
+      }
+    ],
+    "border": [
+      {
+        "color": "rgb(237, 237, 240)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.45)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "68px",
+      "weight": "800",
+      "lineHeight": "70.04px",
+      "letterSpacing": "-1.7px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Every photo deserves a second look."
+    },
+    "h2": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "54px",
+      "weight": "800",
+      "lineHeight": "57.24px",
+      "letterSpacing": "-1.35px",
+      "transform": "none",
+      "color": "rgb(29, 29, 31)",
+      "sample": "Every subfolder. Together."
+    },
+    "h3": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "36px",
+      "weight": "800",
+      "lineHeight": "39.6px",
+      "letterSpacing": "-0.72px",
+      "transform": "none",
+      "color": "rgb(29, 29, 31)",
+      "sample": "A little more context."
+    },
+    "p": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "13.5px",
+      "weight": "700",
+      "lineHeight": "21.6px",
+      "letterSpacing": "2.025px",
+      "transform": "uppercase",
+      "color": "rgba(255, 255, 255, 0.8)",
+      "sample": "A NATIVE IMAGE VIEWER FOR YOUR MAC"
+    },
+    "a": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "25.6px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(29, 29, 31)",
+      "sample": "Skip to content"
+    },
+    "nav a": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "15px",
+      "weight": "600",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.85)",
+      "sample": "Features"
+    },
+    "body": {
+      "family": "\"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "25.6px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(29, 29, 31)",
+      "sample": "Skip to content StillView Features AI & text Questions Download A NATIVE IMAGE VIEWER FOR YOUR MAC Every photo deserves "
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Hanken Grotesk",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "weight": "800",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Hanken Grotesk"
+  ],
+  "cssVariables": {
+    "--color-primary": "#0071E3",
+    "--color-ink": "#1D1D1F",
+    "--color-intro-body": "#3A3A3C",
+    "--color-secondary": "#6E6E73",
+    "--color-tertiary": "#86868B",
+    "--color-hairline": "#EDEDF0",
+    "--color-btn-ink": "#1D1D1F",
+    "--bg-page": "#FFFFFF",
+    "--bg-section": "#F6F6F8",
+    "--bg-photo": "#0A0A0C",
+    "--scrim-hero": "linear-gradient(180deg, rgba(10, 10, 12, 0.58) 0%, rgba(10, 10, 12, 0.12) 32%, rgba(10, 10, 12, 0.88) 100%)",
+    "--overlay-band": "rgba(12, 14, 18, 0.52)",
+    "--on-photo-100": "#FFFFFF",
+    "--on-photo-88": "rgba(255, 255, 255, 0.88)",
+    "--on-photo-85": "rgba(255, 255, 255, 0.85)",
+    "--on-photo-80": "rgba(255, 255, 255, 0.8)",
+    "--on-photo-60": "rgba(255, 255, 255, 0.6)",
+    "--on-photo-border": "rgba(255, 255, 255, 0.45)",
+    "--on-photo-border-hover": "rgba(255, 255, 255, 0.8)",
+    "--btn-white-hover": "rgba(255, 255, 255, 0.88)",
+    "--font-family-primary": "'Hanken Grotesk', -apple-system, BlinkMacSystemFont, system-ui, sans-serif",
+    "--radius-btn": "11px",
+    "--radius-pill": "9px",
+    "--radius-shot": "12px",
+    "--radius-icon-nav": "7px",
+    "--radius-icon-footer": "5px",
+    "--shadow-shot": "0 24px 48px -16px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0, 0, 0, 0.06)",
+    "--shadow-dialog": "0 32px 80px rgba(0, 0, 0, 0.5)",
+    "--dialog-backdrop": "rgba(10, 10, 12, 0.85)"
+  },
+  "buttons": [
+    {
+      "text": "Download on the Mac App Store",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(29, 29, 31)",
+      "radius": "11px",
+      "padding": "15px 26px",
+      "font": "700 16px \"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(29, 29, 31)",
+      "shadow": null
+    },
+    {
+      "text": "See StillView in action",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "11px",
+      "padding": "15px 22px",
+      "font": "600 16px \"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "1px solid rgba(255, 255, 255, 0.45)",
+      "shadow": null
+    },
+    {
+      "text": "Download on the Mac App Store",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(29, 29, 31)",
+      "radius": "11px",
+      "padding": "15px 26px",
+      "font": "700 16px \"Hanken Grotesk\", -apple-system, \"system-ui\", system-ui, sans-serif",
+      "border": "0px none rgb(29, 29, 31)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgba(10, 10, 12, 0.58) 0%, rgba(10, 10, 12, 0.12) 32%, rgba(10, 10, 12, 0.88) 100%)",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "12px",
+      "count": 10
+    },
+    {
+      "value": "11px",
+      "count": 4
+    },
+    {
+      "value": "7px",
+      "count": 1
+    },
+    {
+      "value": "9px",
+      "count": 1
+    },
+    {
+      "value": "5px",
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(0, 0, 0, 0.18) 0px 24px 48px -16px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px",
+      "count": 5
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://stillviewapp.com/images/stillview51/canyon-sunset-2000.webp",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://stillviewapp.com/favicon.svg"
+    },
+    {
+      "rel": "alternate icon",
+      "sizes": null,
+      "href": "https://stillviewapp.com/favicon.ico"
+    }
+  ],
+  "tech": [
+    "Google Fonts"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Every photo deserves a second look."
+    },
+    {
+      "tag": "h2",
+      "text": "Every subfolder. Together."
+    },
+    {
+      "tag": "h2",
+      "text": "See the image. Read what’s in it."
+    },
+    {
+      "tag": "h2",
+      "text": "A closer look. At your own pace."
+    },
+    {
+      "tag": "h2",
+      "text": "Before you open that first folder."
+    },
+    {
+      "tag": "h2",
+      "text": "Still here. Still yours."
+    }
+  ],
+  "sections": 6,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://stillviewapp.com",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#0a0a0c",
+      "role": "background"
+    },
+    {
+      "hex": "#6e6e73",
+      "role": "text"
+    },
+    {
+      "hex": "#1d1d1f",
+      "role": "text"
+    },
+    {
+      "hex": "#6c3615",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#ececeb",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#3e3225",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#745942",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#3b200f",
+      "share": 0.157
+    },
+    {
+      "hex": "#28190e",
+      "share": 0.139
+    },
+    {
+      "hex": "#1b130d",
+      "share": 0.139
+    },
+    {
+      "hex": "#6c3615",
+      "share": 0.131
+    },
+    {
+      "hex": "#ececeb",
+      "share": 0.112
+    },
+    {
+      "hex": "#100b09",
+      "share": 0.109
+    },
+    {
+      "hex": "#3e3225",
+      "share": 0.108
+    },
+    {
+      "hex": "#745942",
+      "share": 0.107
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.svg",
+    "logo": "logo.webp"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

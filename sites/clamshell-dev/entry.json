@@ -1,0 +1,9 @@
+{
+  "name": "Clamshell",
+  "url": "https://clamshell.dev/",
+  "added": "2026-12-08",
+  "tagline": "A whole pixel-art night world in one indigo palette, where the hero laptop closes its own lid on a loop and the agents keep working in little status tags.",
+  "about": "A Mac menu bar app that keeps an Apple Silicon MacBook awake with the lid closed, so coding agents like Claude Code and Codex keep running.",
+  "maker": {"name": "Matyas Rathonyi", "x": "matyas_rathonyi"},
+  "tags": ["mac-app", "landing-page", "pixel-art", "dark", "scroll-story"]
+}

@@ -1,0 +1,593 @@
+{
+  "url": "https://everythingsince.com/",
+  "title": "Everything Since | Your work, remembered.",
+  "lang": "en",
+  "description": "Keep project notes, files and conversations together. Ask what changed, understand earlier decisions and open the sources behind each answer. Try Everything Since.",
+  "themeColor": "#102322",
+  "og": {
+    "title": "Everything Since | Your work, remembered.",
+    "description": "A workspace for your project notes, files and conversations, with project memory and source-linked answers.",
+    "image": "https://everythingsince.com/screenshots/workspace.png",
+    "siteName": null
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 8418
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(238, 243, 243)",
+        "weight": 12890233
+      },
+      {
+        "color": "rgb(191, 184, 174)",
+        "weight": 1296000
+      },
+      {
+        "color": "rgb(12, 27, 26)",
+        "weight": 961462
+      },
+      {
+        "color": "rgb(235, 240, 240)",
+        "weight": 944640
+      },
+      {
+        "color": "rgb(250, 253, 253)",
+        "weight": 886299
+      },
+      {
+        "color": "rgb(16, 35, 34)",
+        "weight": 351207
+      },
+      {
+        "color": "rgb(143, 137, 131)",
+        "weight": 307434
+      },
+      {
+        "color": "rgb(19, 40, 39)",
+        "weight": 93918
+      },
+      {
+        "color": "rgba(250, 253, 253, 0.78)",
+        "weight": 64960
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 61277
+      },
+      {
+        "color": "rgba(8, 20, 19, 0.1)",
+        "weight": 59194
+      },
+      {
+        "color": "rgba(16, 35, 34, 0.07)",
+        "weight": 18031
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(44, 61, 59)",
+        "weight": 4763
+      },
+      {
+        "color": "rgb(16, 35, 34)",
+        "weight": 1580
+      },
+      {
+        "color": "rgb(151, 169, 166)",
+        "weight": 784
+      },
+      {
+        "color": "rgb(233, 240, 238)",
+        "weight": 706
+      },
+      {
+        "color": "rgb(98, 116, 114)",
+        "weight": 529
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 266
+      },
+      {
+        "color": "rgb(8, 123, 108)",
+        "weight": 102
+      },
+      {
+        "color": "rgb(12, 27, 26)",
+        "weight": 1
+      },
+      {
+        "color": "rgb(60, 199, 171)",
+        "weight": 1
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(16, 35, 34, 0.11)",
+        "weight": 18
+      },
+      {
+        "color": "rgb(16, 35, 34)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(236, 244, 241, 0.12)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(16, 35, 34, 0.18)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(233, 244, 241, 0.1)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "ui-serif, Literata, Georgia, serif",
+      "size": "72px",
+      "weight": "500",
+      "lineHeight": "73.44px",
+      "letterSpacing": "-2.016px",
+      "transform": "none",
+      "color": "rgb(16, 35, 34)",
+      "sample": "Everything since you last looked."
+    },
+    "h2": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "24px",
+      "weight": "600",
+      "lineHeight": "27.6px",
+      "letterSpacing": "-0.6px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Pick up where you left off."
+    },
+    "h3": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "19px",
+      "weight": "650",
+      "lineHeight": "23.75px",
+      "letterSpacing": "-0.285px",
+      "transform": "none",
+      "color": "rgb(16, 35, 34)",
+      "sample": "A Space for every project"
+    },
+    "p": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "18px",
+      "weight": "400",
+      "lineHeight": "27px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(44, 61, 59)",
+      "sample": "Your notes, files and journal in one calm app for Mac and Windows. Come back to any project, ask what changed, and see e"
+    },
+    "a": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Skip to content"
+    },
+    "button": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(44, 61, 59)",
+      "sample": "Sign in"
+    },
+    "nav a": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(44, 61, 59)",
+      "sample": "Answers"
+    },
+    "body": {
+      "family": "-apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(16, 35, 34)",
+      "sample": "Skip to content Everything Since Answers Features Privacy Pricing Docs Sign in Download Everything since you last looked"
+    },
+    "code": {
+      "family": "ui-monospace, \"SF Mono\", Menlo, monospace",
+      "size": "13.5px",
+      "weight": "600",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(8, 123, 108)",
+      "sample": "@todo"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Literata",
+      "weight": "200 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Literata"
+  ],
+  "cssVariables": {
+    "--ink": "#121719",
+    "--ember": "#f0522d",
+    "--ember-dark": "#b43c1f",
+    "--ember-soft": "#fce5de",
+    "--paper": "#f7f4ee",
+    "--white": "#fff",
+    "--slate": "#667176",
+    "--rule": "#d8ddd9",
+    "--border": "#dce1e1",
+    "--display": "\"Inter Tight\", Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "--body": "Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+    "--paper-deep": "#efebe3",
+    "--paper-warm": "#f3eee6",
+    "--ink-soft": "#252c2e",
+    "--signal": "#df4b29",
+    "--signal-dark": "#9f321b"
+  },
+  "buttons": [
+    {
+      "text": "Sign in",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(44, 61, 59)",
+      "radius": "9px",
+      "padding": "8px 12px",
+      "font": "400 14px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(44, 61, 59)",
+      "shadow": null
+    },
+    {
+      "text": "Download",
+      "background": "rgb(16, 35, 34)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "9px",
+      "padding": "0px 16px",
+      "font": "600 14px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Download free",
+      "background": "rgb(16, 35, 34)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "12px",
+      "padding": "0px 26px",
+      "font": "600 16px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Home",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(151, 169, 166)",
+      "radius": "0px",
+      "padding": "0px 0px 2px",
+      "font": "600 11.5px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(151, 169, 166)",
+      "shadow": null
+    },
+    {
+      "text": "Spaces",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(151, 169, 166)",
+      "radius": "0px",
+      "padding": "0px 0px 2px",
+      "font": "600 11.5px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(151, 169, 166)",
+      "shadow": null
+    },
+    {
+      "text": "Notes",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(151, 169, 166)",
+      "radius": "0px",
+      "padding": "0px 0px 2px",
+      "font": "600 11.5px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(151, 169, 166)",
+      "shadow": null
+    },
+    {
+      "text": "Tasks",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(151, 169, 166)",
+      "radius": "0px",
+      "padding": "0px 0px 2px",
+      "font": "600 11.5px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(151, 169, 166)",
+      "shadow": null
+    },
+    {
+      "text": "Journal",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(151, 169, 166)",
+      "radius": "0px",
+      "padding": "0px 0px 2px",
+      "font": "600 11.5px -apple-system, \"system-ui\", \"SF Pro Text\", Inter, \"Segoe UI\", system-ui, sans-serif",
+      "border": "0px none rgb(151, 169, 166)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgb(60, 199, 171), rgb(60, 199, 171)), none",
+      "count": 6
+    },
+    {
+      "value": "linear-gradient(rgba(8, 23, 22, 0) 55%, rgb(8, 23, 22)), url(\"https://everythingsince.com/home/media/wall-dusk.webp\"), none",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgb(238, 243, 243), rgb(223, 233, 232))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgba(235, 240, 240, 0) 55%, rgb(235, 240, 240)), url(\"https://everythingsince.com/home/media/wall-day.webp\"), none",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "9px",
+      "count": 13
+    },
+    {
+      "value": "50%",
+      "count": 8
+    },
+    {
+      "value": "999px",
+      "count": 8
+    },
+    {
+      "value": "16px",
+      "count": 7
+    },
+    {
+      "value": "12px",
+      "count": 6
+    },
+    {
+      "value": "2px",
+      "count": 6
+    },
+    {
+      "value": "22px",
+      "count": 4
+    },
+    {
+      "value": "11px",
+      "count": 4
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(16, 35, 34, 0.11) 0px 0px 0px 1px",
+      "count": 4
+    },
+    {
+      "value": "rgba(16, 35, 34, 0.11) 0px 0px 0px 1px inset",
+      "count": 4
+    },
+    {
+      "value": "rgba(16, 35, 34, 0.04) 0px 1px 2px 0px, rgba(16, 35, 34, 0.05) 0px 12px 32px 0px",
+      "count": 3
+    },
+    {
+      "value": "rgba(8, 20, 19, 0.32) 0px 10px 30px 0px, rgba(8, 20, 19, 0.2) 0px 2px 6px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(16, 35, 34, 0.22) 0px 20px 50px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(12, 27, 26, 0.58) 0px 0px 0px 1440px inset",
+      "count": 1
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://everythingsince.com/logo-app.png",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "32x32",
+      "href": "https://everythingsince.com/favicon-32.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": "192x192",
+      "href": "https://everythingsince.com/favicon-192.png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": null,
+      "href": "https://everythingsince.com/apple-touch-icon.png"
+    }
+  ],
+  "tech": [],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Everything since you last looked."
+    },
+    {
+      "tag": "h2",
+      "text": "Pick up where you left off."
+    },
+    {
+      "tag": "h2",
+      "text": "One Space per project."
+    },
+    {
+      "tag": "h2",
+      "text": "Write the way you think."
+    },
+    {
+      "tag": "h2",
+      "text": "Tasks that remember why."
+    },
+    {
+      "tag": "h2",
+      "text": "Write it down. It finds its place."
+    },
+    {
+      "tag": "h2",
+      "text": "Ask what changed."
+    },
+    {
+      "tag": "h2",
+      "text": "Coming back is the hard part."
+    },
+    {
+      "tag": "h2",
+      "text": "Answers that show their work."
+    },
+    {
+      "tag": "h2",
+      "text": "Everything, in its Space."
+    },
+    {
+      "tag": "h2",
+      "text": "Your work is yours."
+    },
+    {
+      "tag": "h2",
+      "text": "Start with one project."
+    }
+  ],
+  "sections": 9,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://everythingsince.com",
+  "consentBanner": "clicked 'decline'",
+  "palette": [
+    {
+      "hex": "#eef3f3",
+      "role": "background"
+    },
+    {
+      "hex": "#bfb8ae",
+      "role": "background"
+    },
+    {
+      "hex": "#0c1b1a",
+      "role": "background"
+    },
+    {
+      "hex": "#2c3d3b",
+      "role": "text"
+    },
+    {
+      "hex": "#97a9a6",
+      "role": "text"
+    },
+    {
+      "hex": "#392c20",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#d5d2cc",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#867260",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#cbc3b8",
+      "share": 0.153
+    },
+    {
+      "hex": "#b4a697",
+      "share": 0.149
+    },
+    {
+      "hex": "#eeeeea",
+      "share": 0.137
+    },
+    {
+      "hex": "#392c20",
+      "share": 0.124
+    },
+    {
+      "hex": "#a59e94",
+      "share": 0.118
+    },
+    {
+      "hex": "#d5d2cc",
+      "share": 0.112
+    },
+    {
+      "hex": "#867260",
+      "share": 0.11
+    },
+    {
+      "hex": "#bdb7ae",
+      "share": 0.097
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.png",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

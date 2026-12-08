@@ -1,0 +1,9 @@
+{
+  "name": "Pocketling",
+  "url": "https://kevintngo.github.io/pocketling/",
+  "added": "2026-12-08",
+  "tagline": "The whole page is one glossy 3D keychain toy photographed on peach paper: no text, no menu, just three rubber keys and a little monster to hatch, feed, play with and put to bed.",
+  "about": "A free, open source Tamagotchi-style virtual pet for the browser, built with three.js, with a creature that gets hungry, bored and tired in real time.",
+  "maker": {"name": "Kevin Ngo", "x": "kevin_t_ngo"},
+  "tags": ["three-js", "webgl", "single-screen", "mascot", "3d-render", "toy"]
+}

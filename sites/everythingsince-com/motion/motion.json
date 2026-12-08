@@ -1,0 +1,660 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "h-enter",
+      "target": "p.h-fineprint",
+      "duration": 1100,
+      "delay": 380,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "header.h-heading.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "header.h-heading.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "li.h-thread-item.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "li.h-thread-item.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "li.h-thread-item.h-thread-ask",
+      "duration": 800,
+      "delay": 240,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "li.h-thread-item.h-thread-ask",
+      "duration": 800,
+      "delay": 240,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "div.h-source-demo.is-in",
+      "duration": 800,
+      "delay": 80,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "div.h-source-demo.is-in",
+      "duration": 800,
+      "delay": 80,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "article.h-tile.h-tile-wide",
+      "duration": 800,
+      "delay": 400,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "article.h-tile.h-tile-wide",
+      "duration": 800,
+      "delay": 400,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "article.h-tile.is-in",
+      "duration": 800,
+      "delay": 400,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "article.h-tile.is-in",
+      "duration": 800,
+      "delay": 400,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "figure.h-own-photo.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "figure.h-own-photo.is-in",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "dl.h-promises.is-in",
+      "duration": 800,
+      "delay": 80,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "dl.h-promises.is-in",
+      "duration": 800,
+      "delay": 80,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "opacity",
+      "target": "header.h-heading.h-heading-center",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "transform",
+      "target": "header.h-heading.h-heading-center",
+      "duration": 800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "h-rise",
+      "css": "@keyframes h-rise { 0% { opacity: 0; transform: translateY(10px); } }"
+    },
+    {
+      "name": "h-enter",
+      "css": "@keyframes h-enter { 0% { opacity: 0; transform: translateY(22px); filter: blur(6px); } }"
+    },
+    {
+      "name": "h-stage",
+      "css": "@keyframes h-stage { 0% { opacity: 0; transform: translateY(60px) scale(0.97); } }"
+    },
+    {
+      "name": "h-tilt",
+      "css": "@keyframes h-tilt { 0% { transform: perspective(1800px) rotateX(10deg) scale(0.95); } 100% { transform: none; } }"
+    },
+    {
+      "name": "h-swap",
+      "css": "@keyframes h-swap { 0% { opacity: 0; transform: translateY(12px) scale(0.985); } }"
+    },
+    {
+      "name": "h-icon-in",
+      "css": "@keyframes h-icon-in { 0% { opacity: 0; transform: translateY(14px) scale(0.92); } }"
+    },
+    {
+      "name": "consent-in",
+      "css": "@keyframes consent-in { 0% { opacity: 0; transform: translateY(12px); } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": "nav a:hover",
+      "css": "color: var(--ember);"
+    },
+    {
+      "selector": ".button:hover",
+      "css": "transform: translateY(-1px);"
+    },
+    {
+      "selector": ".button-dark:hover",
+      "css": "background: rgb(41, 48, 51);"
+    },
+    {
+      "selector": ".button-ember:hover",
+      "css": "background: var(--ember-dark);"
+    },
+    {
+      "selector": ".h-nav a:hover",
+      "css": "background: rgba(16, 35, 34, 0.06); color: var(--ink);"
+    },
+    {
+      "selector": ".h-link:hover",
+      "css": "background: rgba(16, 35, 34, 0.06); color: var(--ink);"
+    },
+    {
+      "selector": ".h-button:hover",
+      "css": "background: rgb(25, 53, 50);"
+    },
+    {
+      "selector": ".h-ghost:hover .h-play",
+      "css": "transform: scale(1.06);"
+    },
+    {
+      "selector": ".cite:hover, .cite[aria-pressed=\"true\"]",
+      "css": "background: var(--teal); color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".h-footer nav a:hover",
+      "css": "color: var(--ink);"
+    },
+    {
+      "selector": ".h-social a:hover",
+      "css": "color: var(--ink); border-color: var(--ink);"
+    },
+    {
+      "selector": ".h-footer-badges a:hover, .h-footer-badges a:focus-visible",
+      "css": "opacity: 1; filter: none;"
+    },
+    {
+      "selector": ".h-button:hover::after",
+      "css": "transform: translateX(120%);"
+    },
+    {
+      "selector": ".h-dark .cite:hover, .h-dark .cite[aria-pressed=\"true\"]",
+      "css": "background: var(--teal-bright); color: var(--night);"
+    },
+    {
+      "selector": ".es-landing .plan-actions .button:hover",
+      "css": "transform: none;"
+    },
+    {
+      "selector": ".h-tile:hover, .h-import-list li:hover",
+      "css": "transform: translateY(-3px); box-shadow: rgba(16, 35, 34, 0.09) 0px 22px 50px; border-color: rgba(16, 35, 34, 0.16);"
+    },
+    {
+      "selector": ".h-card:hover",
+      "css": "transform: translateY(-3px);"
+    },
+    {
+      "selector": ".h-tile-files:hover .h-file:nth-child(2n+1), .h-tile-files:hover li:nth-child(2n+1) .h-file",
+      "css": "transform: translateY(-4px);"
+    },
+    {
+      "selector": ".h-tile-files:hover li:nth-child(2n) .h-file",
+      "css": "transform: translateY(-2px);"
+    },
+    {
+      "selector": ".h-tile-spaces:hover .h-spaces li:nth-child(2n+1) img",
+      "css": "transform: translateY(-4px) rotate(-1.2deg);"
+    },
+    {
+      "selector": ".h-tile-spaces:hover .h-spaces li:nth-child(2n) img",
+      "css": "transform: translateY(3px) rotate(1deg);"
+    },
+    {
+      "selector": ".h-tile:hover .h-tile-app-icon",
+      "css": "transform: translateY(-3px) rotate(-3deg);"
+    },
+    {
+      "selector": ".es-landing.film-touring .h-header:not(:hover):not(:focus-within)",
+      "css": "opacity: 0;"
+    },
+    {
+      "selector": ".c-film-chapters button:hover",
+      "css": "color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".c-knob:hover",
+      "css": "background: rgba(233, 244, 241, 0.18); color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".film-ready .c-film-start:hover",
+      "css": "background: rgba(8, 20, 19, 0.18);"
+    },
+    {
+      "selector": ".film-ready .c-film-start:hover span",
+      "css": "transform: scale(1.06); background: rgb(23, 50, 48);"
+    },
+    {
+      "selector": ".es-landing .c-hero-pill:hover",
+      "css": "background: rgba(16, 35, 34, 0.11);"
+    },
+    {
+      "selector": ".h-tile:hover, .h-import-list li:hover, .h-card:hover",
+      "css": "transform: none; box-shadow: none; border-color: var(--line);"
+    },
+    {
+      "selector": ".consent-buttons button:hover",
+      "css": "background: rgba(255, 255, 255, 0.16);"
+    }
+  ],
+  "hoverRuleCount": 30,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "transform, box-shadow, border-color 0.45s, 0.45s, 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1), ease",
+      "count": 16
+    },
+    {
+      "value": "opacity, transform 0.8s, 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 14
+    },
+    {
+      "value": "transform, background, border-color 0.15s, 0.15s, 0.15s ease, ease, ease",
+      "count": 13
+    },
+    {
+      "value": "opacity, transform 0.45s, 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 6
+    },
+    {
+      "value": "transform 1.4s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 6
+    },
+    {
+      "value": "color 0.2s ease",
+      "count": 6
+    },
+    {
+      "value": "background, transform 0.2s, 0.15s ease, cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 6
+    },
+    {
+      "value": "background, color 0.2s, 0.2s ease, ease",
+      "count": 5
+    },
+    {
+      "value": "transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 5
+    },
+    {
+      "value": "transform, box-shadow 0.45s, 0.45s cubic-bezier(0.2, 0.7, 0.2, 1), cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "count": 4
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 2,
+  "libraries": [],
+  "canvases": [
+    {
+      "size": "1440x900",
+      "position": "absolute",
+      "zIndex": "4",
+      "fullBleed": true
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "click": [
+        "button#admin-console.button.button-ember",
+        "button.button.home-button",
+        "button",
+        "button#login-tab",
+        "button#register-tab",
+        "button#forgot-password.text-button.inline-action",
+        "button#account-button.h-link",
+        "button#approve-device.button.button-ember",
+        "button#resend-verification.button.button-light",
+        "button#open-web-workspace.button.button-ember",
+        "button#logout.text-button.danger",
+        "button#manage-billing.button.button-dark",
+        "button#buy-topup.button.button-light",
+        "button#disable-auto-topup.text-button.danger",
+        "button.cite",
+        "button.c-knob.c-knob-play",
+        "button.c-film-start",
+        "button.c-knob.c-knob-stop",
+        "button.c-knob.c-knob-prev",
+        "button.c-knob.c-knob-next",
+        "button.c-knob.c-knob-out",
+        "button.c-knob.c-knob-in",
+        "a.h-ghost",
+        "document",
+        "a"
+      ],
+      "submit": [
+        "form#auth-form"
+      ],
+      "scroll": [
+        "window"
+      ],
+      "change": [
+        "MediaQueryList"
+      ],
+      "pointerdown": [
+        "div.c-film-stage",
+        "window"
+      ],
+      "pointermove": [
+        "div.c-film-stage"
+      ],
+      "pointerup": [
+        "div.c-film-stage",
+        "window"
+      ],
+      "pointercancel": [
+        "div.c-film-stage"
+      ],
+      "dblclick": [
+        "div.c-film-stage",
+        "window"
+      ],
+      "wheel": [
+        "div.c-film-stage"
+      ],
+      "keydown": [
+        "window"
+      ],
+      "resize": [
+        "window"
+      ],
+      "es:purchase": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mousedown": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ],
+      "contextmenu": [
+        "window"
+      ]
+    },
+    "raf": 0,
+    "contexts": [
+      "2d 300x150"
+    ],
+    "observers": {
+      "IntersectionObserver": 2,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 0.0,
+  "idleChangeBox": null,
+  "requestAnimationFramePerSecond": 0.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Play the tour",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.8,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(8, 20, 19, 0.1)",
+          "rgba(8, 20, 19, 0.18)"
+        ]
+      }
+    },
+    {
+      "label": "Early access · Free to start, Pro from €",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(16, 35, 34, 0.07)",
+          "rgba(16, 35, 34, 0.11)"
+        ]
+      }
+    },
+    {
+      "label": "Download free",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgb(16, 35, 34)",
+          "rgb(25, 53, 50)"
+        ]
+      }
+    },
+    {
+      "label": "Watch the tour",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.55,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Home",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Spaces",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Notes",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Tasks",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Journal",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Ask",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.9
+    ],
+    "scroll": [
+      8.9,
+      18.1
+    ]
+  },
+  "recordedFrames": 622,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "url": "https://cuewake.app/",
+  "title": "Cuewake — Notes & Contextual Reminders for Mac",
+  "lang": "en",
+  "description": "Attach notes, checklists, links, and files to Mac apps and webpages. Find your next step when you return. One-time purchase. No account required.",
+  "themeColor": null,
+  "og": {
+    "title": "Cuewake — Notes & Contextual Reminders for Mac",
+    "description": "Attach notes, checklists, links, and files to Mac apps and webpages. Find your next step when you return. One-time purchase. No account required.",
+    "image": "https://framerusercontent.com/assets/RYpBbOrpREQolfngaaKXbxnJBfs.png",
+    "siteName": null
+  },
+  "generator": "Framer c72a88b",
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 14700
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(18, 18, 18)",
+        "weight": 3423642
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 43992
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.15)",
+        "weight": 23554
+      },
+      {
+        "color": "rgb(34, 34, 34)",
+        "weight": 22560
+      },
+      {
+        "color": "rgb(8, 8, 8)",
+        "weight": 2304
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.75)",
+        "weight": 2000
+      },
+      {
+        "color": "rgb(188, 188, 188)",
+        "weight": 1933
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.5)",
+        "weight": 1780
+      },
+      {
+        "color": "rgb(22, 22, 22)",
+        "weight": 1600
+      },
+      {
+        "color": "rgb(153, 153, 153)",
+        "weight": 1125
+      },
+      {
+        "color": "rgb(136, 136, 136)",
+        "weight": 784
+      },
+      {
+        "color": "rgb(27, 27, 27)",
+        "weight": 676
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 3518
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.75)",
+        "weight": 2777
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.5)",
+        "weight": 698
+      },
+      {
+        "color": "rgb(245, 245, 245)",
+        "weight": 189
+      },
+      {
+        "color": "rgb(153, 153, 153)",
+        "weight": 156
+      },
+      {
+        "color": "rgb(0, 0, 0)",
+        "weight": 128
+      },
+      {
+        "color": "rgb(119, 119, 119)",
+        "weight": 90
+      },
+      {
+        "color": "rgb(163, 163, 163)",
+        "weight": 57
+      },
+      {
+        "color": "rgb(136, 136, 136)",
+        "weight": 46
+      },
+      {
+        "color": "rgb(146, 146, 146)",
+        "weight": 24
+      }
+    ],
+    "border": []
+  },
+  "typography": {
+    "h1": {
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "size": "48px",
+      "weight": "500",
+      "lineHeight": "50.4px",
+      "letterSpacing": "-1.92px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Notes and contextual reminders for Mac"
+    },
+    "h2": {
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "size": "32px",
+      "weight": "500",
+      "lineHeight": "35.84px",
+      "letterSpacing": "-0.96px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "How do contextual reminders work?"
+    },
+    "h3": {
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "size": "18px",
+      "weight": "500",
+      "lineHeight": "26.1px",
+      "letterSpacing": "-0.27px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Leave a cue"
+    },
+    "p": {
+      "family": "Inter, \"Inter Placeholder\", sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "lineHeight": "16px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "macOS 14+ · Apple silicon"
+    },
+    "a": {
+      "family": "sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 238)",
+      "sample": "Get Cuewake"
+    },
+    "button": {
+      "family": "sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 0)",
+      "sample": ""
+    },
+    "nav a": {
+      "family": "sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 238)",
+      "sample": "Cuewake"
+    },
+    "body": {
+      "family": "sans-serif",
+      "size": "12px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(0, 0, 0)",
+      "sample": "macOS 14+ · Apple silicon Notes and contextual reminders for Mac Leave it here. Find it when you’re back. Attach a note,"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Geist",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Sans Arabic",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Fragment Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fragment Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Fragment Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "IBM Plex Sans Arabic",
+    "Inter",
+    "Inter Placeholder"
+  ],
+  "cssVariables": {
+    "--token-c8d5cb23-c08c-4787-92e4-78bb4669d199": "#000",
+    "--token-00ffe0d6-9725-4a9b-9120-a0134bcf7125": "#000000bf",
+    "--token-8548e355-ddb7-4ee9-9e83-12626e62cd19": "#fff",
+    "--token-9d0e625f-3525-447d-b0e1-3496e687fa06": "#fff9",
+    "--token-3e6be73f-04df-490c-998c-9c82ddde115a": "#00000080",
+    "--token-b6f9127d-62d2-4e49-b97c-48431abb975f": "#00000040",
+    "--token-b8c664e6-9339-48ce-a66c-2d5d3d3288eb": "#00000026",
+    "--token-adb215c2-ac78-4181-a693-d55cd7f5759c": "#0000000d",
+    "--token-2e10fabf-0034-45e9-9312-48dbb9fa848e": "#fff",
+    "--token-d41c871e-ccfa-43e5-8ba9-6c5c53669199": "#ffffffbf",
+    "--token-49094644-cb08-4b35-af55-1e85339019e2": "#ffffff80",
+    "--token-f9f11bdb-de33-4bd7-aa40-8f3629cb0d68": "#ffffff40",
+    "--token-94b3be58-5447-4a42-92e9-3e006fcbad33": "#ffffff26",
+    "--token-d09ee1a0-5073-474a-8365-52f9dc705e3c": "#121212",
+    "--token-6945fd2f-63c5-4670-a1f2-24a15c8b52e6": "#1a1a1a",
+    "--token-a4a17788-5322-44c2-a74f-59a90d7324d7": "#292929",
+    "--token-e5068466-9a02-437c-8763-bb781d30c871": "#3d3d3d",
+    "--token-7c116116-bdfd-469a-b06c-85765ddab6f7": "#565656",
+    "--token-046a53fa-a2a0-48fa-b783-3ee855ed376d": "#111",
+    "--token-d561fc17-ffe1-4280-a85a-ed791b936720": "#252525",
+    "--token-d9dc68f7-b4bc-4306-a4c5-fc46edbaee26": "#fff",
+    "--token-e9588e96-c390-4212-adf3-c1f6e675d3bd": "#999",
+    "--token-8438469e-e875-4c44-87aa-cf9ed6ec03cb": "#000",
+    "--token-20e8be11-53a0-400e-a96b-a710a98548ef": "#1c1c1c",
+    "--token-da5cf3f3-56ab-48de-813f-fc964fafd8fa": "#000",
+    "--token-b3db22e8-afa7-4aa4-a665-1b7adb43b053": "#fff",
+    "--token-13d727a3-9206-4618-b5c0-851b2d520471": "#8a8a8a",
+    "--token-f70c3c55-ea65-412b-a302-62cae28509f9": "#0d0d0d",
+    "--token-ff7e9969-30a0-457f-b0c2-c3484f969cce": "#2e2e2e",
+    "--token-f4d62661-1ad3-4941-8028-34f486312ad1": "#050505",
+    "--token-f606b297-7bcc-4f59-94be-27b90c19d2fb": "#8d8d8d",
+    "--token-7b8d87f2-6bcb-482c-a011-14f29bdc5912": "#fff",
+    "--token-f2d0b226-11d7-401c-9054-7d237b6a1775": "#fff",
+    "--token-5db4a903-36b3-4f67-b597-d8b9c8af2728": "#000",
+    "--token-dcbb78ff-9bab-4047-970b-a809a92fe3a0": "#222",
+    "--token-c85f02ec-ac55-4335-959f-1d6117f0ee79": "#e8edf3",
+    "--token-e9147738-11bf-439e-b830-75695c90df11": "#f9fafb",
+    "--token-e91758be-437f-4a48-9c8a-d16f61e210cb": "#fafafa",
+    "--token-77736be1-fdc1-4988-be0d-5ccec63c8141": "#000"
+  },
+  "buttons": [
+    {
+      "text": "Leave it here",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(0, 0, 0)",
+      "radius": "10px",
+      "padding": "0px 16px",
+      "font": "400 12px sans-serif",
+      "border": "0px outset rgb(0, 0, 0)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 45%)",
+      "count": 3
+    }
+  ],
+  "radii": [
+    {
+      "value": "13px",
+      "count": 75
+    },
+    {
+      "value": "100px",
+      "count": 23
+    },
+    {
+      "value": "100%",
+      "count": 23
+    },
+    {
+      "value": "12px",
+      "count": 22
+    },
+    {
+      "value": "8px",
+      "count": 15
+    },
+    {
+      "value": "10px",
+      "count": 11
+    },
+    {
+      "value": "4px",
+      "count": 5
+    },
+    {
+      "value": "14px",
+      "count": 3
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(0, 0, 0, 0.05) 0px 5px 5px 0px",
+      "count": 6
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://framerusercontent.com/images/y1ydmeLXBoHTi2oOVYpuCp3v1bM.png?scale-down-to=512&width=1254&height=1254",
+    "alt": "Cuewake app icon"
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://framerusercontent.com/images/Xjra252Eg0xXmncgAfYjOxF35U.png"
+    },
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://framerusercontent.com/images/Xjra252Eg0xXmncgAfYjOxF35U.png"
+    }
+  ],
+  "tech": [
+    "Framer",
+    "Google Fonts"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Notes and contextual reminders for Mac"
+    },
+    {
+      "tag": "h2",
+      "text": "How do contextual reminders work?"
+    },
+    {
+      "tag": "h2",
+      "text": "How do you attach a note to a Mac app?"
+    },
+    {
+      "tag": "h2",
+      "text": "Keep notes with the apps and webpages they belong to."
+    },
+    {
+      "tag": "h2",
+      "text": "Notes and reminders, made for your Mac."
+    },
+    {
+      "tag": "h2",
+      "text": "Save links and set reminders with fewer steps."
+    },
+    {
+      "tag": "h2",
+      "text": "Cuewake vs Apple Notes and Reminders"
+    },
+    {
+      "tag": "h2",
+      "text": "Cuewake, in their words."
+    },
+    {
+      "tag": "h2",
+      "text": "See what’s new."
+    },
+    {
+      "tag": "h2",
+      "text": "Pay once. Yours for good."
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently asked questions"
+    },
+    {
+      "tag": "h2",
+      "text": "Leave something for later you."
+    }
+  ],
+  "sections": 12,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://cuewake.app",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#121212",
+      "role": "background"
+    },
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#000000",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#353535",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#aaaaaa",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#000000",
+      "share": 0.76
+    },
+    {
+      "hex": "#090909",
+      "share": 0.062
+    },
+    {
+      "hex": "#161616",
+      "share": 0.055
+    },
+    {
+      "hex": "#020202",
+      "share": 0.04
+    },
+    {
+      "hex": "#353535",
+      "share": 0.037
+    },
+    {
+      "hex": "#010001",
+      "share": 0.024
+    },
+    {
+      "hex": "#aaaaaa",
+      "share": 0.022
+    },
+    {
+      "hex": "#000001",
+      "share": 0.0
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.png",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-11.jpg",
+    "scroll-12.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

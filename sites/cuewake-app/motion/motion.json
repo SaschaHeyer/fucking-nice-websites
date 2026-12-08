@@ -1,0 +1,780 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "highlightsSliderFill",
+      "target": "div",
+      "duration": 6000,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "span",
+      "duration": 900,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.44, 0, 0.13, 0.96)",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "div.framer-wkiqzl",
+      "duration": 600,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear(0 0%, 0.0107 1.694915254237288%, 0.0395 3.389830508474576%, 0.0818 5.084745762711864%, 0.1338 6.779661016949152%, 0.1924 8.474576271186441%, 0.255 10.16949152542373%, 0.3193 11.864406779661019%, 0.3837 13.559322033898308%, 0.4469 15.254237288135595%, 0.5078 16.949152542372882%, 0.5656 18.64406779661017%, 0.6199 20.338983050847457%, 0.6702 22.033898305084744%, 0.7164 23.72881355932203%, 0.7585 25.42372881355932%, 0.7964 27.118644067796605%, 0.8303 28.813559322033893%, 0.8604 30.50847457627118%, 0.8868 32.20338983050847%, 0.9099 33.89830508474576%, 0.9298 35.593220338983045%, 0.9468 37.28813559322033%, 0.9613 38.98305084745762%, 0.9734 40.677966101694906%, 0.9834 42.37288135593219%, 0.9916 44.06779661016948%, 0.9982 45.76271186440677%, 1.0035 47.457627118644055%, 1.0075 49.15254237288134%, 1.0105 50.84745762711863%, 1.0126 52.54237288135592%, 1.014 54.237288135593204%, 1.0148 55.93220338983049%, 1.0151 57.62711864406778%, 1.0151 59.322033898305065%, 1.0147 61.01694915254235%, 1.0142 62.71186440677964%, 1.0134 64.40677966101693%, 1.0126 66.10169491525421%, 1.0116 67.7966101694915%, 1.0107 69.49152542372879%, 1.0097 71.18644067796608%, 1.0087 72.88135593220336%, 1.0078 74.57627118644065%, 1.0069 76.27118644067794%, 1.006 77.96610169491522%, 1.0053 79.66101694915251%, 1.0045 81.3559322033898%, 1.0039 83.05084745762709%, 1.0033 84.74576271186437%, 1.0027 86.44067796610166%, 1.0023 88.13559322033895%, 1.0018 89.83050847457623%, 1.0015 91.52542372881354%, 1.0012 93.22033898305082%, 1.0009 94.91525423728811%, 1.0007 96.61016949152541%, 1.0005 98.30508474576271%, 1 100%)",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "div.framer-j0hs2x",
+      "duration": 600,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear(0 0%, 0.0107 1.694915254237288%, 0.0395 3.389830508474576%, 0.0818 5.084745762711864%, 0.1338 6.779661016949152%, 0.1924 8.474576271186441%, 0.255 10.16949152542373%, 0.3193 11.864406779661019%, 0.3837 13.559322033898308%, 0.4469 15.254237288135595%, 0.5078 16.949152542372882%, 0.5656 18.64406779661017%, 0.6199 20.338983050847457%, 0.6702 22.033898305084744%, 0.7164 23.72881355932203%, 0.7585 25.42372881355932%, 0.7964 27.118644067796605%, 0.8303 28.813559322033893%, 0.8604 30.50847457627118%, 0.8868 32.20338983050847%, 0.9099 33.89830508474576%, 0.9298 35.593220338983045%, 0.9468 37.28813559322033%, 0.9613 38.98305084745762%, 0.9734 40.677966101694906%, 0.9834 42.37288135593219%, 0.9916 44.06779661016948%, 0.9982 45.76271186440677%, 1.0035 47.457627118644055%, 1.0075 49.15254237288134%, 1.0105 50.84745762711863%, 1.0126 52.54237288135592%, 1.014 54.237288135593204%, 1.0148 55.93220338983049%, 1.0151 57.62711864406778%, 1.0151 59.322033898305065%, 1.0147 61.01694915254235%, 1.0142 62.71186440677964%, 1.0134 64.40677966101693%, 1.0126 66.10169491525421%, 1.0116 67.7966101694915%, 1.0107 69.49152542372879%, 1.0097 71.18644067796608%, 1.0087 72.88135593220336%, 1.0078 74.57627118644065%, 1.0069 76.27118644067794%, 1.006 77.96610169491522%, 1.0053 79.66101694915251%, 1.0045 81.3559322033898%, 1.0039 83.05084745762709%, 1.0033 84.74576271186437%, 1.0027 86.44067796610166%, 1.0023 88.13559322033895%, 1.0018 89.83050847457623%, 1.0015 91.52542372881354%, 1.0012 93.22033898305082%, 1.0009 94.91525423728811%, 1.0007 96.61016949152541%, 1.0005 98.30508474576271%, 1 100%)",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "__framer-editorbar-spinner-spin",
+      "css": "@keyframes __framer-editorbar-spinner-spin { 100% { transform: rotate(360deg); } }"
+    },
+    {
+      "name": "highlightsSliderFill",
+      "css": "@keyframes highlightsSliderFill { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": "[data-framer-component-type=\"Text\"] a:hover, [data-framer-component-type=\"Text\"] a div span:hover, [data-framer-component-type=\"Text\"] a span span span:hover, [",
+      "css": "--font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family))); --font-style: var(--framer-link-hover-font-style,var(--framer-link-font-style,var(--framer-font-style))); --fo"
+    },
+    {
+      "selector": "a.framer-text:where(:not(.framer-image)):hover, a.framer-text:hover span.framer-text:not([data-text-fill]), span.framer-text[data-nested-link]:hover, span.frame",
+      "css": "font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-blockquote-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))))); font"
+    },
+    {
+      "selector": "a.framer-text:hover, span.framer-text[data-nested-link]:hover",
+      "css": "color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-text-color,#000)))); text-decoration-line: var(--framer-link-hover-text-decoration,var(--framer-link-"
+    },
+    {
+      "selector": "a.framer-text:hover, span.framer-text[data-nested-link]:hover",
+      "css": "color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color,var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var"
+    },
+    {
+      "selector": "code.framer-text a.framer-text:hover, code.framer-text span.framer-text[data-nested-link]:hover",
+      "css": "color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-code-text-color,var(--framer-text-color,#000)))));"
+    },
+    {
+      "selector": "code.framer-text a.framer-text:hover, code.framer-text span.framer-text[data-nested-link]:hover",
+      "css": "color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color,var(--framer-blockquote-text-color-rgb,var(--framer-blockquote-text-color,var"
+    },
+    {
+      "selector": "a.framer-text:where(:not(.framer-image))[data-framer-page-link-current]:hover, a.framer-text[data-framer-page-link-current]:hover span.framer-text:not([data-tex",
+      "css": "color: inherit; font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, san"
+    },
+    {
+      "selector": "a.framer-text[data-framer-page-link-current]:hover, span.framer-text[data-framer-page-link-current]:hover",
+      "css": "color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-text-color,#000)))); text-decoration-line: var(--framer-link-hover-text-decoration,var(--framer-lin"
+    },
+    {
+      "selector": "a.framer-text[data-framer-page-link-current]:hover, span.framer-text[data-framer-page-link-current]:hover",
+      "css": "color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-current-text-color-rgb,var(--framer-link-current-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color"
+    },
+    {
+      "selector": "code.framer-text a.framer-text[data-framer-page-link-current]:hover, code.framer-text span.framer-text[data-framer-page-link-current]:hover",
+      "css": "color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-code-text-color,var(--framer-text-color,#000)))));"
+    },
+    {
+      "selector": "code.framer-text a.framer-text[data-framer-page-link-current]:hover, code.framer-text a.framer-text[data-framer-page-link-current]:hover span.framer-text:not([d",
+      "css": "color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-current-text-color-rgb,var(--framer-link-current-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color"
+    },
+    {
+      "selector": "[data-framer-component-type=\"DeprecatedRichText\"] a:hover, [data-framer-component-type=\"DeprecatedRichText\"] a:hover span:not([data-text-fill])",
+      "css": "font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer-link-hover-font-style,var(--framer-link-font-style"
+    },
+    {
+      "selector": "[data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-link-current]:hover, [data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-l",
+      "css": "font-family: var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif)))); font-style: var(--framer-link-hover-"
+    }
+  ],
+  "hoverRuleCount": 13,
+  "reducedMotionSupport": false,
+  "transitions": [
+    {
+      "value": "width 0.3s ease",
+      "count": 3
+    },
+    {
+      "value": "color 0.4s cubic-bezier(0.44, 0, 0.56, 1)",
+      "count": 1
+    },
+    {
+      "value": "background-color 0.46s cubic-bezier(0.34, 1.4, 0.64, 1)",
+      "count": 1
+    }
+  ],
+  "customCursors": [
+    {
+      "value": "grabbing",
+      "count": 104
+    },
+    {
+      "value": "grab",
+      "count": 10
+    }
+  ],
+  "scrollTimelines": [],
+  "stickyElements": 1,
+  "libraries": [
+    "Framer Motion / Framer"
+  ],
+  "canvases": [],
+  "videos": [
+    {
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/2Th0zCCVHy9A7K5y9dvlSH98sw.mp4"
+    },
+    {
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/tgv7tdAaiu3rsq7pm3831O5Td0.mp4"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/2RhG8oa5Wz05WNj7URE1NdSW7O4.mp4"
+    },
+    {
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/nAf4XL1AJXkwpmVXBf0QuETc7LI.mp4"
+    },
+    {
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/tIP4lalKADEIIPc0uTZ3ApJmH4.mp4"
+    },
+    {
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "src": "https://framerusercontent.com/assets/dWXBKTxXPCHgAE34VxUnt3jMlUA.mp4"
+    }
+  ],
+  "hooks": {
+    "listeners": {
+      "test": [
+        "window"
+      ],
+      "visibilitychange": [
+        "document",
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "mousedown": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "mouseup": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "touchcancel": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "touchend": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "touchstart": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "auxclick": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "dblclick": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "pointercancel": [
+        "body",
+        "div#main"
+      ],
+      "pointerdown": [
+        "body",
+        "div#main",
+        "document",
+        "div.framer-er1idv",
+        "div.framer-fcrunt",
+        "div.framer-1tw0wkx",
+        "div.framer-94kvym",
+        "div.framer-19qnrmx",
+        "div.framer-w8uc6g",
+        "div.framer-17p8v41",
+        "div.framer-q0ucc3",
+        "div.framer-zn0a94",
+        "div.framer-vq2qel",
+        "div.framer-5ktgxb",
+        "div.framer-15ovesk",
+        "div.framer-1w6u3m9",
+        "div.framer-1y4mahi",
+        "button.framer-1mrkgpl",
+        "button.framer-x1xrva",
+        "button.framer-1ulowjg",
+        "button.framer-3tdrjx",
+        "div.framer-1hal42w",
+        "div.framer-1a02bqp",
+        "div.framer-1a9q384",
+        "div"
+      ],
+      "pointerup": [
+        "body",
+        "div#main",
+        "document",
+        "window"
+      ],
+      "dragend": [
+        "body",
+        "div#main"
+      ],
+      "dragstart": [
+        "body",
+        "div#main"
+      ],
+      "drop": [
+        "body",
+        "div#main"
+      ],
+      "compositionend": [
+        "body",
+        "div#main"
+      ],
+      "compositionstart": [
+        "body",
+        "div#main"
+      ],
+      "keydown": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "keypress": [
+        "body",
+        "div#main"
+      ],
+      "keyup": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "input": [
+        "body",
+        "div#main"
+      ],
+      "textInput": [
+        "body",
+        "div#main"
+      ],
+      "copy": [
+        "body",
+        "div#main"
+      ],
+      "cut": [
+        "body",
+        "div#main"
+      ],
+      "paste": [
+        "body",
+        "div#main"
+      ],
+      "click": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "change": [
+        "body",
+        "div#main",
+        "MediaQueryList"
+      ],
+      "contextmenu": [
+        "body",
+        "div#main",
+        "window"
+      ],
+      "reset": [
+        "body",
+        "div#main"
+      ],
+      "abort": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "cancel": [
+        "div#main",
+        "body"
+      ],
+      "canplay": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "canplaythrough": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "close": [
+        "div#main",
+        "body"
+      ],
+      "drag": [
+        "div#main",
+        "body"
+      ],
+      "dragenter": [
+        "div#main",
+        "body"
+      ],
+      "dragexit": [
+        "div#main",
+        "body"
+      ],
+      "dragleave": [
+        "div#main",
+        "body"
+      ],
+      "dragover": [
+        "div#main",
+        "body"
+      ],
+      "durationchange": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "emptied": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "encrypted": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "ended": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "error": [
+        "div#main",
+        "img",
+        "link",
+        "video",
+        "body"
+      ],
+      "gotpointercapture": [
+        "div#main",
+        "body"
+      ],
+      "invalid": [
+        "div#main",
+        "body"
+      ],
+      "load": [
+        "div#main",
+        "img",
+        "link",
+        "body",
+        "window",
+        "iframe"
+      ],
+      "loadeddata": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "loadedmetadata": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "loadstart": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "lostpointercapture": [
+        "div#main",
+        "body"
+      ],
+      "mousemove": [
+        "div#main",
+        "body",
+        "window"
+      ],
+      "mouseout": [
+        "div#main",
+        "body"
+      ],
+      "mouseover": [
+        "div#main",
+        "body"
+      ],
+      "pause": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "play": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "playing": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "pointermove": [
+        "div#main",
+        "window",
+        "body"
+      ],
+      "pointerout": [
+        "div#main",
+        "body"
+      ],
+      "pointerover": [
+        "div#main",
+        "body"
+      ],
+      "progress": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "ratechange": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "resize": [
+        "div#main",
+        "window",
+        "video",
+        "body"
+      ],
+      "seeked": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "seeking": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "stalled": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "submit": [
+        "div#main",
+        "body"
+      ],
+      "suspend": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "timeupdate": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "volumechange": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "scroll": [
+        "div#main",
+        "window",
+        "div.framer-1hal42w",
+        "div.framer-1a02bqp",
+        "div.framer-1a9q384",
+        "div.framer-er1idv",
+        "body",
+        "document"
+      ],
+      "toggle": [
+        "div#main",
+        "body"
+      ],
+      "touchmove": [
+        "div#main",
+        "body"
+      ],
+      "waiting": [
+        "div#main",
+        "video",
+        "body"
+      ],
+      "wheel": [
+        "div#main",
+        "body",
+        "window"
+      ],
+      "animationend": [
+        "div#main",
+        "body"
+      ],
+      "animationiteration": [
+        "div#main",
+        "body"
+      ],
+      "animationstart": [
+        "div#main",
+        "body"
+      ],
+      "focusin": [
+        "div#main",
+        "body"
+      ],
+      "focusout": [
+        "div#main",
+        "body"
+      ],
+      "transitionend": [
+        "div#main",
+        "body"
+      ],
+      "compositionupdate": [
+        "div#main",
+        "body"
+      ],
+      "selectionchange": [
+        "document"
+      ],
+      "scrollend": [
+        "window"
+      ],
+      "popstate": [
+        "window"
+      ],
+      "navigate": [
+        "Navigation"
+      ],
+      "hashchange": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "mouseleave": [
+        "document"
+      ],
+      "blur": [
+        "window"
+      ],
+      "focus": [
+        "div.framer-fcrunt",
+        "div.framer-1tw0wkx",
+        "div.framer-94kvym",
+        "div.framer-19qnrmx",
+        "div.framer-w8uc6g",
+        "div.framer-17p8v41",
+        "div.framer-q0ucc3",
+        "div.framer-zn0a94",
+        "div.framer-vq2qel",
+        "div.framer-5ktgxb",
+        "div.framer-15ovesk",
+        "div.framer-1w6u3m9",
+        "div.framer-1y4mahi",
+        "button.framer-1mrkgpl",
+        "button.framer-x1xrva",
+        "button.framer-1ulowjg",
+        "button.framer-3tdrjx"
+      ],
+      "readystatechange": [
+        "document"
+      ],
+      "message": [
+        "window"
+      ],
+      "prerenderingchange": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ]
+    },
+    "raf": 979,
+    "contexts": [],
+    "observers": {
+      "ResizeObserver": 4,
+      "IntersectionObserver": 137,
+      "MutationObserver": 3
+    }
+  },
+  "idleChangePct": 0.0,
+  "idleChangeBox": null,
+  "requestAnimationFramePerSecond": 38.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Get Cuewake",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 33.14,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgb(255, 255, 255)",
+          "rgba(255, 255, 255, 0.75)"
+        ]
+      }
+    },
+    {
+      "label": "Start free for 7 days",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 32.37,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(255, 255, 255, 0.15)",
+          "rgba(255, 255, 255, 0.25)"
+        ]
+      }
+    },
+    {
+      "label": "🇬🇧 Hello, Cuewake! English",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 6.0,
+      "ambientChangePct": 5.93,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "🇸🇦 مرحبًا بك! العربية",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 3.39,
+      "ambientChangePct": 3.8,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "🇯🇵 こんにちは！ 日本語",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "🇨🇳 你好，Cuewake！ 中文",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "🇫🇷 Bonjour, Cuewake ! Français",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 5.96,
+      "ambientChangePct": 5.88,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "🇩🇪 Hallo, Cuewake! Deutsch",
+      "tag": "li",
+      "scrollY": 3600,
+      "pixelChangePct": 1.86,
+      "ambientChangePct": 1.44,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.5
+    ],
+    "scroll": [
+      8.5,
+      27.7
+    ]
+  },
+  "recordedFrames": 1197,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

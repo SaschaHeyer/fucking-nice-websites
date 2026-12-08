@@ -1,0 +1,588 @@
+{
+  "url": "https://findowmac.com/",
+  "title": "Scrolling Window Manager for Mac & Window Switcher | Findow",
+  "lang": "en",
+  "description": "Findow is the scrolling window manager for macOS: windows on one endless strip, plus tiling, a window switcher and saved workspaces. $9.99 once (holiday price, normally $19.99), with a 1-day free trial.",
+  "themeColor": null,
+  "og": {
+    "title": "Findow: the scrolling window manager for macOS",
+    "description": "Windows on one endless strip, plus tiling, a window switcher and saved workspaces, all in one Mac app. $9.99 once (holiday price, normally $19.99), with a 1-day free trial.",
+    "image": "https://findowmac.com/img/overview.jpg",
+    "siteName": "Findow"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 17501
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(233, 231, 225)",
+        "weight": 25465757
+      },
+      {
+        "color": "rgb(220, 217, 209)",
+        "weight": 7106762
+      },
+      {
+        "color": "rgb(251, 250, 247)",
+        "weight": 818238
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 801678
+      },
+      {
+        "color": "rgb(43, 63, 94)",
+        "weight": 763085
+      },
+      {
+        "color": "rgb(30, 30, 32)",
+        "weight": 670798
+      },
+      {
+        "color": "color(srgb 1 0.709804 0.278431 / 0.16)",
+        "weight": 236169
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.2)",
+        "weight": 132240
+      },
+      {
+        "color": "rgba(18, 18, 22, 0.78)",
+        "weight": 87199
+      },
+      {
+        "color": "rgba(127, 127, 127, 0.16)",
+        "weight": 85574
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.5)",
+        "weight": 66120
+      },
+      {
+        "color": "rgb(243, 243, 245)",
+        "weight": 59043
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(93, 90, 83)",
+        "weight": 8487
+      },
+      {
+        "color": "rgb(27, 27, 29)",
+        "weight": 4901
+      },
+      {
+        "color": "rgb(28, 28, 30)",
+        "weight": 659
+      },
+      {
+        "color": "rgb(125, 78, 0)",
+        "weight": 420
+      },
+      {
+        "color": "rgb(232, 232, 234)",
+        "weight": 216
+      },
+      {
+        "color": "rgb(107, 107, 114)",
+        "weight": 136
+      },
+      {
+        "color": "rgb(138, 143, 152)",
+        "weight": 62
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 57
+      },
+      {
+        "color": "rgb(161, 161, 168)",
+        "weight": 47
+      },
+      {
+        "color": "rgb(42, 26, 2)",
+        "weight": 38
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(0, 0, 0, 0.1)",
+        "weight": 8
+      },
+      {
+        "color": "rgba(27, 27, 29, 0.14)",
+        "weight": 2
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "76.32px",
+      "weight": "600",
+      "lineHeight": "74.7936px",
+      "letterSpacing": "-3.0528px",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": "Scrolling window manager for Mac"
+    },
+    "h2": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "56px",
+      "weight": "600",
+      "lineHeight": "58.24px",
+      "letterSpacing": "-2.24px",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": "Try our demo"
+    },
+    "h3": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "36px",
+      "weight": "600",
+      "lineHeight": "36px",
+      "letterSpacing": "-1.26px",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": "Find"
+    },
+    "p": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "21px",
+      "weight": "400",
+      "lineHeight": "30.45px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": "Findow finds any window, brings back whole workflows and arranges your desktop, so you don't need a separate Mac app for"
+    },
+    "a": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "17px",
+      "weight": "600",
+      "lineHeight": "26.35px",
+      "letterSpacing": "-0.17px",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": ""
+    },
+    "button": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "26.35px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": ""
+    },
+    "nav a": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "17px",
+      "weight": "600",
+      "lineHeight": "26.35px",
+      "letterSpacing": "-0.17px",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": ""
+    },
+    "body": {
+      "family": "Geist, -apple-system, system-ui, sans-serif",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "26.35px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(27, 27, 29)",
+      "sample": "Why Findow Find Workflows Arrange Compare Pricing FAQ Docs Guides Buy Scrolling window manager for Mac Buy for ≈€9 Findo"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Geist",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Geist"
+  ],
+  "cssVariables": {
+    "--bg": "#e9e7e1",
+    "--bg-2": "#dcd9d1",
+    "--card": "#fbfaf7",
+    "--cap-lo": "#dedbd4",
+    "--side": "#b4b0a8",
+    "--line": "rgba(27, 27, 29, .14)",
+    "--text": "#1b1b1d",
+    "--soft": "#5d5a53",
+    "--legend": "#625f58",
+    "--lit": "#ffb547",
+    "--lit-hi": "#ffc56c",
+    "--lit-lo": "#f09d22",
+    "--lit-side": "#b06e0f",
+    "--on-lit": "#2a1a02",
+    "--accent": "#7d4e00",
+    "--pill": "#1b1b1d",
+    "--pill-text": "#fff",
+    "--bezel": "#1b1b1d",
+    "--art": "linear-gradient(#d3d0c8, #c4c1b8)",
+    "--drop": "rgba(40, 34, 20, .2)",
+    "--shadow": "0 24px 50px rgba(40, 34, 20, .18)"
+  },
+  "buttons": [
+    {
+      "text": "⌃⌥Space Find a window",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 5px 0px 0px, rgba(0, 0, 0, 0) 0px 6px 0px 0px, rgba(40, 34, 20, 0.2) 0px 12.5px 20px 0px"
+    },
+    {
+      "text": "⌃⌥1 Coding",
+      "background": "rgb(27, 27, 29)",
+      "backgroundImage": null,
+      "color": "rgb(233, 231, 225)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(233, 231, 225)",
+      "shadow": "rgba(0, 0, 0, 0) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 1px 0px 0px, rgba(0, 0, 0, 0) 0px 2px 0px 0px, rgba(40, 34, 20, 0.2) 0px 2px 4px 0px"
+    },
+    {
+      "text": "⌃⌥2 Admin",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 5px 0px 0px, rgba(0, 0, 0, 0) 0px 6px 0px 0px, rgba(40, 34, 20, 0.2) 0px 12.5px 20px 0px"
+    },
+    {
+      "text": "⌃⌥3 Reading",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 5px 0px 0px, rgba(0, 0, 0, 0) 0px 6px 0px 0px, rgba(40, 34, 20, 0.2) 0px 12.5px 20px 0px"
+    },
+    {
+      "text": "⌃⌥T Tidy",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 5px 0px 0px, rgba(0, 0, 0, 0) 0px 6px 0px 0px, rgba(40, 34, 20, 0.2) 0px 12.5px 20px 0px"
+    },
+    {
+      "text": "⌃⌥→ Strip",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "12px",
+      "padding": "9px 14px 11px",
+      "font": "600 15px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 5px 0px 0px, rgba(0, 0, 0, 0) 0px 6px 0px 0px, rgba(40, 34, 20, 0.2) 0px 12.5px 20px 0px"
+    },
+    {
+      "text": "3D arc",
+      "background": "rgb(27, 27, 29)",
+      "backgroundImage": null,
+      "color": "rgb(233, 231, 225)",
+      "radius": "8px",
+      "padding": "6px 12px",
+      "font": "500 14px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(233, 231, 225)",
+      "shadow": "rgba(0, 0, 0, 0) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 1px 0px 0px, rgba(0, 0, 0, 0) 0px 2px 0px 0px, rgba(40, 34, 20, 0.2) 0px 2px 4px 0px"
+    },
+    {
+      "text": "Covers",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "color": "rgb(27, 27, 29)",
+      "radius": "8px",
+      "padding": "6px 12px",
+      "font": "500 14px Geist, -apple-system, system-ui, sans-serif",
+      "border": "0px none rgb(27, 27, 29)",
+      "shadow": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 3px 0px 0px, rgba(0, 0, 0, 0) 0px 4px 0px 0px, rgba(40, 34, 20, 0.2) 0px 7.5px 12px 0px"
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgb(251, 250, 247), rgb(222, 219, 212))",
+      "count": 97
+    },
+    {
+      "value": "linear-gradient(rgb(255, 197, 108), rgb(240, 157, 34))",
+      "count": 8
+    },
+    {
+      "value": "linear-gradient(rgb(211, 208, 200), rgb(196, 193, 184))",
+      "count": 7
+    },
+    {
+      "value": "radial-gradient(120% 110% at 50% 0px, rgb(43, 51, 80), rgb(16, 19, 29) 62%, rgb(9, 10, 16))",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "50%",
+      "count": 121
+    },
+    {
+      "value": "6px",
+      "count": 46
+    },
+    {
+      "value": "8px",
+      "count": 35
+    },
+    {
+      "value": "9px",
+      "count": 28
+    },
+    {
+      "value": "12px",
+      "count": 19
+    },
+    {
+      "value": "7px",
+      "count": 17
+    },
+    {
+      "value": "16px",
+      "count": 13
+    },
+    {
+      "value": "22px",
+      "count": 8
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 2px 0px 0px, rgba(0, 0, 0, 0) 0px 3px 0px 0px, rgba(40, 34, 20, 0.2) 0px 5px 8px 0px",
+      "count": 42
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.28) 0px 1px 0px 0px inset, rgb(180, 176, 168) 0px 3px 0px 0px, rgba(0, 0, 0, 0) 0px 4px 0px 0px, rgba(40, 34, 20, 0.2) 0px 7.5px 12px 0px",
+      "count": 32
+    },
+    {
+      "value": "rgba(25, 15, 50, 0.22) 0px 8px 22px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px",
+      "count": 19
+    },
+    {
+      "value": "rgba(40, 34, 20, 0.2) 0px 2px 5px -2px inset",
+      "count": 12
+    },
+    {
+      "value": "rgb(233, 231, 225) 0px 0px 0px 2px",
+      "count": 10
+    },
+    {
+      "value": "rgba(27, 27, 29, 0.14) 1px 0px 0px 0px",
+      "count": 10
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://findowmac.com/img/icon.png",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://findowmac.com/img/icon.png"
+    }
+  ],
+  "tech": [
+    "Google Fonts"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Scrolling window manager for Mac"
+    },
+    {
+      "tag": "h2",
+      "text": "Try our demo"
+    },
+    {
+      "tag": "h2",
+      "text": "Five jobs. One ≈€9 app."
+    },
+    {
+      "tag": "h2",
+      "text": "Hold, tab, type. You're there."
+    },
+    {
+      "tag": "h2",
+      "text": "Stop setting up your Mac every morning."
+    },
+    {
+      "tag": "h2",
+      "text": "One key to clear the mess."
+    },
+    {
+      "tag": "h2",
+      "text": "Arrange your way, or not at all."
+    },
+    {
+      "tag": "h2",
+      "text": "Draw the grid you want."
+    },
+    {
+      "tag": "h2",
+      "text": "Keep other people out of your screen."
+    },
+    {
+      "tag": "h2",
+      "text": "Everything is in the menu bar."
+    },
+    {
+      "tag": "h2",
+      "text": "Unplug a monitor. Keep your layout."
+    },
+    {
+      "tag": "h2",
+      "text": "How Findow compares."
+    }
+  ],
+  "sections": 18,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://findowmac.com",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#e9e7e1",
+      "role": "background"
+    },
+    {
+      "hex": "#fbfaf7",
+      "role": "background"
+    },
+    {
+      "hex": "#2b3f5e",
+      "role": "background"
+    },
+    {
+      "hex": "#5d5a53",
+      "role": "text"
+    },
+    {
+      "hex": "#1b1b1d",
+      "role": "text"
+    },
+    {
+      "hex": "#7d4e00",
+      "role": "text"
+    },
+    {
+      "hex": "#cf9a4b",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#e8e7e2",
+      "share": 0.248
+    },
+    {
+      "hex": "#cf9a4b",
+      "share": 0.236
+    },
+    {
+      "hex": "#e7e5e0",
+      "share": 0.168
+    },
+    {
+      "hex": "#e0d8ca",
+      "share": 0.137
+    },
+    {
+      "hex": "#f1f0ec",
+      "share": 0.123
+    },
+    {
+      "hex": "#e9e7e2",
+      "share": 0.047
+    },
+    {
+      "hex": "#e7e7e1",
+      "share": 0.036
+    },
+    {
+      "hex": "#e8e7e1",
+      "share": 0.005
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.png",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-11.jpg",
+    "scroll-12.jpg",
+    "scroll-sheet.jpg"
+  ]
+}
