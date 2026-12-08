@@ -1,0 +1,510 @@
+{
+  "url": "https://www.catpassword.com/",
+  "title": "Cat Password — Free Local Password Generator",
+  "lang": "en",
+  "description": "Generate free, cryptographically random passwords locally in your browser. Choose 8 to 48 characters and customize letters, numbers, and symbols.",
+  "themeColor": null,
+  "og": {
+    "title": "Cat Password — Free Local Password Generator",
+    "description": "Generate free, cryptographically random passwords locally in your browser. Choose 8 to 48 characters and customize letters, numbers, and symbols.",
+    "image": "https://www.catpassword.com/images/cat-password-social-v3.jpg",
+    "siteName": "Cat Password"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 900
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(5, 9, 5)",
+        "weight": 1296000
+      },
+      {
+        "color": "rgb(141, 107, 76)",
+        "weight": 1296000
+      },
+      {
+        "color": "rgb(11, 23, 13)",
+        "weight": 11415
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.72)",
+        "weight": 4364
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.12)",
+        "weight": 2312
+      },
+      {
+        "color": "rgb(157, 212, 132)",
+        "weight": 150
+      },
+      {
+        "color": "rgb(131, 214, 111)",
+        "weight": 64
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(40, 40, 31)",
+        "weight": 549
+      },
+      {
+        "color": "rgb(190, 197, 188)",
+        "weight": 453
+      },
+      {
+        "color": "rgb(240, 255, 234)",
+        "weight": 265
+      },
+      {
+        "color": "rgb(103, 223, 131)",
+        "weight": 77
+      },
+      {
+        "color": "rgba(184, 255, 157, 0.68)",
+        "weight": 41
+      },
+      {
+        "color": "rgb(169, 217, 149)",
+        "weight": 40
+      },
+      {
+        "color": "rgb(227, 255, 216)",
+        "weight": 26
+      },
+      {
+        "color": "rgb(184, 255, 157)",
+        "weight": 16
+      },
+      {
+        "color": "rgb(244, 241, 237)",
+        "weight": 16
+      },
+      {
+        "color": "rgb(131, 214, 111)",
+        "weight": 11
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(184, 255, 157, 0.2)",
+        "weight": 6
+      },
+      {
+        "color": "rgba(184, 255, 157, 0.42)",
+        "weight": 5
+      },
+      {
+        "color": "rgba(184, 255, 157, 0.18)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "64px",
+      "weight": "900",
+      "lineHeight": "69.12px",
+      "letterSpacing": "-2.88px",
+      "transform": "uppercase",
+      "color": "rgb(244, 241, 237)",
+      "sample": "MEET CAT PASSWORD"
+    },
+    "h2": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "19.2px",
+      "weight": "700",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(40, 40, 31)",
+      "sample": "100% Local & Private"
+    },
+    "h3": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "700",
+      "lineHeight": "22.4px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(216, 231, 214)",
+      "sample": "Is an online password generator actually safe to use?"
+    },
+    "p": {
+      "family": "SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "size": "81.6px",
+      "weight": "400",
+      "lineHeight": "86.496px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(211, 245, 197)",
+      "sample": "Pspsps"
+    },
+    "a": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(184, 255, 157)",
+      "sample": "About"
+    },
+    "button": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(184, 255, 157)",
+      "sample": ""
+    },
+    "nav a": {
+      "family": "Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(184, 255, 157)",
+      "sample": "About"
+    },
+    "code": {
+      "family": "monospace",
+      "size": "17px",
+      "weight": "400",
+      "lineHeight": "28.9px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(190, 197, 188)",
+      "sample": "crypto.getRandomValues()"
+    }
+  },
+  "fontFaces": [],
+  "loadedFontFamilies": [],
+  "cssVariables": {
+    "--screen-ink": "#b8ff9d",
+    "--screen-hot": "#e3ffd8",
+    "--screen-muted": "rgba(184,255,157,0.68)",
+    "--screen-dim": "rgba(184,255,157,0.2)",
+    "--screen-line": "rgba(184,255,157,0.42)",
+    "--screen-fill": "rgba(7,28,10,0.48)",
+    "--screen-fill-strong": "rgba(9,42,14,0.78)",
+    "--focus": "rgba(184,255,157,0.32)"
+  },
+  "buttons": [
+    {
+      "text": "cat-pass://shuffle",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "2px 0px",
+      "font": "800 12.48px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "8",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "0px 12px 0px 0px",
+      "font": "900 12.8px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "18",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "0px 12px 0px 0px",
+      "font": "900 12.8px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "28",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "0px 12px 0px 0px",
+      "font": "900 12.8px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "38",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "0px 12px 0px 0px",
+      "font": "900 12.8px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "48",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(184, 255, 157, 0.68)",
+      "radius": "0px",
+      "padding": "0px 12px 0px 0px",
+      "font": "900 12.8px SFMono-Regular, Consolas, \"Liberation Mono\", monospace",
+      "border": "0px none rgba(184, 255, 157, 0.68)",
+      "shadow": null
+    },
+    {
+      "text": "GENERATE",
+      "background": "rgba(0, 0, 0, 0.72)",
+      "backgroundImage": "linear-gradient(rgba(184, 255, 157, 0.2), rgba(12, 54, 18, 0.26)), none",
+      "color": "rgb(227, 255, 216)",
+      "radius": "2px",
+      "padding": "1px 10px",
+      "font": "900 14.72px Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "border": "1px solid rgba(184, 255, 157, 0.42)",
+      "shadow": "rgba(184, 255, 157, 0.12) 0px 0px 16px 0px inset, rgba(93, 255, 124, 0.12) 0px 0px 16px 0px"
+    },
+    {
+      "text": "Is an online password generator actually safe to use?",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(240, 255, 234)",
+      "radius": "8px",
+      "padding": "12px 16px",
+      "font": "700 16px Inter, ui-sans-serif, system-ui, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "border": "0px none rgb(240, 255, 234)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgba(175, 225, 145, 0.42), rgba(120, 172, 98, 0.24) 48%, rgba(72, 112, 66, 0.16))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgba(146, 204, 118, 0.34), rgba(90, 152, 78, 0.38))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgba(184, 255, 157, 0.2), rgba(12, 54, 18, 0.26)), none",
+      "count": 1
+    },
+    {
+      "value": "radial-gradient(720px 352px at max(17%, 50% - 384px) 0px, rgba(158, 101, 63, 0.15), rgba(0, 0, 0, 0) 76%), linear-gradient(rgb(13, 18, 23), rgb(20, 25, 27))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(color(srgb 0.933333 0.873333 0.672157), rgb(246, 232, 181) 27.2px, rgb(246, 232, 181) 48%, rgb(236, 218, 160))",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(color(srgb 0.827451 0.881569 0.757647), rgb(220, 233, 202) 27.2px, rgb(220, 233, 202) 48%, rgb(201, 219, 181))",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "8px",
+      "count": 18
+    },
+    {
+      "value": "999px",
+      "count": 3
+    },
+    {
+      "value": "2px",
+      "count": 3
+    },
+    {
+      "value": "0px 0px 0px 35.2px / 0px 0px 0px 43.2px",
+      "count": 2
+    },
+    {
+      "value": "50%",
+      "count": 1
+    },
+    {
+      "value": "0px 0px 35.2px / 0px 0px 43.2px",
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(0, 0, 0, 0.24) 0px 2px 3px 0px, rgba(0, 0, 0, 0.22) 0px 5px 9px 0px",
+      "count": 3
+    },
+    {
+      "value": "rgba(184, 255, 157, 0.08) 0px 0px 0px 1px inset, rgba(93, 255, 124, 0.08) 0px 0px 14px 0px",
+      "count": 2
+    },
+    {
+      "value": "rgb(131, 214, 111) 0px 0px 10px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(184, 255, 157, 0.05) 0px 0px 0px 1px, rgba(93, 255, 124, 0.05) 0px 0px 10px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(93, 255, 124, 0.12) 0px 0px 10px 0px",
+      "count": 1
+    },
+    {
+      "value": "rgba(93, 255, 124, 0.2) 0px 0px 10px 0px",
+      "count": 1
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "src": "https://www.catpassword.com/images/cat-password-lock.png",
+    "alt": ""
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": "16x16",
+      "href": "https://www.catpassword.com/favicon.ico?f4fb1166194d90a7"
+    },
+    {
+      "rel": "icon",
+      "sizes": "16x16",
+      "href": "https://www.catpassword.com/favicon.ico?f4fb1166194d90a7"
+    },
+    {
+      "rel": "icon",
+      "sizes": "96x96",
+      "href": "https://www.catpassword.com/icon.png?43df0d634376ea6b"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "180x180",
+      "href": "https://www.catpassword.com/apple-icon.png?741f7d92c2876635"
+    }
+  ],
+  "tech": [
+    "Next.js"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "MEET CAT PASSWORD"
+    },
+    {
+      "tag": "h2",
+      "text": "100% Local & Private"
+    },
+    {
+      "tag": "h2",
+      "text": "Chaotic Cat Animations"
+    },
+    {
+      "tag": "h2",
+      "text": "Tuned for Any Login"
+    },
+    {
+      "tag": "h2",
+      "text": "Frequently Asked Questions"
+    }
+  ],
+  "sections": 1,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://catpassword.com",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#050905",
+      "role": "background"
+    },
+    {
+      "hex": "#8d6b4c",
+      "role": "background"
+    },
+    {
+      "hex": "#28281f",
+      "role": "text"
+    },
+    {
+      "hex": "#bec5bc",
+      "role": "text"
+    },
+    {
+      "hex": "#f0ffea",
+      "role": "text"
+    },
+    {
+      "hex": "#67df83",
+      "role": "text"
+    },
+    {
+      "hex": "#b59c8e",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#f0dab5",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#98847a",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#050713",
+      "share": 0.164
+    },
+    {
+      "hex": "#765c51",
+      "share": 0.156
+    },
+    {
+      "hex": "#b59c8e",
+      "share": 0.138
+    },
+    {
+      "hex": "#c6ad97",
+      "share": 0.125
+    },
+    {
+      "hex": "#f0dab5",
+      "share": 0.125
+    },
+    {
+      "hex": "#98847a",
+      "share": 0.111
+    },
+    {
+      "hex": "#0a0914",
+      "share": 0.107
+    },
+    {
+      "hex": "#422e28",
+      "share": 0.075
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.ico",
+    "logo": "logo.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

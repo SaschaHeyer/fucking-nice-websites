@@ -1,0 +1,470 @@
+{
+  "animations": [],
+  "keyframes": [],
+  "hoverRules": [
+    {
+      "selector": ".brand-link:hover",
+      "css": "opacity: 0.92;"
+    },
+    {
+      "selector": ".nav-trigger:hover, .nav-link:hover, .nav-trigger[aria-expanded=\"true\"]",
+      "css": "color: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".dropdown-link:hover, .dropdown-link:focus-visible, .dropdown-link.is-highlighted",
+      "css": "background-color: var(--glass-hover); color: rgb(255, 255, 255); outline: none;"
+    },
+    {
+      "selector": ".nav-signin:hover",
+      "css": "opacity: 0.82;"
+    },
+    {
+      "selector": ".btn-pill-nav:hover",
+      "css": "background: rgb(244, 247, 252); box-shadow: rgba(18, 30, 56, 0.18) 0px 4px 16px;"
+    },
+    {
+      "selector": ".btn-pill-primary:hover",
+      "css": "background: rgb(243, 246, 251); box-shadow: rgba(20, 34, 62, 0.2) 0px 6px 20px;"
+    },
+    {
+      "selector": ".btn-pill-secondary:hover",
+      "css": "background: var(--pill-outline-hover); border-color: rgba(255, 255, 255, 0.54); color: rgb(255, 255, 255);"
+    }
+  ],
+  "hoverRuleCount": 7,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "background-color, color 0.16s, 0.16s ease, ease",
+      "count": 12
+    },
+    {
+      "value": "color, opacity 0.18s, 0.18s ease, ease",
+      "count": 4
+    },
+    {
+      "value": "transform, opacity 0.22s, 0.18s cubic-bezier(0.22, 1, 0.36, 1), ease",
+      "count": 3
+    },
+    {
+      "value": "opacity, transform, visibility 0.2s, 0.22s, 0.2s cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1), linear",
+      "count": 3
+    },
+    {
+      "value": "background-color, border-color, color, transform, box-shadow 0.18s, 0.18s, 0.18s, 0.14s, 0.18s ease, ease, ease, ease, ease",
+      "count": 3
+    },
+    {
+      "value": "opacity 0.35s ease-out",
+      "count": 1
+    },
+    {
+      "value": "opacity 0.2s ease",
+      "count": 1
+    },
+    {
+      "value": "opacity 0.18s ease",
+      "count": 1
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [
+    "three.js"
+  ],
+  "canvases": [
+    {
+      "size": "1440x900",
+      "position": "static",
+      "zIndex": "auto",
+      "fullBleed": true
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "test": [
+        "window"
+      ],
+      "abort": [
+        "div#root"
+      ],
+      "auxclick": [
+        "div#root",
+        "window"
+      ],
+      "beforetoggle": [
+        "div#root"
+      ],
+      "cancel": [
+        "div#root"
+      ],
+      "canplay": [
+        "div#root"
+      ],
+      "canplaythrough": [
+        "div#root"
+      ],
+      "click": [
+        "div#root",
+        "window"
+      ],
+      "close": [
+        "div#root"
+      ],
+      "contextmenu": [
+        "div#root",
+        "window"
+      ],
+      "copy": [
+        "div#root"
+      ],
+      "cut": [
+        "div#root"
+      ],
+      "drag": [
+        "div#root"
+      ],
+      "dragend": [
+        "div#root"
+      ],
+      "dragenter": [
+        "div#root"
+      ],
+      "dragexit": [
+        "div#root"
+      ],
+      "dragleave": [
+        "div#root"
+      ],
+      "dragover": [
+        "div#root"
+      ],
+      "dragstart": [
+        "div#root"
+      ],
+      "drop": [
+        "div#root"
+      ],
+      "durationchange": [
+        "div#root"
+      ],
+      "emptied": [
+        "div#root"
+      ],
+      "encrypted": [
+        "div#root"
+      ],
+      "ended": [
+        "div#root"
+      ],
+      "error": [
+        "div#root",
+        "img"
+      ],
+      "gotpointercapture": [
+        "div#root"
+      ],
+      "input": [
+        "div#root"
+      ],
+      "invalid": [
+        "div#root"
+      ],
+      "keydown": [
+        "div#root",
+        "document"
+      ],
+      "keypress": [
+        "div#root"
+      ],
+      "keyup": [
+        "div#root"
+      ],
+      "load": [
+        "div#root",
+        "img"
+      ],
+      "loadeddata": [
+        "div#root"
+      ],
+      "loadedmetadata": [
+        "div#root"
+      ],
+      "loadstart": [
+        "div#root"
+      ],
+      "lostpointercapture": [
+        "div#root"
+      ],
+      "mousedown": [
+        "div#root",
+        "window"
+      ],
+      "mousemove": [
+        "div#root",
+        "window"
+      ],
+      "mouseout": [
+        "div#root"
+      ],
+      "mouseover": [
+        "div#root"
+      ],
+      "mouseup": [
+        "div#root",
+        "window"
+      ],
+      "paste": [
+        "div#root"
+      ],
+      "pause": [
+        "div#root"
+      ],
+      "play": [
+        "div#root"
+      ],
+      "playing": [
+        "div#root"
+      ],
+      "pointercancel": [
+        "div#root"
+      ],
+      "pointerdown": [
+        "div#root",
+        "document",
+        "window"
+      ],
+      "pointermove": [
+        "div#root",
+        "window"
+      ],
+      "pointerout": [
+        "div#root"
+      ],
+      "pointerover": [
+        "div#root"
+      ],
+      "pointerup": [
+        "div#root",
+        "window"
+      ],
+      "progress": [
+        "div#root"
+      ],
+      "ratechange": [
+        "div#root"
+      ],
+      "reset": [
+        "div#root"
+      ],
+      "resize": [
+        "div#root",
+        "window"
+      ],
+      "seeked": [
+        "div#root"
+      ],
+      "seeking": [
+        "div#root"
+      ],
+      "stalled": [
+        "div#root"
+      ],
+      "submit": [
+        "div#root"
+      ],
+      "suspend": [
+        "div#root"
+      ],
+      "timeupdate": [
+        "div#root"
+      ],
+      "touchcancel": [
+        "div#root",
+        "window"
+      ],
+      "touchend": [
+        "div#root",
+        "window"
+      ],
+      "touchstart": [
+        "div#root",
+        "window"
+      ],
+      "volumechange": [
+        "div#root"
+      ],
+      "scroll": [
+        "div#root"
+      ],
+      "toggle": [
+        "div#root"
+      ],
+      "touchmove": [
+        "div#root"
+      ],
+      "waiting": [
+        "div#root"
+      ],
+      "wheel": [
+        "div#root"
+      ],
+      "scrollend": [
+        "div#root"
+      ],
+      "animationend": [
+        "div#root"
+      ],
+      "animationiteration": [
+        "div#root"
+      ],
+      "animationstart": [
+        "div#root"
+      ],
+      "dblclick": [
+        "div#root",
+        "window"
+      ],
+      "focusin": [
+        "div#root"
+      ],
+      "focusout": [
+        "div#root"
+      ],
+      "transitionrun": [
+        "div#root"
+      ],
+      "transitionstart": [
+        "div#root"
+      ],
+      "transitioncancel": [
+        "div#root"
+      ],
+      "transitionend": [
+        "div#root"
+      ],
+      "change": [
+        "div#root",
+        "MediaQueryList"
+      ],
+      "compositionend": [
+        "div#root"
+      ],
+      "textInput": [
+        "div#root"
+      ],
+      "compositionstart": [
+        "div#root"
+      ],
+      "compositionupdate": [
+        "div#root"
+      ],
+      "selectionchange": [
+        "document"
+      ],
+      "pointerleave": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ]
+    },
+    "raf": 1986,
+    "contexts": [
+      "webgpu 300x150"
+    ],
+    "observers": {
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 2.8,
+  "idleChangeBox": [
+    0,
+    0,
+    1440,
+    553
+  ],
+  "requestAnimationFramePerSecond": 178.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 23.48,
+      "farChangePct": 4.44
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 4.15
+    }
+  ],
+  "reactsToCursor": true,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Blogs",
+      "tag": "li",
+      "scrollY": 0,
+      "pixelChangePct": 0.9,
+      "ambientChangePct": 0.65,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Case study",
+      "tag": "li",
+      "scrollY": 0,
+      "pixelChangePct": 5.11,
+      "ambientChangePct": 2.82,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "About us",
+      "tag": "li",
+      "scrollY": 0,
+      "pixelChangePct": 4.14,
+      "ambientChangePct": 2.92,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Careers",
+      "tag": "li",
+      "scrollY": 0,
+      "pixelChangePct": 16.48,
+      "ambientChangePct": 5.65,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.4
+    ],
+    "scroll": [
+      8.4,
+      9.2
+    ]
+  },
+  "recordedFrames": 527,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

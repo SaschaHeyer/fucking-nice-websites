@@ -11,9 +11,11 @@ Screenshots, logos and trademarks belong to their owners and are here as design 
 If you own one of these sites and want it removed, open an issue and it goes.
 
 <!-- gallery:start -->
-1 sites, newest first.
+3 sites, newest first.
 
 | | |
 |---|---|
+| <a href="sites/runcycle-wasmer-app/"><img src="sites/runcycle-wasmer-app/screenshots/desktop-hero.jpg" width="360" alt="runcycle"></a> | **[runcycle](sites/runcycle-wasmer-app/)**<br>[runcycle.wasmer.app](https://runcycle.wasmer.app/)<br><br>A plain SaaS hero made unforgettable by one real-time 3D cherry-blossom canopy that sways, sheds petals and lets your cursor knock blossoms loose.<br><br>`landing-page` `webgl` `cursor-effect` `three-js` `single-screen` `physics`<br><sub>added 2026-12-08</sub> |
 | <a href="sites/getinsomnia-app/"><img src="sites/getinsomnia-app/screenshots/desktop-hero.jpg" width="360" alt="Insomnia"></a> | **[Insomnia](sites/getinsomnia-app/)**<br>[getinsomnia.app](https://getinsomnia.app/)<br><br>A menu bar utility sold as a story: the page wakes from sunrise into a starry ASCII night as you scroll, and your cursor parts the clouds.<br><br>`mac-app` `scroll-story` `ascii-art` `webgl` `cursor-effect` `serif-display`<br><sub>added 2026-12-08</sub> |
+| <a href="sites/catpassword-com/"><img src="sites/catpassword-com/screenshots/desktop-hero.jpg" width="360" alt="Cat Password"></a> | **[Cat Password](sites/catpassword-com/)**<br>[www.catpassword.com](https://www.catpassword.com/)<br><br>A password generator turned into a cosy rendered room: press Generate and a cat walks over the keyboard and types your password on the monitor.<br><br>`tool` `3d-render` `video-scenes` `mascot` `single-screen` `mono-type`<br><sub>added 2026-12-08</sub> |
 <!-- gallery:end -->

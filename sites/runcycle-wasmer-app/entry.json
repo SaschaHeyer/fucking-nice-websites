@@ -1,0 +1,7 @@
+{
+  "name": "runcycle",
+  "url": "https://runcycle.wasmer.app/",
+  "added": "2026-12-08",
+  "tagline": "A plain SaaS hero made unforgettable by one real-time 3D cherry-blossom canopy that sways, sheds petals and lets your cursor knock blossoms loose.",
+  "tags": ["landing-page", "webgl", "cursor-effect", "three-js", "single-screen", "physics"]
+}

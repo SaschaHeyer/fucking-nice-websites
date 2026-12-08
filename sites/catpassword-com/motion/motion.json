@@ -1,0 +1,828 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "terminal-caret",
+      "target": "span.terminal-cursor",
+      "duration": 620,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "terminal-caret",
+      "css": "@keyframes terminal-caret { 50% { opacity: 0; } }"
+    },
+    {
+      "name": "tooltip-fade-in",
+      "css": "@keyframes tooltip-fade-in { 0% { opacity: 0; transform: scale(0.96); } 100% { opacity: 1; transform: scale(1); } }"
+    },
+    {
+      "name": "stampede-screen-shake",
+      "css": "@keyframes stampede-screen-shake { 0% { transform: translate3d(-2px, 1px, 0px) rotate(-0.8deg); } 8% { transform: translate3d(3px, -2px, 0px) rotate(1.8deg); } 21% { transform: translate3d(-4px, 2px, 0px) rotate(-1.9deg); } 29% { transform: translate3d(3px, -2px, 0px) rotate(1.8deg); } 38% { transform: translate3d(-3px, 2px, 0px) rotate(-1.3deg); } 46% { transform: translate3d(2px, -1px, 0px) rotate(0.8deg); } 54% { transform: translate3d(-2px, 1px, 0px) rotate(-0.8deg); } 63% { transform: trans"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".generator-about-link--corner:hover .generator-about-link__face",
+      "css": "color: var(--screen-hot); background: rgb(23, 45, 25);"
+    },
+    {
+      "selector": ".generator-information__link:hover",
+      "css": "color: rgb(154, 255, 176);"
+    },
+    {
+      "selector": ".home-scenes__pill-link:hover",
+      "css": "background: rgb(23, 45, 25);"
+    },
+    {
+      "selector": ".generator-about-link:hover, .home-scenes__pill-link:hover",
+      "css": "color: var(--screen-hot);"
+    },
+    {
+      "selector": ".audio-play-toggle:hover, .audio-toggle:hover",
+      "css": "color: var(--screen-hot);"
+    },
+    {
+      "selector": ".terminal-video-trigger:not(:disabled):hover, .terminal-video-trigger[aria-expanded=\"true\"]",
+      "css": "color: var(--screen-hot); text-shadow: rgba(93, 255, 124, 0.28) 0px 0px 10px;"
+    },
+    {
+      "selector": ".video-selector-menu .video-option:hover",
+      "css": "color: var(--screen-hot);"
+    },
+    {
+      "selector": ".icon-button:not(:disabled):hover",
+      "css": "background: var(--screen-fill-strong);"
+    },
+    {
+      "selector": ".length-tick:hover",
+      "css": "color: var(--screen-hot); text-shadow: rgba(93, 255, 124, 0.28) 0px 0px 10px;"
+    },
+    {
+      "selector": ".generate-button:not(:disabled):hover",
+      "css": "background: var(--primary-button-hover-background);"
+    },
+    {
+      "selector": ".header-button-group .screen-button:not(:disabled):hover",
+      "css": "background-color: color-mix(in srgb,var(--screen-hot) 14%,transparent);"
+    },
+    {
+      "selector": ".character-row:hover",
+      "css": "color: var(--screen-hot); border-color: rgba(184, 255, 157, 0.42); background: rgba(28, 80, 32, 0.24); box-shadow: rgba(93, 255, 124, 0.12) 0px 0px 14px;"
+    },
+    {
+      "selector": ".accordion__trigger:hover .accordion__title",
+      "css": "text-decoration: underline; text-underline-offset: 0.18em;"
+    }
+  ],
+  "hoverRuleCount": 13,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "color, background, border-color, box-shadow 0.16s, 0.16s, 0.16s, 0.16s ease, ease, ease, ease",
+      "count": 6
+    },
+    {
+      "value": "opacity 0.5s ease",
+      "count": 4
+    },
+    {
+      "value": "opacity, transform 0.18s, 0.24s ease, cubic-bezier(0.22, 1, 0.36, 1)",
+      "count": 2
+    },
+    {
+      "value": "transform 0.82s cubic-bezier(0.22, 1, 0.36, 1)",
+      "count": 1
+    },
+    {
+      "value": "transform 0.18s ease",
+      "count": 1
+    },
+    {
+      "value": "opacity, transform, visibility 0.14s, 0.14s, 0s ease-in, ease-in, linear",
+      "count": 1
+    },
+    {
+      "value": "color, text-shadow 0.3s, 0.3s ease, ease",
+      "count": 1
+    }
+  ],
+  "customCursors": [
+    {
+      "value": "not-allowed",
+      "count": 12
+    },
+    {
+      "value": "",
+      "count": 10
+    },
+    {
+      "value": "grab",
+      "count": 1
+    }
+  ],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [],
+  "canvases": [],
+  "videos": [
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://www.catpassword.com/videos/optimized/walk.682c49e8c94806c8.webm"
+    },
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://www.catpassword.com/videos/optimized/portal.4389ee89dac3e0b8.webm"
+    },
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://www.catpassword.com/videos/optimized/telekinesis.274d3977951a761a.webm"
+    },
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://www.catpassword.com/videos/optimized/mug-nudge.de0bb6d00a200492.webm"
+    },
+    {
+      "autoplay": false,
+      "loop": false,
+      "muted": true,
+      "src": "https://www.catpassword.com/videos/optimized/stampede.4fe381c7ad87e077.webm"
+    }
+  ],
+  "hooks": {
+    "listeners": {
+      "test": [
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "abort": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "auxclick": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "beforetoggle": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "cancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "canplay": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "canplaythrough": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "click": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "close": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "contextmenu": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "copy": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "cut": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "drag": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragenter": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragexit": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragleave": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dragstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "drop": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "durationchange": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "emptied": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "encrypted": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "ended": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "error": [
+        "document",
+        "img",
+        "window",
+        "source",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "fullscreenchange": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "fullscreenerror": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "gotpointercapture": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "input": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "invalid": [
+        "document",
+        "div#__next-route-announcer__",
+        "input"
+      ],
+      "keydown": [
+        "document",
+        "window",
+        "div#__next-route-announcer__"
+      ],
+      "keypress": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "keyup": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "load": [
+        "document",
+        "img",
+        "source",
+        "div#__next-route-announcer__"
+      ],
+      "loadeddata": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "loadedmetadata": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "loadstart": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "lostpointercapture": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mousedown": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mousemove": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mouseout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mouseover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "mouseup": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "paste": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pause": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "play": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "playing": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "pointercancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerdown": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "pointermove": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerover": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "pointerup": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "progress": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "ratechange": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "reset": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "resize": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "seeked": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "seeking": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "stalled": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "submit": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "suspend": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "timeupdate": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "touchcancel": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchend": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchstart": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "volumechange": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "scroll": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "toggle": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "touchmove": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "waiting": [
+        "document",
+        "div#__next-route-announcer__",
+        "video"
+      ],
+      "wheel": [
+        "document",
+        "window",
+        "div#__next-route-announcer__"
+      ],
+      "scrollend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationiteration": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "animationstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "dblclick": [
+        "document",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "focusin": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "focusout": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionrun": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitioncancel": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "transitionend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "change": [
+        "document",
+        "div#__next-route-announcer__",
+        "MediaQueryList"
+      ],
+      "compositionend": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "textInput": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "compositionstart": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "compositionupdate": [
+        "document",
+        "div#__next-route-announcer__"
+      ],
+      "popstate": [
+        "window"
+      ],
+      "hashchange": [
+        "window"
+      ],
+      "unhandledrejection": [
+        "window"
+      ],
+      "offline": [
+        "window"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ]
+    },
+    "raf": 3,
+    "contexts": [],
+    "observers": {
+      "IntersectionObserver": 1,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 0.0,
+  "idleChangeBox": null,
+  "requestAnimationFramePerSecond": 0.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.53,
+      "farChangePct": 0.0
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 0.0
+    }
+  ],
+  "reactsToCursor": false,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Turn audio off",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgb(184, 255, 157)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgb(184, 255, 157)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgb(184, 255, 157) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "cat-pass://shuffle",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 2.16,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "8",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.84,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "18",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.36,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "28",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.6,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "38",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.51,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "48",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 1.6,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "color": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "borderColor": [
+          "rgba(184, 255, 157, 0.68)",
+          "rgb(227, 255, 216)"
+        ],
+        "outline": [
+          "rgba(184, 255, 157, 0.68) none 3px",
+          "rgb(227, 255, 216) none 3px"
+        ]
+      }
+    },
+    {
+      "label": "Copy password",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Hide password",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "GENERATE",
+      "tag": "button",
+      "scrollY": 0,
+      "pixelChangePct": 8.95,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(0, 0, 0, 0.72)",
+          "rgba(0, 0, 0, 0.2)"
+        ],
+        "backgroundImage": [
+          "linear-gradient(rgba(184, 255, 157, 0.2), rgba(12, 54, 18, 0.26)), none",
+          "linear-gradient(rgba(184, 255, 157, 0.32), rgba(12, 54, 18, 0.34)), none"
+        ]
+      }
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.0
+    ],
+    "scroll": [
+      8.0,
+      8.8
+    ]
+  },
+  "recordedFrames": 227,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

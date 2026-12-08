@@ -1,0 +1,530 @@
+{
+  "url": "https://runcycle.wasmer.app/",
+  "title": "runcycle — Connect the dots. Skip the busywork.",
+  "lang": "en",
+  "description": "Runcycle connects your entire health stack, so your team spends less time wiring things up and more on what matters.",
+  "themeColor": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "siteName": null
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 900
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(68, 98, 150)",
+        "weight": 2592000
+      },
+      {
+        "color": "rgba(114, 138, 178, 0.16)",
+        "weight": 25437
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 10306
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.11)",
+        "weight": 4968
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.07)",
+        "weight": 4926
+      }
+    ],
+    "text": [
+      {
+        "color": "rgba(255, 255, 255, 0.9)",
+        "weight": 126
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 33
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.95)",
+        "weight": 32
+      },
+      {
+        "color": "rgb(24, 27, 32)",
+        "weight": 28
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.94)",
+        "weight": 22
+      },
+      {
+        "color": "rgba(218, 229, 248, 0.56)",
+        "weight": 17
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.88)",
+        "weight": 10
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.84)",
+        "weight": 5
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(255, 255, 255, 0.34)",
+        "weight": 2
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.95)",
+        "weight": 1
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "67.968px",
+      "weight": "400",
+      "lineHeight": "72.7258px",
+      "letterSpacing": "-2.17498px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Connect the dots. Skip the busywork."
+    },
+    "p": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "15.04px",
+      "weight": "400",
+      "lineHeight": "22.2592px",
+      "letterSpacing": "-0.09024px",
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.9)",
+      "sample": "Runcycle connects your entire health stack, so your team spends less time wiring things up and more on what matters."
+    },
+    "a": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "18.88px",
+      "weight": "400",
+      "lineHeight": "18.88px",
+      "letterSpacing": "-0.472px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "run cycle"
+    },
+    "button": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "14.112px",
+      "weight": "450",
+      "lineHeight": "normal",
+      "letterSpacing": "-0.112896px",
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.94)",
+      "sample": "Features"
+    },
+    "nav a": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "18.88px",
+      "weight": "400",
+      "lineHeight": "18.88px",
+      "letterSpacing": "-0.472px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "run cycle"
+    },
+    "body": {
+      "family": "Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "normal",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "run cycle Features Resources Blogs Case study About us Careers Company Pricing Sign in Get started Connect the dots. Ski"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "300",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Inter"
+  ],
+  "cssVariables": {
+    "--sky-top": "#405e91",
+    "--sky-mid": "#446296",
+    "--sky-lower": "#4c699b",
+    "--sky-bottom": "#556fa0",
+    "--ink-white": "#ffffff",
+    "--ink-soft": "rgba(255, 255, 255, 0.90)",
+    "--ink-muted": "rgba(218, 229, 248, 0.56)",
+    "--ink-dark": "#181b20",
+    "--glass-bg": "rgba(114, 138, 178, 0.16)",
+    "--glass-border": "rgba(255, 255, 255, 0.34)",
+    "--glass-hover": "rgba(255, 255, 255, 0.11)",
+    "--pill-outline-bg": "rgba(255, 255, 255, 0.07)",
+    "--pill-outline-border": "rgba(255, 255, 255, 0.34)",
+    "--pill-outline-hover": "rgba(255, 255, 255, 0.16)",
+    "--font-sans": "'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', sans-serif"
+  },
+  "buttons": [
+    {
+      "text": "Features",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(255, 255, 255, 0.94)",
+      "radius": "0px",
+      "padding": "5px 2px",
+      "font": "450 14.112px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "0px none rgba(255, 255, 255, 0.94)",
+      "shadow": null
+    },
+    {
+      "text": "Resources",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "0px",
+      "padding": "5px 2px",
+      "font": "450 14.112px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Company",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgba(255, 255, 255, 0.94)",
+      "radius": "0px",
+      "padding": "5px 2px",
+      "font": "450 14.112px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "0px none rgba(255, 255, 255, 0.94)",
+      "shadow": null
+    },
+    {
+      "text": "Get started",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(24, 27, 32)",
+      "radius": "9999px",
+      "padding": "9px 19px",
+      "font": "500 13.68px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "1px solid rgba(255, 255, 255, 0.95)",
+      "shadow": null
+    },
+    {
+      "text": "Get started today",
+      "background": "rgb(255, 255, 255)",
+      "backgroundImage": null,
+      "color": "rgb(24, 27, 32)",
+      "radius": "9999px",
+      "padding": "11px 22px",
+      "font": "500 13.824px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "1px solid rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Watch demo",
+      "background": "rgba(255, 255, 255, 0.07)",
+      "backgroundImage": null,
+      "color": "rgba(255, 255, 255, 0.88)",
+      "radius": "9999px",
+      "padding": "11px 20px",
+      "font": "500 13.824px Inter, -apple-system, \"system-ui\", \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "border": "1px solid rgba(255, 255, 255, 0.34)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "radial-gradient(66% 48% at 50% 88%, rgba(126, 152, 196, 0.15) 0%, rgba(0, 0, 0, 0) 72%), linear-gradient(rgb(64, 94, 145) 0%, rgb(68, 98, 150) 45%, rgb(76, 105, 155) 78%, rgb(85, 111, 160) 100%)",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "8px",
+      "count": 4
+    },
+    {
+      "value": "9999px",
+      "count": 3
+    },
+    {
+      "value": "12px",
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(24, 38, 68, 0.12) 0px 8px 24px 0px",
+      "count": 1
+    }
+  ],
+  "logo": {
+    "kind": "svg",
+    "svg": "saved to assets/logo.svg"
+  },
+  "icons": [],
+  "tech": [
+    "Google Fonts"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Connect the dots. Skip the busywork."
+    }
+  ],
+  "sections": 2,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://runcycle.wasmer.app",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#446296",
+      "role": "background"
+    },
+    {
+      "hex": "#728ab2",
+      "role": "background"
+    },
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#181b20",
+      "role": "text"
+    },
+    {
+      "hex": "#e8c0bc",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#b28d99",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#384e6e",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#446296",
+      "share": 0.299
+    },
+    {
+      "hex": "#506c9e",
+      "share": 0.215
+    },
+    {
+      "hex": "#e8c0bc",
+      "share": 0.146
+    },
+    {
+      "hex": "#4c6798",
+      "share": 0.12
+    },
+    {
+      "hex": "#b28d99",
+      "share": 0.108
+    },
+    {
+      "hex": "#63719d",
+      "share": 0.065
+    },
+    {
+      "hex": "#384e6e",
+      "share": 0.041
+    },
+    {
+      "hex": "#5b5f89",
+      "share": 0.007
+    }
+  ],
+  "assets": {
+    "logo": "logo.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-sheet.jpg"
+  ]
+}
