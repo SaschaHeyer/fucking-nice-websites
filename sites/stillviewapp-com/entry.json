@@ -1,9 +1,0 @@
-{
-  "name": "StillView",
-  "url": "https://stillviewapp.com/",
-  "added": "2026-12-08",
-  "tagline": "An image viewer that sells itself with a photograph: a full-bleed sunset canyon under a three-stop scrim, then calm Apple-grey sections where the app's own screenshots do the talking.",
-  "about": "A free, open-source native image viewer for Apple silicon Macs that browses whole folder trees and adds on-device AI descriptions and text recognition.",
-  "maker": {"name": "Vinny Carpenter", "x": "vcarpenterdev"},
-  "tags": ["mac-app", "landing-page", "photo-hero", "open-source"]
-}
