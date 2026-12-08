@@ -6,6 +6,16 @@ https://www.catpassword.com/ · recorded 2026-12-08
 
 ![Desktop](screenshots/desktop-hero.jpg)
 
+## The project
+
+Cat Password is a free password generator that runs entirely in your browser: passwords of 8 to 48 characters
+from the letters, digits and symbols you pick, made with the browser's own crypto API and never sent anywhere.
+Every new password comes with a short cat animation.
+
+The maker is not credited on the site, in its code or its metadata. It went viral on X in December 2026
+through many identical "who built this" posts, none of them by the maker. If you know who made it, open an
+issue and they get the credit here. Try it at [catpassword.com](https://www.catpassword.com/).
+
 ## Why it's nice
 
 A password generator is the most generic tool on the internet, and this one is the only one you'd show a
@@ -103,7 +113,7 @@ The screen says "Pspsps" until you press Generate. Everything is a cat pun or a 
 surface, serious underneath: the FAQ explains local generation with `crypto.getRandomValues()` and that
 nothing is stored.
 
-## Steal this
+## What to learn from it
 
 - Put the product's UI inside a rendered scene (a screen, a notebook, a sign) instead of on a white page;
   keep the UI as real HTML layered over the image so it stays accessible and crisp.

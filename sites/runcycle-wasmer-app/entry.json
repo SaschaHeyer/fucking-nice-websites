@@ -3,5 +3,17 @@
   "url": "https://runcycle.wasmer.app/",
   "added": "2026-12-08",
   "tagline": "A plain SaaS hero made unforgettable by one real-time 3D cherry-blossom canopy that sways, sheds petals and lets your cursor knock blossoms loose.",
-  "tags": ["landing-page", "webgl", "cursor-effect", "three-js", "single-screen", "physics"]
+  "about": "A design demo of a SaaS landing page with a real-time 3D cherry-blossom hero, built with an AI model.",
+  "maker": {
+    "name": "@thebuggeddev",
+    "x": "thebuggeddev"
+  },
+  "tags": [
+    "landing-page",
+    "webgl",
+    "cursor-effect",
+    "three-js",
+    "single-screen",
+    "physics"
+  ]
 }

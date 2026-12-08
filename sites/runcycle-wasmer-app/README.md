@@ -8,6 +8,16 @@ https://runcycle.wasmer.app/ · recorded 2026-12-08
 
 (The Resources menu is open in the capture because the headless cursor was resting on it.)
 
+## The project
+
+runcycle is a design demo, not a product you can buy: a landing page for a made-up health-integration tool,
+built to show what a current AI model can do with three.js. The point is the hero, a live 3D cherry-blossom
+canopy that sways, sheds petals and reacts to your cursor.
+
+Made by [@thebuggeddev on X](https://x.com/thebuggeddev), who shared it as a showcase
+([the post](https://x.com/thebuggeddev/status/2124033700350525497)). See it at
+[runcycle.wasmer.app](https://runcycle.wasmer.app/).
+
 ## Why it's nice
 
 Everything except the canopy is a standard, almost template SaaS hero: Inter, a muted blue gradient, a
@@ -98,7 +108,7 @@ Full recording: [session.mp4](motion/session.mp4) · measurements: [motion.json]
 Headline: "Connect the dots. Skip the busywork." Generic B2B copy for a health-stack integration tool,
 two short sentences and two buttons. The copy is deliberately quiet so the canopy does the talking.
 
-## Steal this
+## What to learn from it
 
 - Keep the page conventional and spend the whole budget on one beautiful, physical hero object that
   answers the cursor.

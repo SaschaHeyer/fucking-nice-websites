@@ -6,6 +6,17 @@ https://getinsomnia.app/ · recorded 2026-12-08
 
 ![Desktop](screenshots/desktop-hero.jpg)
 
+## The project
+
+Insomnia is a free, open-source macOS menu bar app that keeps a MacBook awake with the lid closed for a set
+time, so coding agents like Claude Code or Codex keep running while you are away. It handles the risky parts
+for you: it freezes apps that should not run, mutes audio, watches battery and heat, and undoes everything
+when the session ends.
+
+Made by Krish Garg ([@krishhgg on X](https://x.com/krishhgg)). Code on GitHub:
+[krishhgg/Insomnia](https://github.com/krishhgg/Insomnia) (about 2.2k stars). Get it at
+[getinsomnia.app](https://getinsomnia.app/).
+
 ## Why it's nice
 
 The product keeps a Mac awake, and the whole page is built on that one idea. It opens on a warm sunrise
@@ -122,7 +133,7 @@ Headline: "Caffeinate for the agentic era." Short imperative steps ("Click the e
 dry and confident, written for people who run Claude Code or Codex overnight. The copy is as terse as
 the monospace it is set in.
 
-## Steal this
+## What to learn from it
 
 - Find the one metaphor in the product (here: asleep vs awake) and let it drive palette, logo state and
   the scroll story.
