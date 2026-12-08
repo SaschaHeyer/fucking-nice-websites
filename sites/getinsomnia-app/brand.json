@@ -1,0 +1,471 @@
+{
+  "url": "https://getinsomnia.app/",
+  "title": "Keep your Mac awake with the lid closed | Insomnia",
+  "lang": "en",
+  "description": "A macOS menu bar app for timed awake sessions. Keeps Claude Code, Codex, Docker and your browser running with the lid closed.",
+  "themeColor": "#de4b2c",
+  "og": {
+    "title": "Insomnia",
+    "description": "Caffeinate for the agentic era.",
+    "image": "https://getinsomnia.app/assets/og.jpg",
+    "siteName": null
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 10852
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgba(16, 22, 86, 0.58)",
+        "weight": 767739
+      },
+      {
+        "color": "color(srgb 0.870588 0.294118 0.172549 / 0.82)",
+        "weight": 109440
+      },
+      {
+        "color": "rgba(16, 22, 86, 0.6)",
+        "weight": 62899
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.1)",
+        "weight": 11817
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(169, 182, 255)",
+        "weight": 864
+      },
+      {
+        "color": "rgb(238, 241, 255)",
+        "weight": 848
+      },
+      {
+        "color": "rgb(244, 246, 255)",
+        "weight": 540
+      },
+      {
+        "color": "rgb(125, 147, 255)",
+        "weight": 291
+      },
+      {
+        "color": "rgb(255, 250, 243)",
+        "weight": 76
+      },
+      {
+        "color": "color(srgb 1 0.980392 0.952941 / 0.72)",
+        "weight": 45
+      },
+      {
+        "color": "rgb(42, 61, 180)",
+        "weight": 45
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 43
+      },
+      {
+        "color": "rgb(244, 211, 58)",
+        "weight": 42
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.5)",
+        "weight": 23
+      }
+    ],
+    "border": [
+      {
+        "color": "rgba(238, 241, 255, 0.26)",
+        "weight": 7
+      },
+      {
+        "color": "color(srgb 1 0.980392 0.952941 / 0.5)",
+        "weight": 1
+      },
+      {
+        "color": "color(srgb 0.956863 0.827451 0.227451 / 0.5)",
+        "weight": 1
+      },
+      {
+        "color": "color(srgb 1 0.980392 0.952941 / 0.32)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h2": {
+      "family": "\"Times New Roman\", Times, serif",
+      "size": "64px",
+      "weight": "400",
+      "lineHeight": "62.72px",
+      "letterSpacing": "-0.64px",
+      "transform": "none",
+      "color": "rgb(244, 246, 255)",
+      "sample": "One eye in your menu bar."
+    },
+    "p": {
+      "family": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "size": "23px",
+      "weight": "400",
+      "lineHeight": "37.95px",
+      "letterSpacing": "0.92px",
+      "transform": "none",
+      "color": "rgb(255, 250, 243)",
+      "sample": "Caffeinate for the agentic era."
+    },
+    "a": {
+      "family": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "size": "13px",
+      "weight": "600",
+      "lineHeight": "21.45px",
+      "letterSpacing": "0.26px",
+      "transform": "none",
+      "color": "rgb(255, 250, 243)",
+      "sample": "insomnia"
+    },
+    "button": {
+      "family": "\"Helvetica Neue\", Helvetica, system-ui, sans-serif",
+      "size": "14px",
+      "weight": "500",
+      "lineHeight": "14px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": ""
+    },
+    "nav a": {
+      "family": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "24.75px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 250, 243)",
+      "sample": "★ 2.2k"
+    },
+    "body": {
+      "family": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "24.75px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(238, 241, 255)",
+      "sample": "insomnia ~/sunrise ★ 2.2k Insomnia keeps your Mac awake with the lid closed Insomnia Caffeinate for the agentic era. scr"
+    },
+    "code": {
+      "family": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "23.1px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(244, 211, 58)",
+      "sample": "continue"
+    }
+  },
+  "fontFaces": [],
+  "loadedFontFamilies": [],
+  "cssVariables": {
+    "--mono": "ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+    "--sky-top": "rgba(222,75,44,1.000)",
+    "--sky-bottom": "rgba(245,154,59,1.000)",
+    "--ink": "rgba(255,250,243,1.000)",
+    "--dim": "rgba(255,205,133,1.000)",
+    "--accent": "rgba(255,240,179,1.000)",
+    "--night": "#0e1450",
+    "--deep": "#121a5e",
+    "--glass": "rgba(16, 22, 86, 0.58)",
+    "--rim": "rgba(238, 241, 255, 0.26)",
+    "--text": "#eef1ff",
+    "--muted": "#a9b6ff",
+    "--yellow": "#f4d33a",
+    "--blue": "#2f8bff"
+  },
+  "buttons": [
+    {
+      "text": "Settings…",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "8px",
+      "padding": "5px 10px",
+      "font": "400 9.33333px \"Helvetica Neue\", Helvetica, system-ui, sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Quit Insomnia",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "8px",
+      "padding": "5px 10px",
+      "font": "400 9.33333px \"Helvetica Neue\", Helvetica, system-ui, sans-serif",
+      "border": "0px none rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "01",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(244, 211, 58)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "02",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(169, 182, 255)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "03",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(169, 182, 255)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "04",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(169, 182, 255)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "05",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(169, 182, 255)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    },
+    {
+      "text": "06",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(169, 182, 255)",
+      "radius": "0px",
+      "padding": "5px 11px",
+      "font": "400 16px ui-monospace, \"SF Mono\", SFMono-Regular, Menlo, Consolas, monospace",
+      "border": "",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04) 55%, rgba(255, 255, 255, 0.08))",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "6px",
+      "count": 7
+    },
+    {
+      "value": "999px",
+      "count": 6
+    },
+    {
+      "value": "8px",
+      "count": 3
+    },
+    {
+      "value": "7px",
+      "count": 1
+    },
+    {
+      "value": "0px 6px 6px 0px",
+      "count": 1
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(4, 6, 40, 0.38) 0px 18px 50px 0px",
+      "count": 7
+    },
+    {
+      "value": "rgba(4, 8, 48, 0.28) 0px 1px 2px 0px inset, rgba(255, 255, 255, 0.3) 0px 0px 0px 0.5px inset",
+      "count": 3
+    },
+    {
+      "value": "rgba(255, 255, 255, 0.55) 0px 1px 0.5px 0px inset, rgba(255, 255, 255, 0.18) 0px -1px 0.5px 0px inset, rgba(255, 255, 255, 0.1) 0px 0px 16px 0px inset, rgba(4, 8, 48, 0.3) 0px 10px 28px 0px, rgba(4, 8",
+      "count": 1
+    }
+  ],
+  "logo": {
+    "kind": "svg",
+    "svg": "saved to assets/logo.svg"
+  },
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://getinsomnia.app/assets/favicon.svg"
+    }
+  ],
+  "tech": [],
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "One eye in your menu bar."
+    },
+    {
+      "tag": "h2",
+      "text": "Click the eye."
+    },
+    {
+      "tag": "h2",
+      "text": "Type 8, press Enter."
+    },
+    {
+      "tag": "h2",
+      "text": "Click the countdown."
+    },
+    {
+      "tag": "h2",
+      "text": "Hold × to end."
+    },
+    {
+      "tag": "h2",
+      "text": "Right-click the eye."
+    },
+    {
+      "tag": "h2",
+      "text": "Lid closed. Still running."
+    },
+    {
+      "tag": "h2",
+      "text": "Battery and heat."
+    },
+    {
+      "tag": "h2",
+      "text": "Recovery."
+    },
+    {
+      "tag": "h2",
+      "text": "Optional extras."
+    },
+    {
+      "tag": "h2",
+      "text": "Install."
+    }
+  ],
+  "sections": 8,
+  "capturedAt": "2026-12-08",
+  "requestedUrl": "https://getinsomnia.app/",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#101656",
+      "role": "background"
+    },
+    {
+      "hex": "#ffffff",
+      "role": "background"
+    },
+    {
+      "hex": "#a9b6ff",
+      "role": "text"
+    },
+    {
+      "hex": "#7d93ff",
+      "role": "text"
+    },
+    {
+      "hex": "#ed873e",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#e25c32",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#f6d3ae",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#ed873e",
+      "share": 0.159
+    },
+    {
+      "hex": "#e25c32",
+      "share": 0.155
+    },
+    {
+      "hex": "#e66a34",
+      "share": 0.146
+    },
+    {
+      "hex": "#f0994d",
+      "share": 0.137
+    },
+    {
+      "hex": "#df512e",
+      "share": 0.111
+    },
+    {
+      "hex": "#e67638",
+      "share": 0.108
+    },
+    {
+      "hex": "#f6d3ae",
+      "share": 0.096
+    },
+    {
+      "hex": "#df6731",
+      "share": 0.088
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.svg",
+    "logo": "logo.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-11.jpg",
+    "scroll-12.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

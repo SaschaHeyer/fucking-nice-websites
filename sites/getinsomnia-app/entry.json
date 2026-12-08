@@ -1,0 +1,14 @@
+{
+  "name": "Insomnia",
+  "url": "https://getinsomnia.app/",
+  "added": "2026-12-08",
+  "tagline": "A menu bar utility sold as a story: the page wakes from sunrise into a starry ASCII night as you scroll, and your cursor parts the clouds.",
+  "tags": [
+    "mac-app",
+    "scroll-story",
+    "ascii-art",
+    "webgl",
+    "cursor-effect",
+    "serif-display"
+  ]
+}

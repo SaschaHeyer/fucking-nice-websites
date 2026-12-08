@@ -1,0 +1,366 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "nudge",
+      "target": "span.cue-arrow",
+      "duration": 1600,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "ring",
+      "target": "button#mb-eye.mb-eye.is-target",
+      "duration": 1600,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "ring",
+      "target": "div.mb-fieldwrap.is-target",
+      "duration": 1600,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "ring",
+      "target": "button#mb-end.mb-end.is-target",
+      "duration": 1600,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "nudge",
+      "css": "@keyframes nudge { 0%, 100% { transform: translateY(0px); opacity: 0.55; } 50% { transform: translateY(5px); opacity: 1; } }"
+    },
+    {
+      "name": "ring",
+      "css": "@keyframes ring { 50% { box-shadow: 0 0 0 1.5px var(--yellow), 0 0 0 5px rgba(244, 211, 58, 0.2); } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".bar-right a:hover, .keyhints a:hover",
+      "css": "text-decoration: underline;"
+    },
+    {
+      "selector": ".bar-right .gh:hover",
+      "css": "text-decoration: none; background: color-mix(in srgb, var(--ink) 14%, transparent);"
+    },
+    {
+      "selector": ".menubar .mb-menu button:hover",
+      "css": "background: var(--blue);"
+    },
+    {
+      "selector": ".mb-eye:hover",
+      "css": "background: rgba(255, 255, 255, 0.16); box-shadow: rgba(255, 255, 255, 0.3) 0px 0px 0px 0.5px inset;"
+    },
+    {
+      "selector": ".copy-btn:hover",
+      "css": "background: color-mix(in srgb, var(--yellow) 14%, transparent);"
+    },
+    {
+      "selector": ".featured a:hover img",
+      "css": "opacity: 1;"
+    }
+  ],
+  "hoverRuleCount": 6,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "opacity, transform 0.35s, 0.35s ease, ease",
+      "count": 22
+    },
+    {
+      "value": "background, box-shadow 0.2s, 0.2s ease, ease",
+      "count": 3
+    },
+    {
+      "value": "opacity 0.15s ease",
+      "count": 2
+    },
+    {
+      "value": "background-color 0.15s ease",
+      "count": 1
+    },
+    {
+      "value": "max-width, opacity 0.45s, 0.3s cubic-bezier(0.45, 0, 0.2, 1), ease",
+      "count": 1
+    },
+    {
+      "value": "background 0.2s ease",
+      "count": 1
+    },
+    {
+      "value": "opacity, transform 0.18s, 0.18s ease, ease",
+      "count": 1
+    }
+  ],
+  "customCursors": [],
+  "scrollTimelines": [],
+  "stickyElements": 2,
+  "libraries": [],
+  "canvases": [
+    {
+      "size": "1440x900",
+      "position": "fixed",
+      "zIndex": "auto",
+      "fullBleed": true
+    }
+  ],
+  "videos": [],
+  "hooks": {
+    "listeners": {
+      "webglcontextlost": [
+        "canvas#sky"
+      ],
+      "webglcontextrestored": [
+        "canvas#sky"
+      ],
+      "pointermove": [
+        "window"
+      ],
+      "pointerleave": [
+        "html",
+        "button#mb-end.mb-end"
+      ],
+      "click": [
+        "button",
+        "div#menubar.menubar",
+        "button#mb-eye.mb-eye",
+        "span#mb-menu.mb-menu",
+        "button#mb-count.mb-count",
+        "button#mb-end.mb-end",
+        "button#copy.copy-btn",
+        "window"
+      ],
+      "scroll": [
+        "window"
+      ],
+      "resize": [
+        "window"
+      ],
+      "change": [
+        "MediaQueryList"
+      ],
+      "pointerdown": [
+        "div#menubar.menubar",
+        "document",
+        "button#mb-end.mb-end",
+        "window"
+      ],
+      "keydown": [
+        "div#menubar.menubar",
+        "button#mb-eye.mb-eye",
+        "span.mb-eyewrap",
+        "input#mb-d",
+        "input#mb-h",
+        "input#mb-m",
+        "button#mb-end.mb-end",
+        "window"
+      ],
+      "contextmenu": [
+        "div#menubar.menubar",
+        "button#mb-eye.mb-eye",
+        "window"
+      ],
+      "focusout": [
+        "span#mb-menu.mb-menu"
+      ],
+      "mousedown": [
+        "button#mb-eye.mb-eye",
+        "window"
+      ],
+      "input": [
+        "input#mb-d",
+        "input#mb-h",
+        "input#mb-m"
+      ],
+      "pointerup": [
+        "button#mb-end.mb-end",
+        "window"
+      ],
+      "pointercancel": [
+        "button#mb-end.mb-end"
+      ],
+      "blur": [
+        "button#mb-end.mb-end",
+        "window"
+      ],
+      "keyup": [
+        "button#mb-end.mb-end"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ],
+      "mousemove": [
+        "window"
+      ],
+      "touchstart": [
+        "window"
+      ],
+      "touchend": [
+        "window"
+      ],
+      "touchcancel": [
+        "window"
+      ],
+      "mouseup": [
+        "window"
+      ],
+      "auxclick": [
+        "window"
+      ],
+      "dblclick": [
+        "window"
+      ]
+    },
+    "raf": 1177,
+    "contexts": [
+      "webgl2 300x150",
+      "2d 300x150"
+    ],
+    "observers": {
+      "ResizeObserver": 1,
+      "IntersectionObserver": 1,
+      "MutationObserver": 1
+    }
+  },
+  "idleChangePct": 1.43,
+  "idleChangeBox": [
+    0,
+    45,
+    1432,
+    862
+  ],
+  "requestAnimationFramePerSecond": 82.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 5.25,
+      "farChangePct": 2.09
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 0.68,
+      "farChangePct": 2.2
+    }
+  ],
+  "reactsToCursor": true,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Set a timer",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 14.13,
+      "ambientChangePct": 0.65,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgba(0, 0, 0, 0)",
+          "rgba(255, 255, 255, 0.16)"
+        ],
+        "boxShadow": [
+          "none",
+          "rgba(255, 255, 255, 0.3) 0px 0px 0px 0.5px inset"
+        ]
+      }
+    },
+    {
+      "label": "Settings…",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 31.12,
+      "ambientChangePct": 7.44,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "40% [############··················] Low",
+      "tag": "li",
+      "scrollY": 8100,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "10% [###···························] ses",
+      "tag": "li",
+      "scrollY": 8100,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "heat serious: Low Power Mode on · critic",
+      "tag": "li",
+      "scrollY": 8100,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "? app crashed or quit the launchd agent ",
+      "tag": "li",
+      "scrollY": 8100,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "! an undo failed the entry stays on disk",
+      "tag": "li",
+      "scrollY": 8100,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.1
+    ],
+    "scroll": [
+      8.1,
+      21.0
+    ]
+  },
+  "recordedFrames": 1226,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

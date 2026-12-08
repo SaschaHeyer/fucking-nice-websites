@@ -1,0 +1,19 @@
+# fucking nice websites
+
+Websites I like, recorded so I can come back to them when I build my own:
+screenshots (desktop, mobile and the scroll story), the measured branding (palette, fonts, type scale,
+CSS tokens, buttons, radii, shadows) and a short analysis of what makes each one good and what is worth stealing.
+
+Every entry is made by a Claude Code skill from a single URL: it drives Chrome to capture the page,
+measures the design from the live DOM, and writes the write-up in `sites/<site>/README.md`.
+
+Screenshots, logos and trademarks belong to their owners and are here as design references.
+If you own one of these sites and want it removed, open an issue and it goes.
+
+<!-- gallery:start -->
+1 sites, newest first.
+
+| | |
+|---|---|
+| <a href="sites/getinsomnia-app/"><img src="sites/getinsomnia-app/screenshots/desktop-hero.jpg" width="360" alt="Insomnia"></a> | **[Insomnia](sites/getinsomnia-app/)**<br>[getinsomnia.app](https://getinsomnia.app/)<br><br>A menu bar utility sold as a story: the page wakes from sunrise into a starry ASCII night as you scroll, and your cursor parts the clouds.<br><br>`mac-app` `scroll-story` `ascii-art` `webgl` `cursor-effect` `serif-display`<br><sub>added 2026-12-08</sub> |
+<!-- gallery:end -->
