@@ -1,5 +1,9 @@
 # fucking nice websites
 
+AI made building a website free, and now everything looks the same: the same gradient hero, the same three
+feature cards, the same pill buttons. This collection is the antidote. A few sites that do something of their own,
+kept here to get inspired and to learn from them before I build the next one.
+
 Websites I like, recorded so I can come back to them when I build my own:
 screenshots (desktop, mobile and the scroll story), the measured branding (palette, fonts, type scale,
 CSS tokens, buttons, radii, shadows) and a short analysis of what makes each one good and what is worth stealing.
