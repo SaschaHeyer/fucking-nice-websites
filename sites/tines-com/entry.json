@@ -1,0 +1,19 @@
+{
+  "name": "Tines",
+  "url": "https://www.tines.com/",
+  "added": "2026-12-09",
+  "tagline": "An enterprise AI platform dressed as a hand-drawn garden: purple type on warm paper, and a closing \"Start today\" wordmark that little propeller robots follow your cursor across, beaming flowers into the letters.",
+  "about": "Tines 3B is a platform where every team in a company builds AI agents, apps and automations, inside one environment that Security and IT govern.",
+  "maker": {
+    "name": "Tines",
+    "x": "tines_hq"
+  },
+  "tags": [
+    "landing-page",
+    "illustration",
+    "mascot",
+    "cursor-effect",
+    "live-demo",
+    "serif-display"
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "url": "https://www.tines.com/",
+  "title": "Tines | The secure environment for AI agents, apps and automation",
+  "lang": "en-US",
+  "description": "Apps, agents and automations, in the complete environment for enterprise AI.",
+  "themeColor": "#fcf9f5",
+  "og": {
+    "title": "Tines | The secure environment for AI agents, apps and automation",
+    "description": "Apps, agents and automations, in the complete environment for enterprise AI.",
+    "image": "https://www.tines.com/v5-assets/images/og/tines-home-v2.png",
+    "siteName": null
+  },
+  "generator": null,
+  "colorScheme": "light",
+  "page": {
+    "width": 1440,
+    "height": 6418
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "color(display-p3 0.9191 0.9094 0.9823)",
+        "weight": 926180
+      },
+      {
+        "color": "rgb(252, 249, 245)",
+        "weight": 399226
+      },
+      {
+        "color": "color(display-p3 0.9833 0.8834 0.8064)",
+        "weight": 398436
+      },
+      {
+        "color": "color(display-p3 0.8932 0.9404 0.9227)",
+        "weight": 199215
+      },
+      {
+        "color": "color(display-p3 0.4203 0.3017 0.7863)",
+        "weight": 14555
+      },
+      {
+        "color": "color(srgb 0.441758 0.295458 0.814856 / 0.05)",
+        "weight": 12988
+      },
+      {
+        "color": "color(srgb 0.988235 0.976471 0.960784 / 0.55)",
+        "weight": 8798
+      },
+      {
+        "color": "color(srgb 0.988235 0.976471 0.960784 / 0.65)",
+        "weight": 5005
+      },
+      {
+        "color": "color(srgb 0.441758 0.295458 0.814856 / 0.22)",
+        "weight": 4633
+      },
+      {
+        "color": "color(display-p3 0.8492 0.4396 0.2158)",
+        "weight": 1584
+      },
+      {
+        "color": "color(display-p3 0.5268 0.4583 0.9256)",
+        "weight": 118
+      }
+    ],
+    "text": [
+      {
+        "color": "color(display-p3 0.4203 0.3017 0.7863)",
+        "weight": 3231
+      },
+      {
+        "color": "color(display-p3 0.7212 0.3264 0.1443)",
+        "weight": 310
+      },
+      {
+        "color": "color(display-p3 0 0.4901 0.3084)",
+        "weight": 263
+      },
+      {
+        "color": "color(display-p3 0.0305 0.4788 0.4766)",
+        "weight": 176
+      },
+      {
+        "color": "color(display-p3 0.7894 0.3645 0.1558)",
+        "weight": 121
+      },
+      {
+        "color": "color(display-p3 0.2537 0.3914 0.7733)",
+        "weight": 71
+      },
+      {
+        "color": "color(display-p3 0.6285 0.4173 0.168)",
+        "weight": 49
+      },
+      {
+        "color": "rgb(252, 249, 245)",
+        "weight": 29
+      },
+      {
+        "color": "color(display-p3 0.3827 0.2622 0.7236)",
+        "weight": 11
+      }
+    ],
+    "border": [
+      {
+        "color": "color(display-p3 0.4203 0.3017 0.7863)",
+        "weight": 13
+      },
+      {
+        "color": "color(srgb 0.441758 0.295458 0.814856 / 0.12)",
+        "weight": 10
+      },
+      {
+        "color": "color(display-p3 0.7212 0.3264 0.1443)",
+        "weight": 4
+      },
+      {
+        "color": "color(display-p3 0 0.4901 0.3084)",
+        "weight": 4
+      },
+      {
+        "color": "color(display-p3 0.7894 0.3645 0.1558)",
+        "weight": 1
+      },
+      {
+        "color": "color(display-p3 0.8552 0.843 0.9926)",
+        "weight": 1
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "64px",
+      "weight": "400",
+      "lineHeight": "67.2px",
+      "letterSpacing": "-1.92px",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "AI made everyone a builder. Now give them somewhere to build."
+    },
+    "h2": {
+      "family": "Reckless, Georgia, serif",
+      "size": "48px",
+      "weight": "400",
+      "lineHeight": "52.8px",
+      "letterSpacing": "-0.96px",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Build software around how your business works."
+    },
+    "h3": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "38px",
+      "weight": "400",
+      "lineHeight": "39.9px",
+      "letterSpacing": "-0.76px",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Build"
+    },
+    "p": {
+      "family": "Reckless, Georgia, serif",
+      "size": "24px",
+      "weight": "400",
+      "lineHeight": "31.2px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Apps, agents and automations, in the complete environment for enterprise AI."
+    },
+    "a": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": ""
+    },
+    "button": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "14px",
+      "weight": "600",
+      "lineHeight": "16.1px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Product"
+    },
+    "nav a": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "14px",
+      "weight": "600",
+      "lineHeight": "16.1px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Customers"
+    },
+    "body": {
+      "family": "Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "18.4px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "sample": "Skip to content Product Solutions Customers Discover Pricing Log in Sign up free BOOK A DEMO WATCH THE SERIES Let them b"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "Roobert",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "600",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Reckless Neue VF",
+      "weight": "normal",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Reckless Neue VF",
+      "weight": "normal",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Reckless",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Reckless",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Reckless",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Reckless",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Reckless",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "300",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "600",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "700",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "800",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "300",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "400",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "500",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "600",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "700",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Roobert Mono",
+      "weight": "800",
+      "style": "italic",
+      "status": "unloaded"
+    },
+    {
+      "family": "Pangea 4px Sans",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Pangea 4px Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "Roobert",
+    "Reckless",
+    "Roobert Mono"
+  ],
+  "cssVariables": {
+    "--purple": "#8d75e6",
+    "--purple25": "#f8f2f6",
+    "--purple50": "#f3ecf7",
+    "--purple100": "#eadff8",
+    "--purple200": "#d7c4fa",
+    "--purple300": "#c2aafa",
+    "--purple400": "#a990f5",
+    "--purple500": "#8d75e6",
+    "--purple600": "#7f69ce",
+    "--purple700": "#6956a8",
+    "--purple800": "#4d3e78",
+    "--purple900": "#32274b",
+    "--green": "#25a871",
+    "--green25": "#f3f6ee",
+    "--green50": "#e9f3e7",
+    "--green100": "#d6edd9",
+    "--green200": "#b0e0bd",
+    "--green300": "#87d1a3",
+    "--green400": "#5abe89",
+    "--green500": "#25a871",
+    "--green600": "#239667",
+    "--green700": "#1f7a57",
+    "--green800": "#195642",
+    "--green900": "#11352e",
+    "--orange": "#f47e3f",
+    "--orange25": "#fdf3eb",
+    "--orange50": "#feede0",
+    "--orange100": "#ffe0cc",
+    "--orange200": "#ffc8a3",
+    "--orange300": "#ffaf7e",
+    "--orange400": "#fd975d",
+    "--orange500": "#f47e3f",
+    "--orange600": "#e16521",
+    "--orange700": "#b74d1a",
+    "--orange800": "#803218",
+    "--orange900": "#4c1812",
+    "--pink": "#e269a4",
+    "--pink25": "#fdf2f2",
+    "--pink50": "#feebee",
+    "--pink100": "#ffdce8",
+    "--pink200": "#ffbfdb",
+    "--pink300": "#fda2cb",
+    "--pink400": "#f486b8",
+    "--pink500": "#e269a4",
+    "--pink600": "#cb5d94",
+    "--pink700": "#a54b7a",
+    "--pink800": "#763359",
+    "--pink900": "#4a1d3b",
+    "--yellow": "#e49307",
+    "--yellow25": "#fdf4ea",
+    "--yellow50": "#feefdf",
+    "--yellow100": "#ffe5ca",
+    "--yellow200": "#ffd29f",
+    "--yellow300": "#fdbd74",
+    "--yellow400": "#f5a847",
+    "--yellow500": "#e49307",
+    "--yellow600": "#cd840e",
+    "--yellow700": "#a96c14",
+    "--yellow800": "#7a4d16",
+    "--yellow900": "#4f3014",
+    "--lime": "#99b22a",
+    "--lime25": "#f8f6ea",
+    "--lime50": "#f4f3e0",
+    "--lime100": "#ebedcb",
+    "--lime200": "#d9e1a2",
+    "--lime300": "#c6d478",
+    "--lime400": "#b0c44f",
+    "--lime500": "#99b22a",
+    "--lime600": "#8aa028",
+    "--lime700": "#718424",
+    "--lime800": "#52601e",
+    "--lime900": "#343e17",
+    "--blue": "#4e8fd0",
+    "--blue25": "#f4f4f5",
+    "--blue50": "#eceff6",
+    "--blue100": "#dce5f7",
+    "--blue200": "#bbd2f8",
+    "--blue300": "#96bdf3",
+    "--blue400": "#71a7e5",
+    "--blue500": "#4e8fd0",
+    "--blue600": "#4780bc",
+    "--blue700": "#3c699b",
+    "--blue800": "#2e4c73",
+    "--blue900": "#20304c",
+    "--red": "#e14f4c",
+    "--red25": "#fdf1ec",
+    "--red50": "#fee8e2",
+    "--red100": "#ffd8cf",
+    "--red200": "#ffb6ab",
+    "--red300": "#fe9589",
+    "--red400": "#f67269",
+    "--red500": "#e14f4c",
+    "--red600": "#ca4845",
+    "--red700": "#a53c3a",
+    "--red800": "#772e2c",
+    "--red900": "#4b1f1e",
+    "--teal": "#04b9ad",
+    "--teal25": "#f4f7f2",
+    "--teal50": "#ebf5ef",
+    "--teal100": "#daf0e9",
+    "--teal200": "#b6e7dd",
+    "--teal300": "#8edbcf",
+    "--teal400": "#5fcbbf",
+    "--teal500": "#04b9ad",
+    "--teal600": "#05a49c",
+    "--teal700": "#058380",
+    "--teal800": "#04595d",
+    "--teal900": "#01333c",
+    "--white": "#fff",
+    "--black": "#000",
+    "--lightest": "#fcf9f5",
+    "--darkest": "#1e1c22",
+    "--gray": "#b3b1af",
+    "--light100": "#f8f4f0",
+    "--light200": "#f3efea",
+    "--light300": "#ede9e3",
+    "--light400": "#e4e0d9",
+    "--light500": "#dcd7d0",
+    "--dark500": "#32313b",
+    "--dark600": "#2e2d36",
+    "--dark700": "#2a2831",
+    "--dark800": "#26242c",
+    "--dark900": "#222027",
+    "--darkModeBg": "color(display-p3 .0839 .0739 .1149)",
+    "--pageBg": "#fcf9f5",
+    "--pageForegroundColor": "color(display-p3 .4203 .3017 .7863)",
+    "--panelBg": "#fcf9f5",
+    "--pageAccent": "#8d75e6",
+    "--c-lightest": "color(display-p3 .9858 .9765 .9619)",
+    "--c-darkest": "color(display-p3 .0839 .0739 .1149)",
+    "--c-purple1": "color(display-p3 .969 .9625 .9788)",
+    "--c-purple2": "color(display-p3 .9567 .9492 .9789)",
+    "--c-purple5": "color(display-p3 .9191 .9094 .9823)",
+    "--c-purple10": "color(display-p3 .8552 .843 .9926)",
+    "--c-purple15": "color(display-p3 .7908 .7766 1)",
+    "--c-purple20": "color(display-p3 .728 .7102 1)",
+    "--c-purple25": "color(display-p3 .669 .6439 1)",
+    "--c-purple30": "color(display-p3 .6161 .5811 .9891)",
+    "--c-purple35": "color(display-p3 .5688 .5191 .9606)",
+    "--c-purple40": "color(display-p3 .5268 .4583 .9256)",
+    "--c-purple45": "color(display-p3 .4897 .399 .8864)",
+    "--c-purple50": "color(display-p3 .4583 .3429 .848)",
+    "--c-purple55": "color(display-p3 .4203 .3017 .7863)",
+    "--c-purple60": "color(display-p3 .3827 .2622 .7236)",
+    "--c-purple65": "color(display-p3 .3454 .2253 .6586)",
+    "--c-purple70": "color(display-p3 .3082 .192 .5906)",
+    "--c-purple75": "color(display-p3 .2712 .1627 .5198)",
+    "--c-purple80": "color(display-p3 .2329 .1436 .4384)",
+    "--c-purple85": "color(display-p3 .1949 .1266 .3558)",
+    "--c-purple90": "color(display-p3 .1576 .1093 .2748)"
+  },
+  "buttons": [
+    {
+      "text": "Product",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "50px",
+      "padding": "8px 12px",
+      "font": "600 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "Solutions",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "50px",
+      "padding": "8px 12px",
+      "font": "600 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "Discover",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "50px",
+      "padding": "8px 12px",
+      "font": "600 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "PRODUCT",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "0px",
+      "padding": "0px",
+      "font": "500 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "SOLUTIONS",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "0px",
+      "padding": "0px",
+      "font": "500 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "DISCOVER",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "0px",
+      "padding": "0px",
+      "font": "500 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "COMPANY",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "0px",
+      "padding": "0px",
+      "font": "500 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    },
+    {
+      "text": "TRUST AND SECURITY",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "color(display-p3 0.4203 0.3017 0.7863)",
+      "radius": "0px",
+      "padding": "0px",
+      "font": "500 14px Roobert, -apple-system, \"system-ui\", Arial, Roboto, Ubuntu, \"Helvetica Neue\", sans-serif",
+      "border": "0px none color(display-p3 0.4203 0.3017 0.7863)",
+      "shadow": null
+    }
+  ],
+  "gradients": [],
+  "radii": [
+    {
+      "value": "3px",
+      "count": 12
+    },
+    {
+      "value": "50px",
+      "count": 7
+    },
+    {
+      "value": "50%",
+      "count": 7
+    },
+    {
+      "value": "9990px",
+      "count": 6
+    },
+    {
+      "value": "14px",
+      "count": 5
+    },
+    {
+      "value": "6px",
+      "count": 4
+    },
+    {
+      "value": "990px",
+      "count": 2
+    },
+    {
+      "value": "999px",
+      "count": 2
+    }
+  ],
+  "shadows": [],
+  "logo": null,
+  "icons": [
+    {
+      "rel": "icon",
+      "sizes": null,
+      "href": "https://www.tines.com/v5-assets/favicon.png"
+    }
+  ],
+  "tech": [
+    "Next.js"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "AI made everyone a builder. Now give them somewhere to build."
+    },
+    {
+      "tag": "h2",
+      "text": "Build software around how your business works."
+    },
+    {
+      "tag": "h2",
+      "text": "One complete environment"
+    },
+    {
+      "tag": "h2",
+      "text": "One safe place for every team to build"
+    }
+  ],
+  "sections": 8,
+  "capturedAt": "2026-12-09",
+  "requestedUrl": "https://www.tines.com/",
+  "consentBanner": "clicked 'reject all'",
+  "palette": [
+    {
+      "hex": "#fcf9f5",
+      "role": "background"
+    },
+    {
+      "hex": "#d1c3e7",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#fcf9f4",
+      "share": 0.516
+    },
+    {
+      "hex": "#ffffff",
+      "share": 0.218
+    },
+    {
+      "hex": "#d1c3e7",
+      "share": 0.116
+    },
+    {
+      "hex": "#fbfaf7",
+      "share": 0.069
+    },
+    {
+      "hex": "#fcf9f3",
+      "share": 0.035
+    },
+    {
+      "hex": "#fefcf6",
+      "share": 0.023
+    },
+    {
+      "hex": "#fcf9f5",
+      "share": 0.014
+    },
+    {
+      "hex": "#fdf9f4",
+      "share": 0.01
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.png",
+    "favicon": "favicon.png"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-sheet.jpg"
+  ]
+}
