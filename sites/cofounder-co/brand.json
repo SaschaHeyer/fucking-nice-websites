@@ -1,0 +1,821 @@
+{
+  "url": "https://cofounder.co/",
+  "title": "Cofounder lets you run an entire company with AI",
+  "lang": "en",
+  "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations agents.",
+  "themeColor": "#F5F5F2",
+  "og": {
+    "title": "Cofounder lets you run an entire company with AI",
+    "description": "Cofounder is an AI company operating system for founders, coordinating engineering, sales, marketing, design, finance, and operations agents.",
+    "image": "https://cofounder.co/og/og-home-rooftop.jpg",
+    "siteName": "Cofounder"
+  },
+  "generator": null,
+  "colorScheme": "normal",
+  "page": {
+    "width": 1440,
+    "height": 8676
+  },
+  "colors": {
+    "background": [
+      {
+        "color": "rgb(245, 245, 242)",
+        "weight": 17691755
+      },
+      {
+        "color": "rgb(250, 250, 247)",
+        "weight": 9972500
+      },
+      {
+        "color": "rgb(233, 233, 227)",
+        "weight": 5448059
+      },
+      {
+        "color": "rgba(250, 250, 247, 0.84)",
+        "weight": 3313975
+      },
+      {
+        "color": "rgb(24, 52, 56)",
+        "weight": 2090001
+      },
+      {
+        "color": "rgb(49, 155, 233)",
+        "weight": 1296000
+      },
+      {
+        "color": "rgba(250, 250, 247, 0.86)",
+        "weight": 1230401
+      },
+      {
+        "color": "rgba(0, 0, 0, 0.1)",
+        "weight": 1013760
+      },
+      {
+        "color": "rgb(8, 21, 27)",
+        "weight": 653125
+      },
+      {
+        "color": "rgb(243, 243, 240)",
+        "weight": 536018
+      },
+      {
+        "color": "rgb(231, 231, 227)",
+        "weight": 245519
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.16)",
+        "weight": 158864
+      }
+    ],
+    "text": [
+      {
+        "color": "rgb(69, 71, 69)",
+        "weight": 5397
+      },
+      {
+        "color": "rgba(38, 35, 35, 0.7)",
+        "weight": 1827
+      },
+      {
+        "color": "rgba(38, 35, 35, 0.5)",
+        "weight": 628
+      },
+      {
+        "color": "rgb(133, 139, 136)",
+        "weight": 453
+      },
+      {
+        "color": "rgba(32, 32, 32, 0.8)",
+        "weight": 431
+      },
+      {
+        "color": "rgba(38, 35, 35, 0.8)",
+        "weight": 277
+      },
+      {
+        "color": "rgb(57, 68, 59)",
+        "weight": 261
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": 212
+      },
+      {
+        "color": "rgb(44, 44, 44)",
+        "weight": 169
+      },
+      {
+        "color": "rgba(32, 32, 32, 0.72)",
+        "weight": 148
+      }
+    ],
+    "border": [
+      {
+        "color": "rgb(232, 231, 230)",
+        "weight": 21
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.75)",
+        "weight": 21
+      },
+      {
+        "color": "rgba(32, 32, 32, 0.1)",
+        "weight": 18
+      },
+      {
+        "color": "rgba(38, 35, 35, 0.08)",
+        "weight": 17
+      },
+      {
+        "color": "rgba(38, 35, 35, 0.12)",
+        "weight": 6
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.6)",
+        "weight": 3
+      }
+    ]
+  },
+  "typography": {
+    "h1": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "46px",
+      "weight": "400",
+      "lineHeight": "49.68px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Cofounder runs your entire company with AI"
+    },
+    "h2": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "40px",
+      "weight": "400",
+      "lineHeight": "46px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(23, 23, 23)",
+      "sample": "Cofounder builds your product, finds customers and grows revenue."
+    },
+    "h3": {
+      "family": "chatFont, \"chatFont Fallback\", sans-serif",
+      "size": "37.44px",
+      "weight": "400",
+      "lineHeight": "42.6816px",
+      "letterSpacing": "-0.936px",
+      "transform": "none",
+      "color": "rgb(255, 255, 255)",
+      "sample": "Validate your idea"
+    },
+    "p": {
+      "family": "\"TT Neoris Trial Variable\", neoris, \"neoris Fallback\", sans-serif",
+      "size": "16px",
+      "weight": "460",
+      "lineHeight": "22.4px",
+      "letterSpacing": "0.15px",
+      "transform": "none",
+      "color": "rgba(255, 255, 255, 0.92)",
+      "sample": "Start from an idea or a business you already run."
+    },
+    "a": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(23, 23, 23)",
+      "sample": ""
+    },
+    "button": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(23, 23, 23)",
+      "sample": "Home"
+    },
+    "nav a": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "15px",
+      "weight": "410",
+      "lineHeight": "22.5px",
+      "letterSpacing": "0.15px",
+      "transform": "none",
+      "color": "rgb(251, 251, 248)",
+      "sample": "Companies"
+    },
+    "body": {
+      "family": "neoris, \"neoris Fallback\", sans-serif",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "color": "rgb(23, 23, 23)",
+      "sample": "Companies Resources Pricing Sign up 30 skate shops contacted 9:04 AM Offered local shops a Hoverboard demo. Ride video i"
+    }
+  },
+  "fontFaces": [
+    {
+      "family": "neoris",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "neoris Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "departureMono",
+      "weight": "normal",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "unloaded"
+    },
+    {
+      "family": "Inter",
+      "weight": "500",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Inter Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "IBM Plex Mono Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "InfrastructureWordmark",
+      "weight": "normal",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "Cofounder Mondwest",
+      "weight": "400",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "chatFont",
+      "weight": "100 900",
+      "style": "normal",
+      "status": "loaded"
+    },
+    {
+      "family": "chatFont Fallback",
+      "weight": "normal",
+      "style": "normal",
+      "status": "unloaded"
+    }
+  ],
+  "loadedFontFamilies": [
+    "neoris",
+    "neoris Fallback",
+    "IBM Plex Mono",
+    "Inter",
+    "Inter Fallback",
+    "IBM Plex Mono Fallback",
+    "InfrastructureWordmark",
+    "Cofounder Mondwest",
+    "chatFont"
+  ],
+  "cssVariables": {
+    "--font-inter": "\"Inter\", \"Inter Fallback\", Arial, sans-serif",
+    "--font-mono": "\"IBM Plex Mono\", \"IBM Plex Mono Fallback\", ui-monospace, monospace",
+    "--font-sans": "\"neoris\", \"neoris Fallback\", sans-serif",
+    "--color-black": "#000",
+    "--color-white": "#fff",
+    "--font-weight-normal": "400",
+    "--font-weight-medium": "500",
+    "--font-weight-semibold": "600",
+    "--radius-md": ".375rem",
+    "--radius-lg": ".5rem",
+    "--radius-xl": ".75rem",
+    "--radius-2xl": "1rem",
+    "--default-font-family": "\"neoris\", \"neoris Fallback\", sans-serif",
+    "--default-mono-font-family": "\"IBM Plex Mono\", \"IBM Plex Mono Fallback\", ui-monospace, monospace",
+    "--color-surface": "#f5f5f2",
+    "--color-surface-raised": "#fbfbf8",
+    "--color-border-light": "#e8e7e6",
+    "--color-border-outline": "#00000014",
+    "--color-ink": "#262323cc",
+    "--color-ink-muted": "#262323b3",
+    "--color-ink-faint": "#26232380",
+    "--color-feature-success": "#34a853",
+    "--color-feature-neutral": "#bfbfbf",
+    "--color-ink-ui-solid": "#202020",
+    "--color-on-dark": "#ffffffe6",
+    "--color-on-dark-muted": "#fff9",
+    "--shadow-raised": "0 2px 1px 0 #fff inset, 0 0 0 .931px #fff inset, 0 0 0 .931px #00000014, 0 4px 8px 0 #00000008",
+    "--font-neoris": "\"neoris\", \"neoris Fallback\"",
+    "--background": "#f5f5f2",
+    "--foreground": "#171717"
+  },
+  "buttons": [
+    {
+      "text": "Sign up",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px 10px 0px 14px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px solid rgb(23, 23, 23)",
+      "shadow": null
+    },
+    {
+      "text": "Run a company",
+      "background": "rgb(245, 245, 242)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px 10px 0px 14px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "1px solid rgba(32, 32, 32, 0.1)",
+      "shadow": "rgba(0, 0, 0, 0.06) 0px 2px 3px 0px, rgba(255, 255, 255, 0.35) 0px 0px 0.357px 1.5px inset, rgb(255, 255, 255) 0px 2px 0px 0px inset"
+    },
+    {
+      "text": "Download for iOS",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(255, 255, 255)",
+      "radius": "8px",
+      "padding": "0px 12px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px solid rgb(255, 255, 255)",
+      "shadow": null
+    },
+    {
+      "text": "Home",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px none rgb(23, 23, 23)",
+      "shadow": null
+    },
+    {
+      "text": "2 Mail",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px none rgb(23, 23, 23)",
+      "shadow": null
+    },
+    {
+      "text": "1 Messages",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px none rgb(23, 23, 23)",
+      "shadow": null
+    },
+    {
+      "text": "Tasks",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px none rgb(23, 23, 23)",
+      "shadow": null
+    },
+    {
+      "text": "Contacts",
+      "background": "rgba(0, 0, 0, 0)",
+      "backgroundImage": null,
+      "color": "rgb(23, 23, 23)",
+      "radius": "8px",
+      "padding": "0px",
+      "font": "400 16px neoris, \"neoris Fallback\", sans-serif",
+      "border": "0px none rgb(23, 23, 23)",
+      "shadow": null
+    }
+  ],
+  "gradients": [
+    {
+      "value": "linear-gradient(rgb(255, 255, 255) 0%, rgb(245, 245, 242) 100%)",
+      "count": 8
+    },
+    {
+      "value": "linear-gradient(rgb(235, 235, 232), rgb(245, 245, 242))",
+      "count": 8
+    },
+    {
+      "value": "linear-gradient(rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.08) 100%)",
+      "count": 3
+    },
+    {
+      "value": "radial-gradient(62% 58% at 24% 26%, rgba(14, 48, 86, 0.22) 0%, rgba(14, 48, 86, 0.1) 52%, rgba(0, 0, 0, 0) 82%)",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0.9) 100%)",
+      "count": 1
+    },
+    {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.2))",
+      "count": 1
+    }
+  ],
+  "radii": [
+    {
+      "value": "2.5px",
+      "count": 69
+    },
+    {
+      "value": "50%",
+      "count": 60
+    },
+    {
+      "value": "8px",
+      "count": 53
+    },
+    {
+      "value": "12px",
+      "count": 51
+    },
+    {
+      "value": "25%",
+      "count": 29
+    },
+    {
+      "value": "3px",
+      "count": 28
+    },
+    {
+      "value": "999px",
+      "count": 27
+    },
+    {
+      "value": "18px",
+      "count": 27
+    }
+  ],
+  "shadows": [
+    {
+      "value": "rgba(255, 255, 255, 0.314) 0px 0px 0px 1px inset",
+      "count": 21
+    },
+    {
+      "value": "rgb(255, 255, 255) 0px 1px 0px 0px inset, rgba(21, 43, 48, 0.125) 0px 4px 8px 0px, rgba(21, 43, 48, 0.15) 0px 12px 24px 0px",
+      "count": 21
+    },
+    {
+      "value": "rgba(130, 181, 54, 0.12) 0px 0px 0px 2px",
+      "count": 21
+    },
+    {
+      "value": "rgba(38, 35, 35, 0.08) 0px 0px 0px 1px, rgb(255, 255, 255) 0px 1px 0px 0px inset, rgba(0, 0, 0, 0.03) 0px 5px 12px 0px",
+      "count": 20
+    },
+    {
+      "value": "rgba(0, 0, 0, 0.035) 0px 1px 2px 0px, rgba(255, 255, 255, 0.35) 0px 0px 0.357px 1.5px inset, rgb(255, 255, 255) 0px 1.5px 0px 0px inset",
+      "count": 13
+    },
+    {
+      "value": "rgba(38, 35, 35, 0.08) 0px 0px 0px 1px inset",
+      "count": 12
+    }
+  ],
+  "logo": {
+    "kind": "svg",
+    "svg": "saved to assets/logo.svg"
+  },
+  "icons": [
+    {
+      "rel": "mask-icon",
+      "sizes": null,
+      "href": "https://cofounder.co/safari-pinned-tab.svg"
+    },
+    {
+      "rel": "icon",
+      "sizes": "48x48",
+      "href": "https://cofounder.co/favicon.ico?favicon.0jtq6zm99a3cw.ico?dpl=dpl_391JHcxtzGXRJ8C8yqfHW3WcQFZX"
+    },
+    {
+      "rel": "icon",
+      "sizes": "96x96",
+      "href": "https://cofounder.co/icon.png?icon.17uzk5zyn-8-2.png?dpl=dpl_391JHcxtzGXRJ8C8yqfHW3WcQFZX"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "sizes": "768x768",
+      "href": "https://cofounder.co/apple-icon.png?apple-icon.163oh790ji3~4.png?dpl=dpl_391JHcxtzGXRJ8C8yqfHW3WcQFZX"
+    }
+  ],
+  "tech": [
+    "Next.js"
+  ],
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Cofounder runs your entire company with AI"
+    },
+    {
+      "tag": "h2",
+      "text": "Cofounder builds your product, finds customers and grows revenue."
+    },
+    {
+      "tag": "h1",
+      "text": "Good morning, Lyria"
+    },
+    {
+      "tag": "h2",
+      "text": "Revenue"
+    },
+    {
+      "tag": "h2",
+      "text": "Page visitors"
+    },
+    {
+      "tag": "h2",
+      "text": "Units sold"
+    },
+    {
+      "tag": "h2",
+      "text": "Cofounder takes you from your first idea to your first customers."
+    },
+    {
+      "tag": "h2",
+      "text": "Everything a company runs on, set up and put to work."
+    },
+    {
+      "tag": "h2",
+      "text": "Businesses Cofounder is running autonomously right now"
+    },
+    {
+      "tag": "h2",
+      "text": "Run an entire company with AI agents"
+    }
+  ],
+  "sections": 34,
+  "capturedAt": "2026-12-11",
+  "requestedUrl": "https://cofounder.co/",
+  "consentBanner": "hid known consent containers",
+  "palette": [
+    {
+      "hex": "#f5f5f2",
+      "role": "background"
+    },
+    {
+      "hex": "#183438",
+      "role": "background"
+    },
+    {
+      "hex": "#454745",
+      "role": "text"
+    },
+    {
+      "hex": "#858b88",
+      "role": "text"
+    },
+    {
+      "hex": "#dcded8",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#539ad3",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#77655b",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#2d6b7a",
+      "role": "screenshot"
+    },
+    {
+      "hex": "#bab09a",
+      "role": "screenshot"
+    }
+  ],
+  "screenshotColors": [
+    {
+      "hex": "#dcded8",
+      "share": 0.13
+    },
+    {
+      "hex": "#539ad3",
+      "share": 0.129
+    },
+    {
+      "hex": "#77655b",
+      "share": 0.127
+    },
+    {
+      "hex": "#80867c",
+      "share": 0.127
+    },
+    {
+      "hex": "#408dcf",
+      "share": 0.126
+    },
+    {
+      "hex": "#63aada",
+      "share": 0.124
+    },
+    {
+      "hex": "#2d6b7a",
+      "share": 0.119
+    },
+    {
+      "hex": "#bab09a",
+      "share": 0.119
+    }
+  ],
+  "assets": {
+    "og-image": "og-image.jpg",
+    "favicon": "favicon.svg",
+    "logo": "logo.svg"
+  },
+  "screenshots": [
+    "desktop-full.jpg",
+    "desktop-hero.jpg",
+    "mobile-full.jpg",
+    "mobile-hero.jpg",
+    "scroll-01.jpg",
+    "scroll-02.jpg",
+    "scroll-03.jpg",
+    "scroll-04.jpg",
+    "scroll-05.jpg",
+    "scroll-06.jpg",
+    "scroll-07.jpg",
+    "scroll-08.jpg",
+    "scroll-09.jpg",
+    "scroll-10.jpg",
+    "scroll-sheet.jpg"
+  ]
+}

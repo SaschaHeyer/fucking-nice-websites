@@ -1,0 +1,1506 @@
+{
+  "animations": [
+    {
+      "kind": "CSSAnimation",
+      "name": "hero-enter",
+      "target": "div.hero-stagger",
+      "duration": 580,
+      "delay": 40,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hero-enter",
+      "target": "p.hero-stagger.mt-5",
+      "duration": 520,
+      "delay": 150,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hero-stat-link-module__wkwrFW__livePulse",
+      "target": "span.hero-stat-link-module__wkwrFW__liveDotPing",
+      "duration": 2400,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "cofounder-chat-header-module__DftxgW__task-pulse",
+      "target": "span.cofounder-chat-header-module__DftxgW__taskDot",
+      "duration": 1200,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-chat-panel-module__Pom-GW__presence-shine",
+      "target": "span.orchestration-chat-panel-module__Pom-GW__presenceText",
+      "duration": 1800,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-app-view-module__U7UnKG__open",
+      "target": "div.orchestration-app-view-module__U7UnKG__body",
+      "duration": 360,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "demo-home-analytics-module__V2NQcq__digitIn",
+      "target": "span",
+      "duration": 420,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "demo-home-analytics-module__V2NQcq__livePulse",
+      "target": "circle.demo-home-analytics-module__V2NQcq__liveHalo",
+      "duration": 1800,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "demo-home-analytics-module__V2NQcq__liveBlink",
+      "target": "circle.demo-home-analytics-module__V2NQcq__liveDot",
+      "duration": 1800,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "company-journey-section-module__qysxMq__titleArrival",
+      "target": "h3",
+      "duration": 700,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "company-journey-section-module__qysxMq__stageTimer",
+      "target": "span.company-journey-section-module__qysxMq__timerFill",
+      "duration": 18500,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__pulse",
+      "target": "i.infrastructure-section-module__a-Pr-a__dot.infrastructure-section-module__a-Pr-a__lv",
+      "duration": 2200,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__boardShadow",
+      "target": "span.infrastructure-section-module__a-Pr-a__br-shadow",
+      "duration": 4800,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__boardFloat",
+      "target": "img",
+      "duration": 4800,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__insightIn",
+      "target": "section.infrastructure-section-module__a-Pr-a__ch-post",
+      "duration": 450,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__analytics-value-in",
+      "target": "span.infrastructure-section-module__a-Pr-a__an-value",
+      "duration": 650,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__analytics-value-in",
+      "target": "div.infrastructure-section-module__a-Pr-a__an-x.infrastructure-section-module__a-Pr-a__an-value",
+      "duration": 650,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "demo-home-analytics-module__V2NQcq__historyReveal",
+      "target": "svg.demo-home-analytics-module__V2NQcq__lineChart",
+      "duration": 1800,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "demo-home-analytics-module__V2NQcq__barArrive",
+      "target": "span.demo-home-analytics-module__V2NQcq__stack",
+      "duration": 500,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "button.orchestration-app-rail-module__OG7tEq__tile",
+      "duration": 600,
+      "delay": 415,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "span.orchestration-app-rail-module__OG7tEq__divider",
+      "duration": 600,
+      "delay": 360,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "margin-top",
+      "target": "div.orchestration-chat-panel-module__Pom-GW__presence",
+      "duration": 420,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "hero-notifications-module__pPM8nG__notification-enter",
+      "target": "div.hero-notifications-module__pPM8nG__card",
+      "duration": 550,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-chat-panel-module__Pom-GW__presence-bounce",
+      "target": "i",
+      "duration": 1100,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-app-rail-module__OG7tEq__appActivityPulse",
+      "target": "span.orchestration-app-rail-module__OG7tEq__activityHalo",
+      "duration": 1400,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-app-rail-module__OG7tEq__appHintEnter",
+      "target": "span.orchestration-app-rail-module__OG7tEq__appHint",
+      "duration": 400,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "Animation",
+      "name": "",
+      "target": "div.orchestration-chat-panel-module__Pom-GW__arrival",
+      "duration": 420,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "orchestration-chat-panel-module__Pom-GW__presence-merge",
+      "target": "i",
+      "duration": 1400,
+      "delay": 400,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__identityCaret",
+      "target": "b.infrastructure-section-module__a-Pr-a__idc-typing",
+      "duration": 900,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__identityLetter",
+      "target": "span.infrastructure-section-module__a-Pr-a__idc-letter",
+      "duration": 140,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "linear",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSTransition",
+      "name": "clip-path",
+      "target": "svg.infrastructure-section-module__a-Pr-a__on",
+      "duration": 2000,
+      "delay": 0,
+      "iterations": 1,
+      "easing": "cubic-bezier(0.45, 0, 0.2, 1)",
+      "direction": "normal"
+    },
+    {
+      "kind": "CSSAnimation",
+      "name": "infrastructure-section-module__a-Pr-a__revenue-pulse",
+      "target": "div.infrastructure-section-module__a-Pr-a__dt.infrastructure-section-module__a-Pr-a__on",
+      "duration": 2400,
+      "delay": 0,
+      "iterations": "infinite",
+      "easing": "linear",
+      "direction": "normal"
+    }
+  ],
+  "keyframes": [
+    {
+      "name": "hero-notifications-module__pPM8nG__notification-enter",
+      "css": "@keyframes hero-notifications-module__pPM8nG__notification-enter { 0% { opacity: 0; transform: translate3d(0, calc(100% + var(--card-gap)), 0) scale(.96); } 100% { opacity: 1; transform: translate(0px, 0px) scale(1); } }"
+    },
+    {
+      "name": "hero-notifications-module__pPM8nG__notification-exit",
+      "css": "@keyframes hero-notifications-module__pPM8nG__notification-exit { 0% { opacity: 1; transform: translate(0px, 0px) scale(1); } 100% { opacity: 0; transform: translateY(-18px) scale(0.97); } }"
+    },
+    {
+      "name": "hero-stat-link-module__wkwrFW__dockEnter",
+      "css": "@keyframes hero-stat-link-module__wkwrFW__dockEnter { 0% { opacity: 0; transform: translateY(8px) scale(0.96); } 100% { opacity: 1; transform: translateY(0px) scale(1); } }"
+    },
+    {
+      "name": "hero-stat-link-module__wkwrFW__dockFade",
+      "css": "@keyframes hero-stat-link-module__wkwrFW__dockFade { 0% { opacity: 0; } 100% { opacity: 1; } }"
+    },
+    {
+      "name": "hero-stat-link-module__wkwrFW__livePulse",
+      "css": "@keyframes hero-stat-link-module__wkwrFW__livePulse { 0%, 100% { opacity: 0.65; transform: scale(1); } 50% { opacity: 0; transform: scale(2.1); } }"
+    },
+    {
+      "name": "business-showcase-module__1rRPPa__enter",
+      "css": "@keyframes business-showcase-module__1rRPPa__enter { 0% { opacity: 0.4; transform: translateY(4px); } 100% { opacity: 1; transform: translateY(0px); } }"
+    },
+    {
+      "name": "business-activity-module__ItUata__activityArrival",
+      "css": "@keyframes business-activity-module__ItUata__activityArrival { 0% { opacity: 0; translate: 0px -100%; } 100% { opacity: 1; translate: 0px; } }"
+    },
+    {
+      "name": "business-activity-module__ItUata__activitySpin",
+      "css": "@keyframes business-activity-module__ItUata__activitySpin { 100% { transform: rotate(360deg); } }"
+    },
+    {
+      "name": "business-activity-module__ItUata__activitySpinnerOut",
+      "css": "@keyframes business-activity-module__ItUata__activitySpinnerOut { 100% { opacity: 0; visibility: hidden; } }"
+    },
+    {
+      "name": "business-activity-module__ItUata__activityIconReveal",
+      "css": "@keyframes business-activity-module__ItUata__activityIconReveal { 0%, 84% { opacity: 0; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }"
+    },
+    {
+      "name": "business-metrics-module__xR1Jda__tooltipIn",
+      "css": "@keyframes business-metrics-module__xR1Jda__tooltipIn { 0% { opacity: 0; transform: translate(-50%, 3px); } 100% { opacity: 1; transform: translate(-50%); } }"
+    },
+    {
+      "name": "float-btn-spring",
+      "css": "@keyframes float-btn-spring { 0% { opacity: 0; transform: translateY(100px); } 60% { opacity: 1; transform: translateY(-20px); } 100% { opacity: 1; transform: translateY(0px); } }"
+    },
+    {
+      "name": "build-carousel-slide",
+      "css": "@keyframes build-carousel-slide { 0% { transform: translate(0px); } 100% { transform: translate(-33.3333%); } }"
+    },
+    {
+      "name": "testi-fade-in",
+      "css": "@keyframes testi-fade-in { 0% { opacity: 0; filter: blur(6px); } 60% { filter: blur(); } 100% { opacity: 1; filter: blur(); } }"
+    },
+    {
+      "name": "testi-fade-out",
+      "css": "@keyframes testi-fade-out { 0% { opacity: 1; filter: blur(); } 100% { opacity: 0; filter: blur(6px); } }"
+    },
+    {
+      "name": "wordsearch-stroke-cw",
+      "css": "@keyframes wordsearch-stroke-cw { 0% { stroke-dashoffset: 1000px; } 100% { stroke-dashoffset: 0; } }"
+    },
+    {
+      "name": "wordsearch-stroke-ccw",
+      "css": "@keyframes wordsearch-stroke-ccw { 0% { stroke-dashoffset: -1000px; } 100% { stroke-dashoffset: 0; } }"
+    },
+    {
+      "name": "wordsearch-letter-lvl1",
+      "css": "@keyframes wordsearch-letter-lvl1 { 0% { color: rgba(38, 35, 35, 0.5); text-shadow: rgba(255, 255, 255, 0.3) 0px 1px, rgba(0, 0, 0, 0.12) 0px -1px 1px; } 100% { color: rgba(38, 35, 35, 0.9); text-shadow: rgba(255, 255, 255, 0.35) 0px 1px, rgba(0, 0, 0, 0.18) 0px -1px 2px; } }"
+    },
+    {
+      "name": "wordsearch-letter-lvl2",
+      "css": "@keyframes wordsearch-letter-lvl2 { 0% { color: rgba(38, 35, 35, 0.5); text-shadow: rgba(255, 255, 255, 0.3) 0px 1px, rgba(0, 0, 0, 0.12) 0px -1px 1px; } 100% { color: rgba(38, 35, 35, 0.7); text-shadow: rgba(255, 255, 255, 0.35) 0px 1px, rgba(0, 0, 0, 0.18) 0px -1px 2px; } }"
+    },
+    {
+      "name": "wordsearch-letter-lvl1-out",
+      "css": "@keyframes wordsearch-letter-lvl1-out { 0% { color: rgba(38, 35, 35, 0.9); text-shadow: rgba(255, 255, 255, 0.35) 0px 1px, rgba(0, 0, 0, 0.18) 0px -1px 2px; } 100% { color: rgba(38, 35, 35, 0.5); text-shadow: rgba(255, 255, 255, 0.3) 0px 1px, rgba(0, 0, 0, 0.12) 0px -1px 1px; } }"
+    },
+    {
+      "name": "wordsearch-letter-lvl2-out",
+      "css": "@keyframes wordsearch-letter-lvl2-out { 0% { color: rgba(38, 35, 35, 0.7); text-shadow: rgba(255, 255, 255, 0.35) 0px 1px, rgba(0, 0, 0, 0.18) 0px -1px 2px; } 100% { color: rgba(38, 35, 35, 0.5); text-shadow: rgba(255, 255, 255, 0.3) 0px 1px, rgba(0, 0, 0, 0.12) 0px -1px 1px; } }"
+    },
+    {
+      "name": "task-row-in",
+      "css": "@keyframes task-row-in { 0% { opacity: 0; filter: blur(3px); transform: translateY(8px); } 60% { opacity: 1; } 100% { opacity: 1; filter: blur(); transform: translateY(0px); } }"
+    },
+    {
+      "name": "task-row-out",
+      "css": "@keyframes task-row-out { 0% { opacity: 1; filter: blur(); transform: translateY(0px); } 100% { opacity: 0; filter: blur(3px); transform: translateY(-8px); } }"
+    },
+    {
+      "name": "hero-enter",
+      "css": "@keyframes hero-enter { 100% { opacity: 1; transform: none; } }"
+    },
+    {
+      "name": "notif-slide",
+      "css": "@keyframes notif-slide { 0% { grid-template-rows: 0fr; margin-top: 0px; } 100% { grid-template-rows: 1fr; margin-top: 8px; } }"
+    }
+  ],
+  "hoverRules": [
+    {
+      "selector": ".footer-section-module__oP1MdG__scenic nav a:hover",
+      "css": "color: rgb(255, 255, 255); text-underline-offset: 4px; text-decoration: underline;"
+    },
+    {
+      "selector": ".footer-section-module__oP1MdG__socialLink:hover",
+      "css": "background: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".footer-section-module__oP1MdG__informationLinks a:hover",
+      "css": "text-underline-offset: 4px; text-decoration: underline;"
+    },
+    {
+      "selector": ".ios-download-module__SjCWYW__qrCode:hover::after, .ios-download-module__SjCWYW__qrCode:focus-visible::after",
+      "css": "background: rgba(0, 0, 0, 0.07);"
+    },
+    {
+      "selector": ".ios-download-module__SjCWYW__dialog:hover .ios-download-module__SjCWYW__close, .ios-download-module__SjCWYW__close:focus-visible",
+      "css": "opacity: 1; pointer-events: auto;"
+    },
+    {
+      "selector": ".ios-download-module__SjCWYW__close:hover",
+      "css": "background: rgb(242, 242, 242);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__wrapper:hover .hero-stat-link-module__wkwrFW__popover",
+      "css": "pointer-events: auto; opacity: 1; transform: translate(-50%) translateY(0px) scale(1);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__wrapper:hover .hero-stat-link-module__wkwrFW__chartSvg",
+      "css": "clip-path: inset(-6px);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__wrapper:hover .hero-stat-link-module__wkwrFW__chartEndpoint",
+      "css": "opacity: 1; transform: translate(-50%, -50%) scale(1);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__wrapper:hover .hero-stat-link-module__wkwrFW__chartAnnotation",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__trigger:hover",
+      "css": "background: rgba(255, 255, 255, 0.95); transform: translateY(-1px);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__trigger:hover .hero-stat-link-module__wkwrFW__arrow",
+      "css": "color: rgb(23, 23, 23); transform: translateY(2px);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__wrapper:hover .hero-stat-link-module__wkwrFW__popover",
+      "css": "transform: translate(-50%);"
+    },
+    {
+      "selector": ".hero-stat-link-module__wkwrFW__trigger:hover, .hero-stat-link-module__wkwrFW__trigger:hover .hero-stat-link-module__wkwrFW__arrow",
+      "css": "transform: none;"
+    },
+    {
+      "selector": ".business-showcase-module__1rRPPa__switcher button:hover",
+      "css": "background: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".business-showcase-module__1rRPPa__liveLink:hover",
+      "css": "background: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".business-showcase-module__1rRPPa__arrow:hover",
+      "css": "background: rgb(255, 255, 255);"
+    },
+    {
+      "selector": ".business-showcase-module__1rRPPa__dots button:hover span",
+      "css": "background: rgba(38, 35, 35, 0.5);"
+    },
+    {
+      "selector": ".business-showcase-module__1rRPPa__businessCard .business-showcase-module__1rRPPa__frame .business-showcase-module__1rRPPa__surfaceFooter .business-showcase-mod",
+      "css": "color: rgb(24, 30, 24);"
+    },
+    {
+      "selector": ".group-hover\\:translate-x-0:is(:where(.group):hover *)",
+      "css": "--tw-translate-x: calc(var(--spacing) * 0); translate: var(--tw-translate-x) var(--tw-translate-y);"
+    },
+    {
+      "selector": ".group-hover\\:translate-x-\\[2px\\]:is(:where(.group):hover *)",
+      "css": "--tw-translate-x: 2px; translate: var(--tw-translate-x) var(--tw-translate-y);"
+    },
+    {
+      "selector": ".group-hover\\:-translate-y-\\[10px\\]:is(:where(.group):hover *)",
+      "css": "--tw-translate-y: calc(10px * -1); translate: var(--tw-translate-x) var(--tw-translate-y);"
+    },
+    {
+      "selector": ".group-hover\\:scale-105:is(:where(.group):hover *)",
+      "css": "--tw-scale-x: 105%; --tw-scale-y: 105%; --tw-scale-z: 105%; scale: var(--tw-scale-x) var(--tw-scale-y);"
+    },
+    {
+      "selector": ".group-hover\\:rotate-90:is(:where(.group):hover *)",
+      "css": "rotate: 90deg;"
+    },
+    {
+      "selector": ".group-hover\\:border-ink-ui-subtle:is(:where(.group):hover *)",
+      "css": "border-color: rgba(32, 32, 32, 0.2);"
+    },
+    {
+      "selector": ".group-hover\\:text-\\[rgba\\(38\\,35\\,35\\,0\\.85\\)\\]:is(:where(.group):hover *), .group-hover\\:text-ink-strong:is(:where(.group):hover *)",
+      "css": "color: rgba(38, 35, 35, 0.85);"
+    },
+    {
+      "selector": ".group-hover\\:opacity-90:is(:where(.group):hover *)",
+      "css": "opacity: 0.9;"
+    },
+    {
+      "selector": ".group-hover\\:opacity-100:is(:where(.group):hover *)",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".group-hover\\/menu\\:visible:is(:where(.group\\/menu):hover *)",
+      "css": "visibility: visible;"
+    },
+    {
+      "selector": ".group-hover\\/menu\\:translate-y-0:is(:where(.group\\/menu):hover *)",
+      "css": "--tw-translate-y: calc(var(--spacing) * 0); translate: var(--tw-translate-x) var(--tw-translate-y);"
+    },
+    {
+      "selector": ".group-hover\\/menu\\:scale-100:is(:where(.group\\/menu):hover *)",
+      "css": "--tw-scale-x: 100%; --tw-scale-y: 100%; --tw-scale-z: 100%; scale: var(--tw-scale-x) var(--tw-scale-y);"
+    },
+    {
+      "selector": ".group-hover\\/menu\\:opacity-100:is(:where(.group\\/menu):hover *)",
+      "css": "opacity: 1;"
+    },
+    {
+      "selector": ".hover\\:border-\\[\\#d7d7cd\\]:hover",
+      "css": "border-color: rgb(215, 215, 205);"
+    },
+    {
+      "selector": ".hover\\:border-black\\/20:hover",
+      "css": "border-color: rgba(0, 0, 0, 0.2);"
+    },
+    {
+      "selector": ".hover\\:border-black\\/20:hover",
+      "css": "border-color: color-mix(in oklab, var(--color-black) 20%, transparent);"
+    },
+    {
+      "selector": ".hover\\:bg-\\[\\#f0f0ed\\]:hover",
+      "css": "background-color: rgb(240, 240, 237);"
+    },
+    {
+      "selector": ".hover\\:bg-\\[rgba\\(231\\,231\\,227\\,0\\.80\\)\\]:hover",
+      "css": "background-color: rgba(231, 231, 227, 0.8);"
+    },
+    {
+      "selector": ".hover\\:bg-\\[rgba\\(251\\,251\\,248\\,0\\.12\\)\\]:hover",
+      "css": "background-color: rgba(251, 251, 248, 0.12);"
+    },
+    {
+      "selector": ".hover\\:bg-black\\/5:hover",
+      "css": "background-color: rgba(0, 0, 0, 0.05);"
+    },
+    {
+      "selector": ".hover\\:bg-black\\/5:hover",
+      "css": "background-color: color-mix(in oklab, var(--color-black) 5%, transparent);"
+    }
+  ],
+  "hoverRuleCount": 139,
+  "reducedMotionSupport": true,
+  "transitions": [
+    {
+      "value": "height, background 0.65s, 0.18s cubic-bezier(0.22, 1, 0.36, 1), ease",
+      "count": 80
+    },
+    {
+      "value": "transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+      "count": 64
+    },
+    {
+      "value": "background 0.18s ease",
+      "count": 24
+    },
+    {
+      "value": "transform, box-shadow 0.4s, 0.4s cubic-bezier(0.22, 1, 0.36, 1), ease",
+      "count": 21
+    },
+    {
+      "value": "opacity, filter 0.3s, 0.3s ease, ease",
+      "count": 21
+    },
+    {
+      "value": "outline-color 0.18s ease",
+      "count": 20
+    },
+    {
+      "value": "transform 0.14s ease",
+      "count": 10
+    },
+    {
+      "value": "opacity 0.1s ease",
+      "count": 10
+    },
+    {
+      "value": "opacity 0.15s cubic-bezier(0.77, 0, 0.175, 1)",
+      "count": 9
+    },
+    {
+      "value": "opacity 0.2s cubic-bezier(0.23, 1, 0.32, 1)",
+      "count": 8
+    }
+  ],
+  "customCursors": [
+    {
+      "value": "crosshair",
+      "count": 18
+    },
+    {
+      "value": "",
+      "count": 2
+    }
+  ],
+  "scrollTimelines": [],
+  "stickyElements": 0,
+  "libraries": [],
+  "canvases": [
+    {
+      "size": "1440x354",
+      "position": "absolute",
+      "zIndex": "150",
+      "fullBleed": true
+    },
+    {
+      "size": "116x116",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "0x0",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "1238x231",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "1238x231",
+      "position": "absolute",
+      "zIndex": "auto",
+      "fullBleed": false
+    },
+    {
+      "size": "1440x354",
+      "position": "absolute",
+      "zIndex": "150",
+      "fullBleed": true
+    }
+  ],
+  "videos": [
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/hero/cofounder-rooftop-garden-loop.webm"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": ""
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/businesses/reference/v/forth-site.mp4"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/businesses/reference/v/ftgc-site.mp4"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/businesses/reference/v/vacancy-site.mp4"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/businesses/reference/v/patina-site.mp4"
+    },
+    {
+      "autoplay": false,
+      "loop": true,
+      "muted": true,
+      "src": "https://cofounder.co/businesses/reference/v/bristle-site.mp4"
+    }
+  ],
+  "hooks": {
+    "listeners": {
+      "error": [
+        "window",
+        "script",
+        "document",
+        "img.object-cover.object-center",
+        "video.pointer-events-none.absolute",
+        "img",
+        "img.w-full.h-full",
+        "video.block.h-auto",
+        "img.footer-section-module__oP1MdG__sunrise",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "link",
+        "Worker"
+      ],
+      "unhandledrejection": [
+        "window"
+      ],
+      "load": [
+        "window",
+        "document",
+        "img.object-cover.object-center",
+        "img",
+        "img.w-full.h-full",
+        "img.footer-section-module__oP1MdG__sunrise",
+        "script",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "link",
+        "iframe#fb05573916884014634"
+      ],
+      "visibilitychange": [
+        "document",
+        "window"
+      ],
+      "pagehide": [
+        "window"
+      ],
+      "popstate": [
+        "window"
+      ],
+      "change": [
+        "document",
+        "MediaQueryList",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "click": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "message": [
+        "window"
+      ],
+      "DOMContentLoaded": [
+        "document"
+      ],
+      "online": [
+        "window"
+      ],
+      "offline": [
+        "window"
+      ],
+      "beforeunload": [
+        "window"
+      ],
+      "scroll": [
+        "window",
+        "document",
+        "div.orch-chat-scroll.orchestration-chat-panel-module__Pom-GW__messages",
+        "div.business-showcase-module__1rRPPa__stage",
+        "div.company-journey-chat-module__kHbXUG__ch-scroll",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "ShadowRoot",
+        "nav.orchestration-app-rail-module__OG7tEq__rail"
+      ],
+      "scrollend": [
+        "window",
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "resize": [
+        "window",
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "test": [
+        "window"
+      ],
+      "pageshow": [
+        "window"
+      ],
+      "abort": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "auxclick": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "beforetoggle": [
+        "document",
+        "dialog",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "cancel": [
+        "document",
+        "dialog",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "canplay": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "canplaythrough": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "close": [
+        "document",
+        "dialog",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "contextmenu": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "copy": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "cut": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "drag": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragend": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragenter": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragexit": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragleave": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragover": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dragstart": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "drop": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "durationchange": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "emptied": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "encrypted": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "ended": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "fullscreenchange": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "fullscreenerror": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "gotpointercapture": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "input": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "invalid": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "keydown": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "keypress": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "keyup": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "loadeddata": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "loadedmetadata": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "div.business-showcase-module__1rRPPa__stage",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "loadstart": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "lostpointercapture": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "mousedown": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mousemove": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mouseout": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "mouseover": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "mouseup": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "paste": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "pause": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "play": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "playing": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "pointercancel": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "pointerdown": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "pointermove": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "pointerout": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "pointerover": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "pointerup": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "progress": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "ratechange": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "reset": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "seeked": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "seeking": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "stalled": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "submit": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "suspend": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "timeupdate": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "touchcancel": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchend": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "touchstart": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "volumechange": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "toggle": [
+        "document",
+        "dialog",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "touchmove": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "waiting": [
+        "document",
+        "video.pointer-events-none.absolute",
+        "video.block.h-auto",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "wheel": [
+        "document",
+        "section.relative.w-full",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "animationend": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "animationiteration": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "animationstart": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "dblclick": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__",
+        "window"
+      ],
+      "focusin": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "focusout": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "transitionrun": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "transitionstart": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "transitioncancel": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "transitionend": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "compositionend": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "textInput": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "compositionstart": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "compositionupdate": [
+        "document",
+        "body.min-h-full.flex",
+        "div#__next-route-announcer__"
+      ],
+      "storage": [
+        "window"
+      ],
+      "focus": [
+        "window",
+        "document"
+      ],
+      "hashchange": [
+        "window"
+      ],
+      "blur": [
+        "window",
+        "document"
+      ],
+      "selectionchange": [
+        "document"
+      ],
+      "prerenderingchange": [
+        "window"
+      ],
+      "languagechange": [
+        "window"
+      ],
+      "freeze": [
+        "document"
+      ],
+      "resume": [
+        "document"
+      ],
+      "webkitfullscreenchange": [
+        "document"
+      ],
+      "mozfullscreenchange": [
+        "document"
+      ],
+      "MSFullscreenChange": [
+        "document"
+      ],
+      "securitypolicyviolation": [
+        "document"
+      ],
+      "webglCreateContextError": [
+        "canvas"
+      ],
+      "__playwright_global_listeners_check__": [
+        "window"
+      ]
+    },
+    "raf": 8344,
+    "contexts": [
+      "2d 300x150",
+      "2d 1238x231",
+      "2d 1x1",
+      "webgl 300x150"
+    ],
+    "observers": {
+      "IntersectionObserver": 26,
+      "ResizeObserver": 17,
+      "MutationObserver": 4
+    }
+  },
+  "idleChangePct": 1.71,
+  "idleChangeBox": [
+    0,
+    0,
+    1440,
+    900
+  ],
+  "requestAnimationFramePerSecond": 98.0,
+  "cursorTests": [
+    {
+      "at": [
+        388,
+        288
+      ],
+      "nearChangePct": 0.0,
+      "farChangePct": 2.03
+    },
+    {
+      "at": [
+        1036,
+        558
+      ],
+      "nearChangePct": 9.77,
+      "farChangePct": 1.71
+    }
+  ],
+  "reactsToCursor": true,
+  "cursorZoom": "cursor-zoom.jpg",
+  "cursorNote": "reactsToCursor is a pixel heuristic (more change near the cursor than elsewhere). Effects that only show over certain content (clouds, images) can miss it; check sweep-sheet.jpg and the pointer listeners in hooks.listeners.",
+  "hovers": [
+    {
+      "label": "Run a company",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "backgroundColor": [
+          "rgb(245, 245, 242)",
+          "rgb(237, 237, 234)"
+        ]
+      }
+    },
+    {
+      "label": "Download for iOS",
+      "tag": "a",
+      "scrollY": 0,
+      "pixelChangePct": 2.95,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": true,
+      "styleChanges": {}
+    },
+    {
+      "label": "Revenue collected 12 days $96 $100 $50 $",
+      "tag": "div",
+      "scrollY": 0,
+      "pixelChangePct": 0.02,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Home",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 1.14,
+      "visibleHoverEffect": true,
+      "styleChanges": {
+        "transform": [
+          "matrix(0.998878, 0, 0, 0.998878, -0.209404, 0)",
+          "none"
+        ]
+      }
+    },
+    {
+      "label": "2 Mail",
+      "tag": "button",
+      "scrollY": 900,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Files",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 0.49,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Analytics",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Social",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Ads",
+      "tag": "button",
+      "scrollY": 1800,
+      "pixelChangePct": 0.0,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    },
+    {
+      "label": "Nov 17: $0 revenue",
+      "tag": "button",
+      "scrollY": 5400,
+      "pixelChangePct": 1.35,
+      "ambientChangePct": 0.0,
+      "visibleHoverEffect": false,
+      "styleChanges": {}
+    }
+  ],
+  "hoverSheet": "hover-sheet.jpg",
+  "segments": {
+    "sweep": [
+      1.5,
+      8.0
+    ],
+    "scroll": [
+      8.0,
+      18.4
+    ]
+  },
+  "recordedFrames": 796,
+  "files": [
+    "session.mp4",
+    "hero-mouse.gif",
+    "scroll.gif",
+    "sweep-sheet.jpg",
+    "scroll-sheet.jpg",
+    "hover-sheet.jpg",
+    "cursor-zoom.jpg"
+  ]
+}

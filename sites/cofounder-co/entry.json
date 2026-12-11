@@ -1,0 +1,19 @@
+{
+  "name": "Cofounder",
+  "url": "https://cofounder.co/",
+  "added": "2026-12-11",
+  "tagline": "Solarpunk New York rooftop gardens meet crisp software demos, stitched together with scroll-driven pixel dissolves and one continuous fictional company story.",
+  "about": "Cofounder is an AI company operating system for solo founders and small teams, coordinating agents across engineering, sales, marketing, design, finance, and operations.",
+  "maker": {
+    "name": "The General Intelligence Company",
+    "x": "intelligenceco"
+  },
+  "tags": [
+    "landing-page",
+    "light",
+    "illustration",
+    "live-demo",
+    "video-scenes",
+    "pixel-art"
+  ]
+}
